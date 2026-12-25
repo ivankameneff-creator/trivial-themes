@@ -588,6 +588,927 @@
         "reponse": "Pavel Nedvěd",
         "fausses": ["Petr Čech", "Karel Poborský"]
       }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelles sont les couleurs du drapeau tchèque ?",
+        "reponse": "Blanc, rouge et bleu",
+        "fausses": ["Blanc, rouge et vert", "Noir, rouge et jaune"]
+      },
+      "en": {
+        "question": "What colours are on the Czech flag?",
+        "reponse": "White, red and blue",
+        "fausses": ["White, red and green", "Black, red and yellow"]
+      },
+      "cs": {
+        "question": "Jaké barvy má česká vlajka?",
+        "reponse": "Bílou, červenou a modrou",
+        "fausses": ["Bílou, červenou a zelenou", "Černou, červenou a žlutou"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a été élu président de la République tchèque en 2023 ?",
+        "reponse": "Petr Pavel",
+        "fausses": ["Andrej Babiš", "Miloš Zeman"]
+      },
+      "en": {
+        "question": "Who was elected president of the Czech Republic in 2023?",
+        "reponse": "Petr Pavel",
+        "fausses": ["Andrej Babiš", "Miloš Zeman"]
+      },
+      "cs": {
+        "question": "Kdo byl v roce 2023 zvolen prezidentem České republiky?",
+        "reponse": "Petr Pavel",
+        "fausses": ["Andrej Babiš", "Miloš Zeman"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel monument domine Prague depuis la colline de Hradčany ?",
+        "reponse": "Le château de Prague",
+        "fausses": ["La Maison dansante", "Le Théâtre national"]
+      },
+      "en": {
+        "question": "Which landmark overlooks Prague from Hradčany hill?",
+        "reponse": "Prague Castle",
+        "fausses": ["The Dancing House", "The National Theatre"]
+      },
+      "cs": {
+        "question": "Která památka se tyčí nad Prahou na Hradčanech?",
+        "reponse": "Pražský hrad",
+        "fausses": ["Tančící dům", "Národní divadlo"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À quelle famille de langues appartient le tchèque ?",
+        "reponse": "Les langues slaves",
+        "fausses": ["Les langues germaniques", "Les langues romanes"]
+      },
+      "en": {
+        "question": "Which language family does Czech belong to?",
+        "reponse": "Slavic",
+        "fausses": ["Germanic", "Romance"]
+      },
+      "cs": {
+        "question": "Do které jazykové skupiny patří čeština?",
+        "reponse": "Mezi slovanské jazyky",
+        "fausses": ["Mezi germánské jazyky", "Mezi románské jazyky"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel nom court donne-t-on à la République tchèque ?",
+        "reponse": "La Tchéquie",
+        "fausses": ["La Bohême", "La Moravie"]
+      },
+      "en": {
+        "question": "What is the short name of the Czech Republic?",
+        "reponse": "Czechia",
+        "fausses": ["Bohemia", "Moravia"]
+      },
+      "cs": {
+        "question": "Jak zní jednoslovný název České republiky?",
+        "reponse": "Česko",
+        "fausses": ["Čechy", "Morava"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle boisson les Tchèques boivent-ils plus que tout autre peuple, par habitant ?",
+        "reponse": "La bière",
+        "fausses": ["Le vin", "Le thé"]
+      },
+      "en": {
+        "question": "Which drink do Czechs consume more of per person than anyone else?",
+        "reponse": "Beer",
+        "fausses": ["Wine", "Tea"]
+      },
+      "cs": {
+        "question": "Kterého nápoje vypijí Češi na osobu nejvíc na světě?",
+        "reponse": "Piva",
+        "fausses": ["Vína", "Čaje"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle championne de tennis née à Prague a gagné neuf fois Wimbledon en simple ?",
+        "reponse": "Martina Navrátilová",
+        "fausses": ["Steffi Graf", "Jana Novotná"]
+      },
+      "en": {
+        "question": "Which Prague-born tennis champion won nine Wimbledon singles titles?",
+        "reponse": "Martina Navratilova",
+        "fausses": ["Steffi Graf", "Jana Novotná"]
+      },
+      "cs": {
+        "question": "Která tenistka narozená v Praze vyhrála devětkrát dvouhru ve Wimbledonu?",
+        "reponse": "Martina Navrátilová",
+        "fausses": ["Steffi Grafová", "Jana Novotná"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quel sport Jaromír Jágr est-il une légende ?",
+        "reponse": "Le hockey sur glace",
+        "fausses": ["Le football", "Le ski"]
+      },
+      "en": {
+        "question": "In which sport is Jaromír Jágr a legend?",
+        "reponse": "Ice hockey",
+        "fausses": ["Football", "Skiing"]
+      },
+      "cs": {
+        "question": "Ve kterém sportu je legendou Jaromír Jágr?",
+        "reponse": "V hokeji",
+        "fausses": ["Ve fotbalu", "V lyžování"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que sont les « knedlíky », servis avec de nombreux plats ?",
+        "reponse": "Des quenelles de pâte",
+        "fausses": ["Des frites", "Des lentilles"]
+      },
+      "en": {
+        "question": "What are “knedlíky”, served with many Czech dishes?",
+        "reponse": "Dumplings",
+        "fausses": ["Chips", "Lentils"]
+      },
+      "cs": {
+        "question": "Co je tradiční přílohou ke svíčkové?",
+        "reponse": "Knedlíky",
+        "fausses": ["Hranolky", "Čočka"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel chanteur a donné son nom à un mur couvert de graffitis à Prague ?",
+        "reponse": "John Lennon",
+        "fausses": ["Bob Dylan", "David Bowie"]
+      },
+      "en": {
+        "question": "Which singer gave his name to a graffiti-covered wall in Prague?",
+        "reponse": "John Lennon",
+        "fausses": ["Bob Dylan", "David Bowie"]
+      },
+      "cs": {
+        "question": "Po kterém zpěvákovi se jmenuje zeď plná graffiti v Praze?",
+        "reponse": "Po Johnu Lennonovi",
+        "fausses": ["Po Bobu Dylanovi", "Po Davidu Bowiem"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel surnom donne-t-on souvent à Prague ?",
+        "reponse": "La ville aux cent clochers",
+        "fausses": ["La Ville éternelle", "La Ville lumière"]
+      },
+      "en": {
+        "question": "Which nickname is often given to Prague?",
+        "reponse": "The city of a hundred spires",
+        "fausses": ["The Eternal City", "The City of Light"]
+      },
+      "cs": {
+        "question": "Jak se Praze často přezdívá?",
+        "reponse": "Stověžatá",
+        "fausses": ["Věčné město", "Město světel"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel soldat naïf est le héros du roman de Jaroslav Hašek ?",
+        "reponse": "Švejk",
+        "fausses": ["Kocourek", "Babinský"]
+      },
+      "en": {
+        "question": "Which naive soldier is the hero of Jaroslav Hašek’s novel?",
+        "reponse": "Švejk",
+        "fausses": ["Kocourek", "Babinský"]
+      },
+      "cs": {
+        "question": "Který voják je hrdinou románu Jaroslava Haška?",
+        "reponse": "Josef Švejk",
+        "fausses": ["Kocourek", "Babinský"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel suffixe internet est celui de la République tchèque ?",
+        "reponse": ".cz",
+        "fausses": [".ch", ".tc"]
+      },
+      "en": {
+        "question": "What is the Czech Republic’s internet domain?",
+        "reponse": ".cz",
+        "fausses": [".ch", ".tc"]
+      },
+      "cs": {
+        "question": "Jakou internetovou doménu má Česká republika?",
+        "reponse": ".cz",
+        "fausses": [".ch", ".tc"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel métier exerçait Václav Havel avant la politique ?",
+        "reponse": "Dramaturge",
+        "fausses": ["Architecte", "Médecin"]
+      },
+      "en": {
+        "question": "What was Václav Havel’s profession before politics?",
+        "reponse": "Playwright",
+        "fausses": ["Architect", "Doctor"]
+      },
+      "cs": {
+        "question": "Čím byl Václav Havel, než vstoupil do politiky?",
+        "reponse": "Dramatikem",
+        "fausses": ["Architektem", "Lékařem"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Sur quelle grande place de Prague se dresse une statue équestre de saint Venceslas ?",
+        "reponse": "La place Venceslas",
+        "fausses": ["La place de la Vieille-Ville", "La place Charles"]
+      },
+      "en": {
+        "question": "On which big Prague square is there an equestrian statue of Saint Wenceslas?",
+        "reponse": "Wenceslas Square",
+        "fausses": ["Old Town Square", "Charles Square"]
+      },
+      "cs": {
+        "question": "Na kterém pražském náměstí stojí jezdecká socha svatého Václava?",
+        "reponse": "Na Václavském",
+        "fausses": ["Na Staroměstském", "Na Karlově"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quel siècle date l’horloge astronomique de Prague ?",
+        "reponse": "Le XVe siècle",
+        "fausses": ["Le XIIe siècle", "Le XVIIIe siècle"],
+        "precision": "Elle date de 1410."
+      },
+      "en": {
+        "question": "Which century does Prague’s astronomical clock date from?",
+        "reponse": "The 15th century",
+        "fausses": ["The 12th century", "The 18th century"],
+        "precision": "It dates from 1410."
+      },
+      "cs": {
+        "question": "Ze kterého století pochází pražský orloj?",
+        "reponse": "Z 15. století",
+        "fausses": ["Z 12. století", "Z 18. století"],
+        "precision": "Je z roku 1410."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle région tchèque est la plus connue pour son vin ?",
+        "reponse": "La Moravie",
+        "fausses": ["La Silésie", "La Bohême du Nord"]
+      },
+      "en": {
+        "question": "Which Czech region is best known for its wine?",
+        "reponse": "Moravia",
+        "fausses": ["Silesia", "North Bohemia"]
+      },
+      "cs": {
+        "question": "Která česká oblast je nejznámější svým vínem?",
+        "reponse": "Morava",
+        "fausses": ["Slezsko", "Severní Čechy"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel rabbin aurait créé le Golem de Prague, selon la légende ?",
+        "reponse": "Rabbi Löw",
+        "fausses": ["Rachi", "Maïmonide"]
+      },
+      "en": {
+        "question": "According to legend, which rabbi created the Golem of Prague?",
+        "reponse": "Rabbi Loew",
+        "fausses": ["Rashi", "Maimonides"]
+      },
+      "cs": {
+        "question": "Který rabín podle pověsti stvořil pražského Golema?",
+        "reponse": "Rabi Löw",
+        "fausses": ["Raši", "Maimonides"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel objet Otto Wichterle a-t-il inventé pour les myopes ?",
+        "reponse": "Les lentilles de contact souples",
+        "fausses": ["Les lunettes à double foyer", "Le monocle"]
+      },
+      "en": {
+        "question": "What did Otto Wichterle invent for people with poor eyesight?",
+        "reponse": "Soft contact lenses",
+        "fausses": ["Bifocal glasses", "The monocle"]
+      },
+      "cs": {
+        "question": "Co vynalezl Otto Wichterle pro lidi se špatným zrakem?",
+        "reponse": "Měkké kontaktní čočky",
+        "fausses": ["Bifokální brýle", "Monokl"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui fut le premier président de la Tchécoslovaquie ?",
+        "reponse": "Tomáš Masaryk",
+        "fausses": ["Edvard Beneš", "Klement Gottwald"]
+      },
+      "en": {
+        "question": "Who was the first president of Czechoslovakia?",
+        "reponse": "Tomáš Masaryk",
+        "fausses": ["Edvard Beneš", "Klement Gottwald"]
+      },
+      "cs": {
+        "question": "Kdo byl prvním prezidentem Československa?",
+        "reponse": "Tomáš Garrigue Masaryk",
+        "fausses": ["Edvard Beneš", "Klement Gottwald"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "En quelle année la Tchécoslovaquie est-elle née ?",
+        "reponse": "1918",
+        "fausses": ["1945", "1901"]
+      },
+      "en": {
+        "question": "In which year was Czechoslovakia founded?",
+        "reponse": "1918",
+        "fausses": ["1945", "1901"]
+      },
+      "cs": {
+        "question": "Ve kterém roce vzniklo Československo?",
+        "reponse": "1918",
+        "fausses": ["1945", "1901"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel cycle de Smetana contient le poème symphonique « La Moldau » ?",
+        "reponse": "Má vlast",
+        "fausses": ["Moravské dvojzpěvy", "Slovanské tance"],
+        "precision": "Le titre signifie « Ma patrie »."
+      },
+      "en": {
+        "question": "Which Smetana cycle includes the tone poem “Vltava”?",
+        "reponse": "Má vlast",
+        "fausses": ["Moravské dvojzpěvy", "Slovanské tance"],
+        "precision": "The title means “My Homeland”."
+      },
+      "cs": {
+        "question": "Který Smetanův cyklus obsahuje symfonickou báseň „Vltava“?",
+        "reponse": "Má vlast",
+        "fausses": ["Moravské dvojzpěvy", "Slovanské tance"],
+        "precision": "Poprvé celý zazněl v roce 1882."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle joueuse tchèque a gagné Wimbledon en 2011 et en 2014 ?",
+        "reponse": "Petra Kvitová",
+        "fausses": ["Karolína Plíšková", "Barbora Krejčíková"]
+      },
+      "en": {
+        "question": "Which Czech player won Wimbledon in 2011 and 2014?",
+        "reponse": "Petra Kvitová",
+        "fausses": ["Karolína Plíšková", "Barbora Krejčíková"]
+      },
+      "cs": {
+        "question": "Která česká tenistka vyhrála Wimbledon v letech 2011 a 2014?",
+        "reponse": "Petra Kvitová",
+        "fausses": ["Karolína Plíšková", "Barbora Krejčíková"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Où l’équipe tchèque de hockey a-t-elle gagné l’or olympique en 1998 ?",
+        "reponse": "Nagano",
+        "fausses": ["Salt Lake City", "Lillehammer"]
+      },
+      "en": {
+        "question": "Where did the Czech ice hockey team win Olympic gold in 1998?",
+        "reponse": "Nagano",
+        "fausses": ["Salt Lake City", "Lillehammer"]
+      },
+      "cs": {
+        "question": "Kde čeští hokejisté získali v roce 1998 olympijské zlato?",
+        "reponse": "V Naganu",
+        "fausses": ["V Salt Lake City", "V Lillehammeru"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel footballeur a donné son nom à un penalty tiré en douceur au centre ?",
+        "reponse": "Antonín Panenka",
+        "fausses": ["Josef Masopust", "Jan Koller"],
+        "precision": "En finale de l’Euro 1976."
+      },
+      "en": {
+        "question": "Which footballer gave his name to a softly chipped penalty?",
+        "reponse": "Antonín Panenka",
+        "fausses": ["Josef Masopust", "Jan Koller"],
+        "precision": "In the Euro 1976 final."
+      },
+      "cs": {
+        "question": "Po kterém fotbalistovi se jmenuje penalta zahraná jemným dloubákem?",
+        "reponse": "Po Antonínu Panenkovi",
+        "fausses": ["Po Josefu Masopustovi", "Po Janu Kollerovi"],
+        "precision": "Ve finále mistrovství Evropy 1976."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville thermale accueille un grand festival de cinéma en juillet ?",
+        "reponse": "Karlovy Vary",
+        "fausses": ["Mariánské Lázně", "Luhačovice"]
+      },
+      "en": {
+        "question": "Which spa town hosts a major film festival in July?",
+        "reponse": "Karlovy Vary",
+        "fausses": ["Mariánské Lázně", "Luhačovice"]
+      },
+      "cs": {
+        "question": "Které lázeňské město hostí v červenci velký filmový festival?",
+        "reponse": "Karlovy Vary",
+        "fausses": ["Mariánské Lázně", "Luhačovice"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle liqueur aux herbes vient de Karlovy Vary ?",
+        "reponse": "La Becherovka",
+        "fausses": ["La slivovice", "Le Jägermeister"]
+      },
+      "en": {
+        "question": "Which herbal liqueur comes from Karlovy Vary?",
+        "reponse": "Becherovka",
+        "fausses": ["Slivovitz", "Jägermeister"]
+      },
+      "cs": {
+        "question": "Který bylinný likér pochází z Karlových Varů?",
+        "reponse": "Becherovka",
+        "fausses": ["Slivovice", "Jägermeister"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville tchèque est le berceau de la bière Budweiser Budvar ?",
+        "reponse": "České Budějovice",
+        "fausses": ["Hradec Králové", "Liberec"]
+      },
+      "en": {
+        "question": "Which Czech town is the home of Budweiser Budvar beer?",
+        "reponse": "České Budějovice",
+        "fausses": ["Hradec Králové", "Liberec"]
+      },
+      "cs": {
+        "question": "Ve kterém městě se vaří pivo Budweiser Budvar?",
+        "reponse": "V Českých Budějovicích",
+        "fausses": ["V Hradci Králové", "V Liberci"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel empereur a fondé l’université de Prague en 1348 ?",
+        "reponse": "Charles IV",
+        "fausses": ["Rodolphe II", "Sigismond"]
+      },
+      "en": {
+        "question": "Which emperor founded Prague’s university in 1348?",
+        "reponse": "Charles IV",
+        "fausses": ["Rudolf II", "Sigismund"]
+      },
+      "cs": {
+        "question": "Který císař založil v roce 1348 pražskou univerzitu?",
+        "reponse": "Karel IV.",
+        "fausses": ["Rudolf II.", "Zikmund"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle entreprise de chaussures a fait la fortune de la ville de Zlín ?",
+        "reponse": "Baťa",
+        "fausses": ["Adidas", "Salamander"]
+      },
+      "en": {
+        "question": "Which shoe company made the town of Zlín prosperous?",
+        "reponse": "Bata",
+        "fausses": ["Adidas", "Salamander"]
+      },
+      "cs": {
+        "question": "Která obuvnická firma proslavila Zlín?",
+        "reponse": "Baťa",
+        "fausses": ["Adidas", "Salamander"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel soda tchèque a été créé comme rival du Coca-Cola ?",
+        "reponse": "La Kofola",
+        "fausses": ["L’Almdudler", "Le Mattoni"]
+      },
+      "en": {
+        "question": "Which Czech soft drink was created as a rival to Coca-Cola?",
+        "reponse": "Kofola",
+        "fausses": ["Almdudler", "Mattoni"]
+      },
+      "cs": {
+        "question": "Která česká limonáda vznikla jako konkurent Coca-Coly?",
+        "reponse": "Kofola",
+        "fausses": ["Almdudler", "Mattoni"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel grand fleuve prend sa source dans les monts des Géants ?",
+        "reponse": "L’Elbe",
+        "fausses": ["Le Danube", "L’Oder"]
+      },
+      "en": {
+        "question": "Which major river rises in the Giant Mountains?",
+        "reponse": "The Elbe",
+        "fausses": ["The Danube", "The Oder"]
+      },
+      "cs": {
+        "question": "Která velká řeka pramení v Krkonoších?",
+        "reponse": "Labe",
+        "fausses": ["Dunaj", "Odra"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel opéra Mozart a-t-il créé à Prague en 1787 ?",
+        "reponse": "Don Giovanni",
+        "fausses": ["La Flûte enchantée", "Così fan tutte"]
+      },
+      "en": {
+        "question": "Which Mozart opera premiered in Prague in 1787?",
+        "reponse": "Don Giovanni",
+        "fausses": ["The Magic Flute", "Così fan tutte"]
+      },
+      "cs": {
+        "question": "Která Mozartova opera měla v roce 1787 premiéru v Praze?",
+        "reponse": "Don Giovanni",
+        "fausses": ["Kouzelná flétna", "Così fan tutte"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel monument parisien a inspiré la tour de la colline de Petřín ?",
+        "reponse": "La tour Eiffel",
+        "fausses": ["L’Arc de triomphe", "La tour Montparnasse"]
+      },
+      "en": {
+        "question": "Which Paris landmark inspired the tower on Petřín hill?",
+        "reponse": "The Eiffel Tower",
+        "fausses": ["The Arc de Triomphe", "Montparnasse Tower"]
+      },
+      "cs": {
+        "question": "Která pařížská stavba byla vzorem pro Petřínskou rozhlednu?",
+        "reponse": "Eiffelova věž",
+        "fausses": ["Vítězný oblouk", "Tour Montparnasse"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment surnomme-t-on l’immeuble tout en courbes de Frank Gehry à Prague ?",
+        "reponse": "La Maison dansante",
+        "fausses": ["La Maison à la Vierge noire", "La Maison municipale"]
+      },
+      "en": {
+        "question": "What is Frank Gehry’s curvy building in Prague called?",
+        "reponse": "The Dancing House",
+        "fausses": ["The House of the Black Madonna", "The Municipal House"]
+      },
+      "cs": {
+        "question": "Jak se říká zakřivené budově Franka Gehryho v Praze?",
+        "reponse": "Tančící dům",
+        "fausses": ["Dům U Černé Matky Boží", "Obecní dům"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel saint est le patron de la Bohême ?",
+        "reponse": "Saint Venceslas",
+        "fausses": ["Saint Georges", "Saint Étienne"]
+      },
+      "en": {
+        "question": "Who is the patron saint of Bohemia?",
+        "reponse": "Saint Wenceslas",
+        "fausses": ["Saint George", "Saint Stephen"]
+      },
+      "cs": {
+        "question": "Který světec je hlavním patronem českých zemí?",
+        "reponse": "Svatý Václav",
+        "fausses": ["Svatý Jiří", "Svatý Štěpán"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel sport mécanique a fait connaître le circuit de Brno ?",
+        "reponse": "La moto",
+        "fausses": ["La Formule 1", "Le rallye-raid"]
+      },
+      "en": {
+        "question": "Which motorsport is the Brno circuit famous for?",
+        "reponse": "Motorcycle racing",
+        "fausses": ["Formula One", "Rally raid"]
+      },
+      "cs": {
+        "question": "Který motoristický závod proslavil okruh v Brně?",
+        "reponse": "Grand Prix motocyklů",
+        "fausses": ["Formule 1", "Rallye Dakar"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quel quartier de Prague se trouve le vieux cimetière juif ?",
+        "reponse": "Josefov",
+        "fausses": ["Žižkov", "Smíchov"]
+      },
+      "en": {
+        "question": "In which part of Prague is the Old Jewish Cemetery?",
+        "reponse": "Josefov",
+        "fausses": ["Žižkov", "Smíchov"]
+      },
+      "cs": {
+        "question": "Ve které pražské čtvrti je Starý židovský hřbitov?",
+        "reponse": "V Josefově",
+        "fausses": ["Na Žižkově", "Na Smíchově"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle est la première phrase de l’hymne tchèque ?",
+        "reponse": "Kde domov můj",
+        "fausses": ["Nad Tatrou sa blýska", "Hej, Slované"],
+        "precision": "Le titre signifie « Où est ma patrie ? »."
+      },
+      "en": {
+        "question": "What is the title of the Czech national anthem?",
+        "reponse": "Kde domov můj",
+        "fausses": ["Nad Tatrou sa blýska", "Hej, Slované"],
+        "precision": "It means “Where is my home?”."
+      },
+      "cs": {
+        "question": "Jak se jmenuje česká hymna?",
+        "reponse": "Kde domov můj",
+        "fausses": ["Nad Tatrou sa blýska", "Hej, Slované"],
+        "precision": "Hudbu složil František Škroup."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel poète tchèque a reçu le prix Nobel de littérature en 1984 ?",
+        "reponse": "Jaroslav Seifert",
+        "fausses": ["Vítězslav Nezval", "Vladimír Holan"]
+      },
+      "en": {
+        "question": "Which Czech poet won the Nobel Prize in Literature in 1984?",
+        "reponse": "Jaroslav Seifert",
+        "fausses": ["Vítězslav Nezval", "Vladimír Holan"]
+      },
+      "cs": {
+        "question": "Který český básník získal v roce 1984 Nobelovu cenu za literaturu?",
+        "reponse": "Jaroslav Seifert",
+        "fausses": ["Vítězslav Nezval", "Vladimír Holan"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel chimiste tchèque a reçu le prix Nobel en 1959 ?",
+        "reponse": "Jaroslav Heyrovský",
+        "fausses": ["Antonín Holý", "Bohuslav Brauner"],
+        "precision": "Pour la polarographie."
+      },
+      "en": {
+        "question": "Which Czech chemist won the Nobel Prize in 1959?",
+        "reponse": "Jaroslav Heyrovský",
+        "fausses": ["Antonín Holý", "Bohuslav Brauner"],
+        "precision": "For polarography."
+      },
+      "cs": {
+        "question": "Který český chemik získal v roce 1959 Nobelovu cenu?",
+        "reponse": "Jaroslav Heyrovský",
+        "fausses": ["Antonín Holý", "Bohuslav Brauner"],
+        "precision": "Za polarografii."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel produit de cuisine a été inventé à Dačice en 1843 ?",
+        "reponse": "Le sucre en morceaux",
+        "fausses": ["La levure chimique", "Le bouillon cube"]
+      },
+      "en": {
+        "question": "Which kitchen product was invented in Dačice in 1843?",
+        "reponse": "The sugar cube",
+        "fausses": ["Baking powder", "The stock cube"]
+      },
+      "cs": {
+        "question": "Co bylo vynalezeno v Dačicích v roce 1843?",
+        "reponse": "Kostkový cukr",
+        "fausses": ["Kypřicí prášek", "Kostka bujónu"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel compositeur a écrit l’opéra « Jenůfa » ?",
+        "reponse": "Leoš Janáček",
+        "fausses": ["Bohuslav Martinů", "Bedřich Smetana"]
+      },
+      "en": {
+        "question": "Which composer wrote the opera “Jenůfa”?",
+        "reponse": "Leoš Janáček",
+        "fausses": ["Bohuslav Martinů", "Bedřich Smetana"]
+      },
+      "cs": {
+        "question": "Který skladatel napsal operu „Její pastorkyňa“ (Jenůfa)?",
+        "reponse": "Leoš Janáček",
+        "fausses": ["Bohuslav Martinů", "Bedřich Smetana"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quel compositeur est l’opéra « Rusalka » ?",
+        "reponse": "Antonín Dvořák",
+        "fausses": ["Zdeněk Fibich", "Leoš Janáček"]
+      },
+      "en": {
+        "question": "Who composed the opera “Rusalka”?",
+        "reponse": "Antonín Dvořák",
+        "fausses": ["Zdeněk Fibich", "Leoš Janáček"]
+      },
+      "cs": {
+        "question": "Kdo složil operu „Rusalka“?",
+        "reponse": "Antonín Dvořák",
+        "fausses": ["Zdeněk Fibich", "Leoš Janáček"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « Trains étroitement surveillés », Oscar du film étranger en 1968 ?",
+        "reponse": "Jiří Menzel",
+        "fausses": ["Miloš Forman", "Věra Chytilová"]
+      },
+      "en": {
+        "question": "Who directed “Closely Watched Trains”, which won the foreign-language Oscar in 1968?",
+        "reponse": "Jiří Menzel",
+        "fausses": ["Miloš Forman", "Věra Chytilová"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Ostře sledované vlaky“, oceněné v roce 1968 Oscarem?",
+        "reponse": "Jiří Menzel",
+        "fausses": ["Miloš Forman", "Věra Chytilová"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle gymnaste tchécoslovaque a gagné sept médailles d’or olympiques ?",
+        "reponse": "Věra Čáslavská",
+        "fausses": ["Eva Bosáková", "Dana Zátopková"],
+        "precision": "À Tokyo et à Mexico."
+      },
+      "en": {
+        "question": "Which Czechoslovak gymnast won seven Olympic gold medals?",
+        "reponse": "Věra Čáslavská",
+        "fausses": ["Eva Bosáková", "Dana Zátopková"],
+        "precision": "In Tokyo and Mexico City."
+      },
+      "cs": {
+        "question": "Která československá gymnastka získala sedm zlatých olympijských medailí?",
+        "reponse": "Věra Čáslavská",
+        "fausses": ["Eva Bosáková", "Dana Zátopková"],
+        "precision": "V Tokiu a v Mexiku."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel illustrateur a dessiné le soldat Švejk ?",
+        "reponse": "Josef Lada",
+        "fausses": ["Mikoláš Aleš", "Jiří Trnka"]
+      },
+      "en": {
+        "question": "Which illustrator drew the soldier Švejk?",
+        "reponse": "Josef Lada",
+        "fausses": ["Mikoláš Aleš", "Jiří Trnka"]
+      },
+      "cs": {
+        "question": "Který malíř nakreslil vojáka Švejka?",
+        "reponse": "Josef Lada",
+        "fausses": ["Mikoláš Aleš", "Jiří Trnka"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel astronome danois est enterré à Prague ?",
+        "reponse": "Tycho Brahe",
+        "fausses": ["Ole Rømer", "Johannes Kepler"],
+        "precision": "Dans l’église Notre-Dame de Týn."
+      },
+      "en": {
+        "question": "Which Danish astronomer is buried in Prague?",
+        "reponse": "Tycho Brahe",
+        "fausses": ["Ole Rømer", "Johannes Kepler"],
+        "precision": "In the Church of Our Lady before Týn."
+      },
+      "cs": {
+        "question": "Který dánský astronom je pohřben v Praze?",
+        "reponse": "Tycho Brahe",
+        "fausses": ["Ole Rømer", "Johannes Kepler"],
+        "precision": "V Týnském chrámu."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle princesse légendaire aurait prédit la gloire de Prague ?",
+        "reponse": "Libuše",
+        "fausses": ["Drahomíra", "Vlasta"]
+      },
+      "en": {
+        "question": "Which legendary princess is said to have foretold Prague’s glory?",
+        "reponse": "Libuše",
+        "fausses": ["Drahomíra", "Vlasta"]
+      },
+      "cs": {
+        "question": "Která bájná kněžna předpověděla slávu Prahy?",
+        "reponse": "Libuše",
+        "fausses": ["Drahomíra", "Vlasta"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel chef borgne menait les armées hussites ?",
+        "reponse": "Jan Žižka",
+        "fausses": ["Prokop Holý", "Georges de Poděbrady"]
+      },
+      "en": {
+        "question": "Which one-eyed leader commanded the Hussite armies?",
+        "reponse": "Jan Žižka",
+        "fausses": ["Prokop Holý", "George of Poděbrady"]
+      },
+      "cs": {
+        "question": "Který jednooký vojevůdce velel husitům?",
+        "reponse": "Jan Žižka",
+        "fausses": ["Prokop Holý", "Jiří z Poděbrad"]
+      }
     }
   ]
 }

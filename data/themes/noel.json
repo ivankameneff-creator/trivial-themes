@@ -593,6 +593,909 @@
         "reponse": "František z Assisi",
         "fausses": ["Antonín z Padovy", "Benedikt z Nursie"]
       }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quelle couleur est le costume habituel du père Noël ?",
+        "reponse": "Rouge",
+        "fausses": ["Bleu", "Jaune"]
+      },
+      "en": {
+        "question": "What colour is Santa’s usual suit?",
+        "reponse": "Red",
+        "fausses": ["Blue", "Yellow"]
+      },
+      "cs": {
+        "question": "Jakou barvu má obvyklý oblek Santa Clause?",
+        "reponse": "Červenou",
+        "fausses": ["Modrou", "Žlutou"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que place-t-on traditionnellement au sommet du sapin ?",
+        "reponse": "Une étoile",
+        "fausses": ["Une cloche", "Une bougie"]
+      },
+      "en": {
+        "question": "What traditionally goes on top of the Christmas tree?",
+        "reponse": "A star",
+        "fausses": ["A bell", "A candle"]
+      },
+      "cs": {
+        "question": "Co se tradičně dává na špičku vánočního stromku?",
+        "reponse": "Hvězda",
+        "fausses": ["Zvon", "Svíčka"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle chanson anglaise a donné « Vive le vent » en français et « Rolničky » en tchèque ?",
+        "reponse": "Jingle Bells",
+        "fausses": ["Deck the Halls", "Joy to the World"]
+      },
+      "en": {
+        "question": "Which song is known as “Vive le vent” in French and “Rolničky” in Czech?",
+        "reponse": "Jingle Bells",
+        "fausses": ["Deck the Halls", "Joy to the World"]
+      },
+      "cs": {
+        "question": "Která anglická píseň se česky zpívá jako „Rolničky“?",
+        "reponse": "Jingle Bells",
+        "fausses": ["Deck the Halls", "Joy to the World"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui chante « All I Want for Christmas Is You » ?",
+        "reponse": "Mariah Carey",
+        "fausses": ["Whitney Houston", "Céline Dion"]
+      },
+      "en": {
+        "question": "Who sings “All I Want for Christmas Is You”?",
+        "reponse": "Mariah Carey",
+        "fausses": ["Whitney Houston", "Céline Dion"]
+      },
+      "cs": {
+        "question": "Kdo zpívá „All I Want for Christmas Is You“?",
+        "reponse": "Mariah Carey",
+        "fausses": ["Whitney Houston", "Céline Dion"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel groupe a chanté « Last Christmas » ?",
+        "reponse": "Wham!",
+        "fausses": ["ABBA", "Queen"]
+      },
+      "en": {
+        "question": "Which band sang “Last Christmas”?",
+        "reponse": "Wham!",
+        "fausses": ["ABBA", "Queen"]
+      },
+      "cs": {
+        "question": "Která skupina nazpívala „Last Christmas“?",
+        "reponse": "Wham!",
+        "fausses": ["ABBA", "Queen"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quel pays les Rois mages apportent-ils les cadeaux le 6 janvier ?",
+        "reponse": "L’Espagne",
+        "fausses": ["L’Allemagne", "La Suède"]
+      },
+      "en": {
+        "question": "In which country do the Three Kings bring presents on 6 January?",
+        "reponse": "Spain",
+        "fausses": ["Germany", "Sweden"]
+      },
+      "cs": {
+        "question": "Ve které zemi nosí dárky 6. ledna Tři králové?",
+        "reponse": "Ve Španělsku",
+        "fausses": ["V Německu", "Ve Švédsku"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À quelle saison fête-t-on Noël en Australie ?",
+        "reponse": "En été",
+        "fausses": ["En hiver", "Au printemps"]
+      },
+      "en": {
+        "question": "In which season is Christmas in Australia?",
+        "reponse": "Summer",
+        "fausses": ["Winter", "Spring"]
+      },
+      "cs": {
+        "question": "Ve kterém ročním období se slaví Vánoce v Austrálii?",
+        "reponse": "V létě",
+        "fausses": ["V zimě", "Na jaře"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que cache-t-on dans la galette des Rois ?",
+        "reponse": "Une fève",
+        "fausses": ["Une clé", "Un bonbon"]
+      },
+      "en": {
+        "question": "What is hidden in the French “galette des Rois”?",
+        "reponse": "A small charm",
+        "fausses": ["A key", "A sweet"]
+      },
+      "cs": {
+        "question": "Co se ukrývá ve francouzském tříkrálovém koláči?",
+        "reponse": "Malá figurka",
+        "fausses": ["Klíč", "Bonbon"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel ange annonce à Marie la naissance de Jésus ?",
+        "reponse": "Gabriel",
+        "fausses": ["Michel", "Raphaël"]
+      },
+      "en": {
+        "question": "Which angel tells Mary that Jesus will be born?",
+        "reponse": "Gabriel",
+        "fausses": ["Michael", "Raphael"]
+      },
+      "cs": {
+        "question": "Který anděl oznámil Marii narození Ježíše?",
+        "reponse": "Gabriel",
+        "fausses": ["Michael", "Rafael"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel est le métier de Joseph ?",
+        "reponse": "Charpentier",
+        "fausses": ["Pêcheur", "Berger"]
+      },
+      "en": {
+        "question": "What was Joseph’s trade?",
+        "reponse": "Carpenter",
+        "fausses": ["Fisherman", "Shepherd"]
+      },
+      "cs": {
+        "question": "Jaké povolání měl Josef?",
+        "reponse": "Tesař",
+        "fausses": ["Rybář", "Pastýř"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Avec quel fruit fait-on les marrons glacés ?",
+        "reponse": "La châtaigne",
+        "fausses": ["La noix", "La datte"]
+      },
+      "en": {
+        "question": "What are marrons glacés made from?",
+        "reponse": "Chestnuts",
+        "fausses": ["Walnuts", "Dates"]
+      },
+      "cs": {
+        "question": "Z čeho se vyrábějí kandované „marrons glacés“?",
+        "reponse": "Z kaštanů",
+        "fausses": ["Z ořechů", "Z datlí"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle volaille farcie est un classique du repas de Noël ?",
+        "reponse": "La dinde",
+        "fausses": ["Le faisan", "La caille"]
+      },
+      "en": {
+        "question": "Which stuffed bird is a classic Christmas dinner in France and Britain?",
+        "reponse": "Turkey",
+        "fausses": ["Pheasant", "Quail"]
+      },
+      "cs": {
+        "question": "Který nadívaný pták je klasikou vánočního oběda v Británii a ve Francii?",
+        "reponse": "Krocan",
+        "fausses": ["Bažant", "Křepelka"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Lequel de ces noms n’est pas celui d’un Roi mage ?",
+        "reponse": "Ponce",
+        "fausses": ["Gaspard", "Melchior"],
+        "precision": "Le troisième est Balthazar."
+      },
+      "en": {
+        "question": "Which of these is not one of the Three Wise Men?",
+        "reponse": "Pontius",
+        "fausses": ["Caspar", "Melchior"],
+        "precision": "The third is Balthazar."
+      },
+      "cs": {
+        "question": "Které jméno nepatří žádnému ze Tří králů?",
+        "reponse": "Pontius",
+        "fausses": ["Kašpar", "Melichar"],
+        "precision": "Třetí je Baltazar."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel objet rempli de bonbons casse-t-on à Noël au Mexique ?",
+        "reponse": "Une piñata",
+        "fausses": ["Un tambour", "Un sabot"]
+      },
+      "en": {
+        "question": "Which sweet-filled object is broken at Christmas in Mexico?",
+        "reponse": "A piñata",
+        "fausses": ["A drum", "A clog"]
+      },
+      "cs": {
+        "question": "Který předmět plný sladkostí se rozbíjí o Vánocích v Mexiku?",
+        "reponse": "Piñata",
+        "fausses": ["Buben", "Dřevák"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qu’accroche-t-on près de la cheminée dans les pays anglophones ?",
+        "reponse": "Des chaussettes",
+        "fausses": ["Des gants", "Des écharpes"]
+      },
+      "en": {
+        "question": "What do children hang by the fireplace in English-speaking countries?",
+        "reponse": "Stockings",
+        "fausses": ["Gloves", "Scarves"]
+      },
+      "cs": {
+        "question": "Co věší děti ke krbu v anglicky mluvících zemích?",
+        "reponse": "Punčochy",
+        "fausses": ["Rukavice", "Šály"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle épice donne son goût au pain d’épices ?",
+        "reponse": "Le gingembre",
+        "fausses": ["Le safran", "Le poivre"]
+      },
+      "en": {
+        "question": "Which spice gives gingerbread its name in English?",
+        "reponse": "Ginger",
+        "fausses": ["Saffron", "Pepper"]
+      },
+      "cs": {
+        "question": "Které koření dalo jméno anglickému perníku „gingerbread“?",
+        "reponse": "Zázvor",
+        "fausses": ["Šafrán", "Pepř"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a rendu célèbre « Petit Papa Noël » en 1946 ?",
+        "reponse": "Tino Rossi",
+        "fausses": ["Charles Trenet", "Yves Montand"]
+      },
+      "en": {
+        "question": "Which singer made the French song “Petit Papa Noël” famous in 1946?",
+        "reponse": "Tino Rossi",
+        "fausses": ["Charles Trenet", "Yves Montand"]
+      },
+      "cs": {
+        "question": "Kdo v roce 1946 proslavil francouzskou píseň „Petit Papa Noël“?",
+        "reponse": "Tino Rossi",
+        "fausses": ["Charles Trenet", "Yves Montand"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a composé « White Christmas » ?",
+        "reponse": "Irving Berlin",
+        "fausses": ["Cole Porter", "George Gershwin"]
+      },
+      "en": {
+        "question": "Who wrote the song “White Christmas”?",
+        "reponse": "Irving Berlin",
+        "fausses": ["Cole Porter", "George Gershwin"]
+      },
+      "cs": {
+        "question": "Kdo složil píseň „White Christmas“?",
+        "reponse": "Irving Berlin",
+        "fausses": ["Cole Porter", "George Gershwin"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel chanteur a fait de « White Christmas » un succès mondial ?",
+        "reponse": "Bing Crosby",
+        "fausses": ["Frank Sinatra", "Dean Martin"]
+      },
+      "en": {
+        "question": "Which singer made “White Christmas” a worldwide hit?",
+        "reponse": "Bing Crosby",
+        "fausses": ["Frank Sinatra", "Dean Martin"]
+      },
+      "cs": {
+        "question": "Který zpěvák proslavil „White Christmas“ po celém světě?",
+        "reponse": "Bing Crosby",
+        "fausses": ["Frank Sinatra", "Dean Martin"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel compositeur a écrit « Le Messie », souvent chanté à Noël ?",
+        "reponse": "Haendel",
+        "fausses": ["Haydn", "Vivaldi"]
+      },
+      "en": {
+        "question": "Which composer wrote the “Messiah”, often sung at Christmas?",
+        "reponse": "Handel",
+        "fausses": ["Haydn", "Vivaldi"]
+      },
+      "cs": {
+        "question": "Který skladatel napsal „Mesiáše“, často uváděného o Vánocích?",
+        "reponse": "Händel",
+        "fausses": ["Haydn", "Vivaldi"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De qui est l’« Oratorio de Noël » de 1734 ?",
+        "reponse": "Johann Sebastian Bach",
+        "fausses": ["Georg Philipp Telemann", "Wolfgang Amadeus Mozart"]
+      },
+      "en": {
+        "question": "Who composed the 1734 “Christmas Oratorio”?",
+        "reponse": "Johann Sebastian Bach",
+        "fausses": ["Georg Philipp Telemann", "Wolfgang Amadeus Mozart"]
+      },
+      "cs": {
+        "question": "Kdo složil „Vánoční oratorium“ z roku 1734?",
+        "reponse": "Johann Sebastian Bach",
+        "fausses": ["Georg Philipp Telemann", "Wolfgang Amadeus Mozart"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a écrit « La Petite Fille aux allumettes » ?",
+        "reponse": "Hans Christian Andersen",
+        "fausses": ["Les frères Grimm", "Charles Perrault"]
+      },
+      "en": {
+        "question": "Who wrote “The Little Match Girl”?",
+        "reponse": "Hans Christian Andersen",
+        "fausses": ["The Brothers Grimm", "Charles Perrault"]
+      },
+      "cs": {
+        "question": "Kdo napsal „Děvčátko se sirkami“?",
+        "reponse": "Hans Christian Andersen",
+        "fausses": ["Bratři Grimmové", "Charles Perrault"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien d’esprits de Noël visitent Scrooge, sans compter Marley ?",
+        "reponse": "Trois",
+        "fausses": ["Deux", "Quatre"]
+      },
+      "en": {
+        "question": "How many Christmas spirits visit Scrooge, not counting Marley?",
+        "reponse": "Three",
+        "fausses": ["Two", "Four"]
+      },
+      "cs": {
+        "question": "Kolik vánočních duchů navštíví Scrooge, když nepočítáme Marleyho?",
+        "reponse": "Tři",
+        "fausses": ["Dva", "Čtyři"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Près de quelle ville Kevin est-il oublié dans « Maman, j’ai raté l’avion ! » ?",
+        "reponse": "Chicago",
+        "fausses": ["New York", "Boston"]
+      },
+      "en": {
+        "question": "Near which city is Kevin left behind in “Home Alone”?",
+        "reponse": "Chicago",
+        "fausses": ["New York", "Boston"]
+      },
+      "cs": {
+        "question": "U kterého města zůstane Kevin zapomenutý ve filmu „Sám doma“?",
+        "reponse": "U Chicaga",
+        "fausses": ["U New Yorku", "U Bostonu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel personnage découvre Noël dans « L’Étrange Noël de monsieur Jack » ?",
+        "reponse": "Jack Skellington",
+        "fausses": ["Edward aux mains d’argent", "Beetlejuice"]
+      },
+      "en": {
+        "question": "Who discovers Christmas in “The Nightmare Before Christmas”?",
+        "reponse": "Jack Skellington",
+        "fausses": ["Edward Scissorhands", "Beetlejuice"]
+      },
+      "cs": {
+        "question": "Kdo objeví Vánoce v „Ukradených Vánocích“ Tima Burtona?",
+        "reponse": "Jack Skellington",
+        "fausses": ["Střihoruký Edward", "Beetlejuice"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a réalisé « La vie est belle » en 1946, classique de Noël ?",
+        "reponse": "Frank Capra",
+        "fausses": ["John Ford", "Billy Wilder"]
+      },
+      "en": {
+        "question": "Who directed the 1946 Christmas classic “It’s a Wonderful Life”?",
+        "reponse": "Frank Capra",
+        "fausses": ["John Ford", "Billy Wilder"]
+      },
+      "cs": {
+        "question": "Kdo režíroval vánoční klasiku „Život je krásný“ z roku 1946?",
+        "reponse": "Frank Capra",
+        "fausses": ["John Ford", "Billy Wilder"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur joue Buddy dans le film « Elfe » ?",
+        "reponse": "Will Ferrell",
+        "fausses": ["Jim Carrey", "Ben Stiller"]
+      },
+      "en": {
+        "question": "Which actor plays Buddy in “Elf”?",
+        "reponse": "Will Ferrell",
+        "fausses": ["Jim Carrey", "Ben Stiller"]
+      },
+      "cs": {
+        "question": "Který herec hraje Buddyho ve filmu „Vánoční skřítek“?",
+        "reponse": "Will Ferrell",
+        "fausses": ["Jim Carrey", "Ben Stiller"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur prête ses traits au chef de train du « Pôle express » ?",
+        "reponse": "Tom Hanks",
+        "fausses": ["Tim Allen", "Bill Murray"]
+      },
+      "en": {
+        "question": "Which actor plays the conductor in “The Polar Express”?",
+        "reponse": "Tom Hanks",
+        "fausses": ["Tim Allen", "Bill Murray"]
+      },
+      "cs": {
+        "question": "Který herec propůjčil podobu průvodčímu v „Polárním expresu“?",
+        "reponse": "Tom Hanks",
+        "fausses": ["Tim Allen", "Bill Murray"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que ne faut-il jamais faire avec un Gremlin après minuit ?",
+        "reponse": "Le nourrir",
+        "fausses": ["Le réveiller", "Le caresser"]
+      },
+      "en": {
+        "question": "What must you never do with a Mogwai after midnight in “Gremlins”?",
+        "reponse": "Feed it",
+        "fausses": ["Wake it", "Stroke it"]
+      },
+      "cs": {
+        "question": "Co se nikdy nesmí dělat s mogwaiem po půlnoci ve filmu „Gremlins“?",
+        "reponse": "Krmit ho",
+        "fausses": ["Budit ho", "Hladit ho"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel jour fête-t-on la Sainte-Lucie en Suède ?",
+        "reponse": "Le 13 décembre",
+        "fausses": ["Le 6 décembre", "Le 21 décembre"]
+      },
+      "en": {
+        "question": "On which day does Sweden celebrate Saint Lucy’s Day?",
+        "reponse": "13 December",
+        "fausses": ["6 December", "21 December"]
+      },
+      "cs": {
+        "question": "Který den slaví Švédsko svátek svaté Lucie?",
+        "reponse": "13. prosince",
+        "fausses": ["6. prosince", "21. prosince"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel gâteau aux fruits secs, poudré de sucre, vient d’Allemagne ?",
+        "reponse": "Le Stollen",
+        "fausses": ["Le panforte", "Le turrón"]
+      },
+      "en": {
+        "question": "Which sugar-dusted fruit loaf comes from Germany?",
+        "reponse": "Stollen",
+        "fausses": ["Panforte", "Turrón"]
+      },
+      "cs": {
+        "question": "Který vánoční chléb s rozinkami a cukrem pochází z Německa?",
+        "reponse": "Štola",
+        "fausses": ["Panforte", "Turrón"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qu’ouvre-t-on à deux en tirant dessus au repas de Noël britannique ?",
+        "reponse": "Un cracker",
+        "fausses": ["Une huître", "Un parapluie"]
+      },
+      "en": {
+        "question": "What do two people pull open at a British Christmas dinner?",
+        "reponse": "A cracker",
+        "fausses": ["An oyster", "An umbrella"]
+      },
+      "cs": {
+        "question": "Co se u britského vánočního stolu otevírá taháním ve dvou?",
+        "reponse": "Papírový „cracker“",
+        "fausses": ["Ústřice", "Deštník"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle chaîne de restauration rapide est très populaire à Noël au Japon ?",
+        "reponse": "KFC",
+        "fausses": ["McDonald’s", "Subway"]
+      },
+      "en": {
+        "question": "Which fast-food chain is hugely popular at Christmas in Japan?",
+        "reponse": "KFC",
+        "fausses": ["McDonald’s", "Subway"]
+      },
+      "cs": {
+        "question": "Který řetězec rychlého občerstvení je v Japonsku oblíbený o Vánocích?",
+        "reponse": "KFC",
+        "fausses": ["McDonald’s", "Subway"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "En quelle année des soldats ont-ils fraternisé lors de la trêve de Noël ?",
+        "reponse": "1914",
+        "fausses": ["1916", "1940"]
+      },
+      "en": {
+        "question": "In which year did soldiers fraternise in the Christmas truce?",
+        "reponse": "1914",
+        "fausses": ["1916", "1940"]
+      },
+      "cs": {
+        "question": "Ve kterém roce se vojáci sbratřili během vánočního příměří?",
+        "reponse": "1914",
+        "fausses": ["1916", "1940"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel roi de Judée règne à la naissance de Jésus, selon Matthieu ?",
+        "reponse": "Hérode",
+        "fausses": ["David", "Salomon"]
+      },
+      "en": {
+        "question": "Which king ruled Judea when Jesus was born, according to Matthew?",
+        "reponse": "Herod",
+        "fausses": ["David", "Solomon"]
+      },
+      "cs": {
+        "question": "Který král podle Matouše vládl v Judsku, když se narodil Ježíš?",
+        "reponse": "Herodes",
+        "fausses": ["David", "Šalomoun"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quelle partie de l’arbre vient la cannelle ?",
+        "reponse": "L’écorce",
+        "fausses": ["La racine", "La graine"]
+      },
+      "en": {
+        "question": "Which part of the tree does cinnamon come from?",
+        "reponse": "The bark",
+        "fausses": ["The root", "The seed"]
+      },
+      "cs": {
+        "question": "Ze které části stromu pochází skořice?",
+        "reponse": "Z kůry",
+        "fausses": ["Z kořene", "Ze semene"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel ingrédient épaissit le lait de poule ?",
+        "reponse": "L’œuf",
+        "fausses": ["La farine", "La banane"]
+      },
+      "en": {
+        "question": "Which ingredient thickens eggnog?",
+        "reponse": "Egg",
+        "fausses": ["Flour", "Banana"]
+      },
+      "cs": {
+        "question": "Která surovina zahušťuje vaječný koňak?",
+        "reponse": "Vejce",
+        "fausses": ["Mouka", "Banán"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle ville un sapin géant domine-t-il la patinoire du Rockefeller Center ?",
+        "reponse": "New York",
+        "fausses": ["Chicago", "Toronto"]
+      },
+      "en": {
+        "question": "In which city does a giant tree tower over the Rockefeller Center ice rink?",
+        "reponse": "New York",
+        "fausses": ["Chicago", "Toronto"]
+      },
+      "cs": {
+        "question": "Ve kterém městě stojí obří stromek u kluziště Rockefeller Center?",
+        "reponse": "V New Yorku",
+        "fausses": ["V Chicagu", "V Torontu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel pays donne au père Noël le code postal H0H 0H0 ?",
+        "reponse": "Le Canada",
+        "fausses": ["Le Danemark", "La Norvège"]
+      },
+      "en": {
+        "question": "Which country gives Santa the postcode H0H 0H0?",
+        "reponse": "Canada",
+        "fausses": ["Denmark", "Norway"]
+      },
+      "cs": {
+        "question": "Která země dala Santovi poštovní směrovací číslo H0H 0H0?",
+        "reponse": "Kanada",
+        "fausses": ["Dánsko", "Norsko"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a composé « Minuit, chrétiens » ?",
+        "reponse": "Adolphe Adam",
+        "fausses": ["Hector Berlioz", "Camille Saint-Saëns"]
+      },
+      "en": {
+        "question": "Who composed “O Holy Night”?",
+        "reponse": "Adolphe Adam",
+        "fausses": ["Hector Berlioz", "Camille Saint-Saëns"]
+      },
+      "cs": {
+        "question": "Kdo složil francouzskou koledu „Minuit, chrétiens“?",
+        "reponse": "Adolphe Adam",
+        "fausses": ["Hector Berlioz", "Camille Saint-Saëns"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel écrivain a imaginé l’histoire à l’origine de « Casse-Noisette » ?",
+        "reponse": "E. T. A. Hoffmann",
+        "fausses": ["Goethe", "Theodor Storm"]
+      },
+      "en": {
+        "question": "Which writer created the story behind “The Nutcracker”?",
+        "reponse": "E. T. A. Hoffmann",
+        "fausses": ["Goethe", "Theodor Storm"]
+      },
+      "cs": {
+        "question": "Který spisovatel vymyslel příběh, z něhož vznikl „Louskáček“?",
+        "reponse": "E. T. A. Hoffmann",
+        "fausses": ["Goethe", "Theodor Storm"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quel immeuble se passe « Piège de cristal » ?",
+        "reponse": "Le Nakatomi Plaza",
+        "fausses": ["L’Empire State Building", "La Tour de verre"]
+      },
+      "en": {
+        "question": "In which building is “Die Hard” set?",
+        "reponse": "Nakatomi Plaza",
+        "fausses": ["The Empire State Building", "The Glass Tower"]
+      },
+      "cs": {
+        "question": "Ve které budově se odehrává „Smrtonosná past“?",
+        "reponse": "V Nakatomi Plaza",
+        "fausses": ["V Empire State Building", "Ve Skleněném pekle"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quelle ville italienne vient le pandoro ?",
+        "reponse": "Vérone",
+        "fausses": ["Naples", "Turin"]
+      },
+      "en": {
+        "question": "Which Italian city does pandoro come from?",
+        "reponse": "Verona",
+        "fausses": ["Naples", "Turin"]
+      },
+      "cs": {
+        "question": "Ze kterého italského města pochází pandoro?",
+        "reponse": "Z Verony",
+        "fausses": ["Z Neapole", "Z Turína"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de « pères Noël » farceurs compte la tradition islandaise ?",
+        "reponse": "13",
+        "fausses": ["7", "24"]
+      },
+      "en": {
+        "question": "How many Yule Lads are there in Icelandic tradition?",
+        "reponse": "13",
+        "fausses": ["7", "24"]
+      },
+      "cs": {
+        "question": "Kolik vánočních skřítků zná islandská tradice?",
+        "reponse": "13",
+        "fausses": ["7", "24"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Que s’offre-t-on surtout à Noël en Islande, selon une tradition célèbre ?",
+        "reponse": "Des livres",
+        "fausses": ["Des bougies", "Des poissons séchés"]
+      },
+      "en": {
+        "question": "What do Icelanders famously give each other at Christmas?",
+        "reponse": "Books",
+        "fausses": ["Candles", "Dried fish"]
+      },
+      "cs": {
+        "question": "Co si Islanďané podle slavné tradice dávají k Vánocům?",
+        "reponse": "Knihy",
+        "fausses": ["Svíčky", "Sušené ryby"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle ville alsacienne mentionne un arbre de Noël dès 1521 ?",
+        "reponse": "Sélestat",
+        "fausses": ["Colmar", "Mulhouse"]
+      },
+      "en": {
+        "question": "Which town in Alsace has a record of a Christmas tree from 1521?",
+        "reponse": "Sélestat",
+        "fausses": ["Colmar", "Mulhouse"]
+      },
+      "cs": {
+        "question": "Které alsaské město má zmínku o vánočním stromku z roku 1521?",
+        "reponse": "Sélestat",
+        "fausses": ["Colmar", "Mylhúzy"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "En quelle année la première carte de Noël commerciale est-elle parue à Londres ?",
+        "reponse": "1843",
+        "fausses": ["1789", "1912"]
+      },
+      "en": {
+        "question": "In which year did the first commercial Christmas card appear in London?",
+        "reponse": "1843",
+        "fausses": ["1789", "1912"]
+      },
+      "cs": {
+        "question": "Ve kterém roce vyšlo v Londýně první komerční vánoční přání?",
+        "reponse": "1843",
+        "fausses": ["1789", "1912"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Pour quel grand magasin américain Rudolphe a-t-il été inventé en 1939 ?",
+        "reponse": "Montgomery Ward",
+        "fausses": ["Macy’s", "Sears"]
+      },
+      "en": {
+        "question": "For which US department store was Rudolph invented in 1939?",
+        "reponse": "Montgomery Ward",
+        "fausses": ["Macy’s", "Sears"]
+      },
+      "cs": {
+        "question": "Pro který americký obchodní dům byl v roce 1939 vymyšlen sob Rudolf?",
+        "reponse": "Montgomery Ward",
+        "fausses": ["Macy’s", "Sears"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel organisme militaire « suit » le père Noël sur ses radars ?",
+        "reponse": "Le NORAD",
+        "fausses": ["La NASA", "L’OTAN"]
+      },
+      "en": {
+        "question": "Which military organisation “tracks” Santa on its radar?",
+        "reponse": "NORAD",
+        "fausses": ["NASA", "NATO"]
+      },
+      "cs": {
+        "question": "Která vojenská organizace „sleduje“ Santu na radarech?",
+        "reponse": "NORAD",
+        "fausses": ["NASA", "NATO"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quels Évangiles racontent la naissance de Jésus ?",
+        "reponse": "Matthieu et Luc",
+        "fausses": ["Marc et Jean", "Luc et Jean"]
+      },
+      "en": {
+        "question": "Which Gospels tell the story of Jesus’ birth?",
+        "reponse": "Matthew and Luke",
+        "fausses": ["Mark and John", "Luke and John"]
+      },
+      "cs": {
+        "question": "Která evangelia vyprávějí o narození Ježíše?",
+        "reponse": "Matoušovo a Lukášovo",
+        "fausses": ["Markovo a Janovo", "Lukášovo a Janovo"]
+      }
     }
   ]
 }

@@ -595,6 +595,918 @@
         "fausses": ["První sníh", "Zbytky po žních"],
         "precision": "Říká se tak i senu z druhé seče."
       }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment appelle-t-on le petit de la vache ?",
+        "reponse": "Le veau",
+        "fausses": ["Le poulain", "L’agneau"]
+      },
+      "en": {
+        "question": "What is a baby cow called?",
+        "reponse": "A calf",
+        "fausses": ["A foal", "A lamb"]
+      },
+      "cs": {
+        "question": "Jak se říká mláděti krávy?",
+        "reponse": "Tele",
+        "fausses": ["Hříbě", "Jehně"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment appelle-t-on le petit de la jument ?",
+        "reponse": "Le poulain",
+        "fausses": ["Le faon", "Le chevreau"]
+      },
+      "en": {
+        "question": "What is a baby horse called?",
+        "reponse": "A foal",
+        "fausses": ["A fawn", "A kid"]
+      },
+      "cs": {
+        "question": "Jak se říká mláděti klisny?",
+        "reponse": "Hříbě",
+        "fausses": ["Kolouch", "Kůzle"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que fait le mouton quand il crie ?",
+        "reponse": "Il bêle",
+        "fausses": ["Il hennit", "Il meugle"]
+      },
+      "en": {
+        "question": "What sound does a sheep make?",
+        "reponse": "It bleats",
+        "fausses": ["It neighs", "It moos"]
+      },
+      "cs": {
+        "question": "Jak se ozývá ovce?",
+        "reponse": "Bečí",
+        "fausses": ["Řehtá", "Bučí"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle machine récolte le blé et sépare le grain de la paille ?",
+        "reponse": "La moissonneuse-batteuse",
+        "fausses": ["La herse", "Le semoir"]
+      },
+      "en": {
+        "question": "Which machine cuts wheat and separates the grain from the straw?",
+        "reponse": "The combine harvester",
+        "fausses": ["The harrow", "The seed drill"]
+      },
+      "cs": {
+        "question": "Který stroj sklízí obilí a odděluje zrno od slámy?",
+        "reponse": "Kombajn",
+        "fausses": ["Brány", "Secí stroj"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel animal construit des barrages sur les rivières ?",
+        "reponse": "Le castor",
+        "fausses": ["La loutre", "Le ragondin"]
+      },
+      "en": {
+        "question": "Which animal builds dams on rivers?",
+        "reponse": "The beaver",
+        "fausses": ["The otter", "The coypu"]
+      },
+      "cs": {
+        "question": "Které zvíře staví hráze na řekách?",
+        "reponse": "Bobr",
+        "fausses": ["Vydra", "Nutrie"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Avec quelle céréale fait-on le pop-corn ?",
+        "reponse": "Le maïs",
+        "fausses": ["L’avoine", "Le riz"]
+      },
+      "en": {
+        "question": "Which cereal is used to make popcorn?",
+        "reponse": "Maize",
+        "fausses": ["Oats", "Rice"]
+      },
+      "cs": {
+        "question": "Z které obiloviny se dělá popcorn?",
+        "reponse": "Z kukuřice",
+        "fausses": ["Z ovsa", "Z rýže"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quoi vivent les abeilles d’un apiculteur ?",
+        "reponse": "Une ruche",
+        "fausses": ["Une volière", "Un clapier"]
+      },
+      "en": {
+        "question": "What do a beekeeper’s bees live in?",
+        "reponse": "A hive",
+        "fausses": ["An aviary", "A hutch"]
+      },
+      "cs": {
+        "question": "V čem žijí včely u včelaře?",
+        "reponse": "V úlu",
+        "fausses": ["Ve voliéře", "V králíkárně"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle plante sauvage pique la peau quand on la touche ?",
+        "reponse": "L’ortie",
+        "fausses": ["Le trèfle", "Le plantain"]
+      },
+      "en": {
+        "question": "Which wild plant stings your skin when you touch it?",
+        "reponse": "The nettle",
+        "fausses": ["Clover", "Plantain"]
+      },
+      "cs": {
+        "question": "Která divoká rostlina při dotyku pálí?",
+        "reponse": "Kopřiva",
+        "fausses": ["Jetel", "Jitrocel"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Combien de feuilles a le trèfle qui porte bonheur ?",
+        "reponse": "Quatre",
+        "fausses": ["Trois", "Cinq"]
+      },
+      "en": {
+        "question": "How many leaves does a lucky clover have?",
+        "reponse": "Four",
+        "fausses": ["Three", "Five"]
+      },
+      "cs": {
+        "question": "Kolik lístků má jetel pro štěstí?",
+        "reponse": "Čtyři",
+        "fausses": ["Tři", "Pět"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Sur les graines de quelle fleur souffle-t-on pour les voir s’envoler ?",
+        "reponse": "Le pissenlit",
+        "fausses": ["Le bleuet", "Le coquelicot"]
+      },
+      "en": {
+        "question": "Which flower’s seeds do people blow to see them float away?",
+        "reponse": "The dandelion",
+        "fausses": ["The cornflower", "The poppy"]
+      },
+      "cs": {
+        "question": "Do semínek které květiny lidé foukají, aby se rozletěla?",
+        "reponse": "Pampelišky",
+        "fausses": ["Chrpy", "Vlčího máku"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle plante aux champs tout jaunes donne une huile de cuisine ?",
+        "reponse": "Le colza",
+        "fausses": ["Le lin", "La luzerne"]
+      },
+      "en": {
+        "question": "Which plant turns fields bright yellow in spring and gives a cooking oil?",
+        "reponse": "Rapeseed",
+        "fausses": ["Flax", "Alfalfa"]
+      },
+      "cs": {
+        "question": "Která rostlina na jaře zbarví pole do žluta a dává kuchyňský olej?",
+        "reponse": "Řepka",
+        "fausses": ["Len", "Vojtěška"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel insecte rouge à points noirs mange les pucerons ?",
+        "reponse": "La coccinelle",
+        "fausses": ["Le doryphore", "Le hanneton"]
+      },
+      "en": {
+        "question": "Which red insect with black spots eats aphids?",
+        "reponse": "The ladybird",
+        "fausses": ["The Colorado beetle", "The cockchafer"]
+      },
+      "cs": {
+        "question": "Který červený brouk s černými tečkami žere mšice?",
+        "reponse": "Slunéčko sedmitečné",
+        "fausses": ["Mandelinka", "Chroust"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que devient un têtard en grandissant ?",
+        "reponse": "Une grenouille",
+        "fausses": ["Un lézard", "Une truite"]
+      },
+      "en": {
+        "question": "What does a tadpole grow into?",
+        "reponse": "A frog",
+        "fausses": ["A lizard", "A trout"]
+      },
+      "cs": {
+        "question": "Co vyroste z pulce?",
+        "reponse": "Žába",
+        "fausses": ["Ještěrka", "Pstruh"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel oiseau tape sur les troncs avec son bec ?",
+        "reponse": "Le pic",
+        "fausses": ["La pie", "Le geai"]
+      },
+      "en": {
+        "question": "Which bird drums on tree trunks with its beak?",
+        "reponse": "The woodpecker",
+        "fausses": ["The magpie", "The jay"]
+      },
+      "cs": {
+        "question": "Který pták buší zobákem do kmenů stromů?",
+        "reponse": "Datel",
+        "fausses": ["Straka", "Sojka"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle plante grimpante donne son amertume à la bière ?",
+        "reponse": "Le houblon",
+        "fausses": ["Le lierre", "La vigne"]
+      },
+      "en": {
+        "question": "Which climbing plant gives beer its bitterness?",
+        "reponse": "Hops",
+        "fausses": ["Ivy", "The vine"]
+      },
+      "cs": {
+        "question": "Která popínavá rostlina dodává pivu hořkost?",
+        "reponse": "Chmel",
+        "fausses": ["Břečťan", "Réva"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel animal à la tête blanche rayée de noir creuse des terriers ?",
+        "reponse": "Le blaireau",
+        "fausses": ["Le renard", "La marmotte"]
+      },
+      "en": {
+        "question": "Which burrowing animal has a white head with black stripes?",
+        "reponse": "The badger",
+        "fausses": ["The fox", "The marmot"]
+      },
+      "cs": {
+        "question": "Které zvíře s bílou hlavou a černými pruhy si hrabe nory?",
+        "reponse": "Jezevec",
+        "fausses": ["Liška", "Svišť"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel artisan pose les fers aux chevaux ?",
+        "reponse": "Le maréchal-ferrant",
+        "fausses": ["Le bourrelier", "Le charron"]
+      },
+      "en": {
+        "question": "Who fits shoes on horses?",
+        "reponse": "The farrier",
+        "fausses": ["The saddler", "The wheelwright"]
+      },
+      "cs": {
+        "question": "Který řemeslník podkovává koně?",
+        "reponse": "Podkovář",
+        "fausses": ["Sedlář", "Kolář"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle chouette au visage en forme de cœur niche dans les granges ?",
+        "reponse": "La chouette effraie",
+        "fausses": ["La chouette hulotte", "Le grand-duc"]
+      },
+      "en": {
+        "question": "Which owl with a heart-shaped face nests in barns?",
+        "reponse": "The barn owl",
+        "fausses": ["The tawny owl", "The eagle owl"]
+      },
+      "cs": {
+        "question": "Která sova se srdčitým obličejem hnízdí ve stodolách?",
+        "reponse": "Sova pálená",
+        "fausses": ["Puštík obecný", "Výr velký"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Lequel de ces animaux hiberne ?",
+        "reponse": "Le hérisson",
+        "fausses": ["Le renard", "Le sanglier"]
+      },
+      "en": {
+        "question": "Which of these animals hibernates?",
+        "reponse": "The hedgehog",
+        "fausses": ["The fox", "The wild boar"]
+      },
+      "cs": {
+        "question": "Které z těchto zvířat upadá do zimního spánku?",
+        "reponse": "Ježek",
+        "fausses": ["Liška", "Divočák"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel animal de ferme servait traditionnellement à chercher les truffes ?",
+        "reponse": "Le cochon",
+        "fausses": ["La chèvre", "L’oie"],
+        "precision": "Aujourd’hui, on utilise surtout des chiens."
+      },
+      "en": {
+        "question": "Which farm animal was traditionally used to find truffles?",
+        "reponse": "The pig",
+        "fausses": ["The goat", "The goose"],
+        "precision": "Today, dogs are mostly used."
+      },
+      "cs": {
+        "question": "Které hospodářské zvíře tradičně hledalo lanýže?",
+        "reponse": "Prase",
+        "fausses": ["Koza", "Husa"],
+        "precision": "Dnes se používají hlavně psi."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel produit obtient-on en barattant la crème ?",
+        "reponse": "Le beurre",
+        "fausses": ["Le yaourt", "Le fromage"]
+      },
+      "en": {
+        "question": "What do you get by churning cream?",
+        "reponse": "Butter",
+        "fausses": ["Yoghurt", "Cheese"]
+      },
+      "cs": {
+        "question": "Co vznikne stloukáním smetany?",
+        "reponse": "Máslo",
+        "fausses": ["Jogurt", "Sýr"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel conifère perd ses aiguilles en automne ?",
+        "reponse": "Le mélèze",
+        "fausses": ["Le sapin", "L’épicéa"]
+      },
+      "en": {
+        "question": "Which conifer loses its needles in autumn?",
+        "reponse": "The larch",
+        "fausses": ["The fir", "The spruce"]
+      },
+      "cs": {
+        "question": "Který jehličnan na podzim shazuje jehličí?",
+        "reponse": "Modřín",
+        "fausses": ["Jedle", "Smrk"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel arbre se reconnaît à son écorce blanche qui pèle ?",
+        "reponse": "Le bouleau",
+        "fausses": ["L’aulne", "L’orme"]
+      },
+      "en": {
+        "question": "Which tree is known for its white, peeling bark?",
+        "reponse": "The birch",
+        "fausses": ["The alder", "The elm"]
+      },
+      "cs": {
+        "question": "Který strom poznáte podle bílé loupající se kůry?",
+        "reponse": "Bříza",
+        "fausses": ["Olše", "Jilm"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel est le plus grand cervidé d’Europe ?",
+        "reponse": "L’élan",
+        "fausses": ["Le cerf élaphe", "Le daim"]
+      },
+      "en": {
+        "question": "What is the largest deer in Europe?",
+        "reponse": "The elk",
+        "fausses": ["The red deer", "The fallow deer"]
+      },
+      "cs": {
+        "question": "Které zvíře z čeledi jelenovitých je v Evropě největší?",
+        "reponse": "Los",
+        "fausses": ["Jelen lesní", "Daněk"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien d’ares y a-t-il dans un hectare ?",
+        "reponse": "100",
+        "fausses": ["10", "1 000"]
+      },
+      "en": {
+        "question": "How many ares are there in a hectare?",
+        "reponse": "100",
+        "fausses": ["10", "1,000"]
+      },
+      "cs": {
+        "question": "Kolik arů má jeden hektar?",
+        "reponse": "100",
+        "fausses": ["10", "1 000"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle céréale sert à faire la semoule et les pâtes ?",
+        "reponse": "Le blé dur",
+        "fausses": ["Le seigle", "L’avoine"]
+      },
+      "en": {
+        "question": "Which cereal is used to make semolina and pasta?",
+        "reponse": "Durum wheat",
+        "fausses": ["Rye", "Oats"]
+      },
+      "cs": {
+        "question": "Z které obiloviny se vyrábí semolina a těstoviny?",
+        "reponse": "Z tvrdé pšenice",
+        "fausses": ["Z žita", "Z ovsa"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle céréale est la base du malt de la plupart des bières ?",
+        "reponse": "L’orge",
+        "fausses": ["Le maïs", "Le seigle"]
+      },
+      "en": {
+        "question": "Which cereal is malted to make most beers?",
+        "reponse": "Barley",
+        "fausses": ["Maize", "Rye"]
+      },
+      "cs": {
+        "question": "Z které obiloviny se vyrábí slad pro většinu piv?",
+        "reponse": "Z ječmene",
+        "fausses": ["Z kukuřice", "Z žita"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a écrit le roman champêtre « La Mare au diable » ?",
+        "reponse": "George Sand",
+        "fausses": ["Colette", "Émile Zola"]
+      },
+      "en": {
+        "question": "Who wrote the rural novel “La Mare au diable” (The Devil’s Pool)?",
+        "reponse": "George Sand",
+        "fausses": ["Colette", "Émile Zola"]
+      },
+      "cs": {
+        "question": "Kdo napsal venkovský román „La Mare au diable“?",
+        "reponse": "George Sand",
+        "fausses": ["Colette", "Émile Zola"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle symphonie de Beethoven est surnommée « Pastorale » ?",
+        "reponse": "La sixième",
+        "fausses": ["La troisième", "La neuvième"]
+      },
+      "en": {
+        "question": "Which Beethoven symphony is known as the “Pastoral”?",
+        "reponse": "The Sixth",
+        "fausses": ["The Third", "The Ninth"]
+      },
+      "cs": {
+        "question": "Která Beethovenova symfonie se nazývá „Pastorální“?",
+        "reponse": "Šestá",
+        "fausses": ["Třetí", "Devátá"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a popularisé la pomme de terre en France au XVIIIe siècle ?",
+        "reponse": "Antoine Parmentier",
+        "fausses": ["Louis Pasteur", "Nicolas Appert"]
+      },
+      "en": {
+        "question": "Who made the potato popular in France in the 18th century?",
+        "reponse": "Antoine Parmentier",
+        "fausses": ["Louis Pasteur", "Nicolas Appert"]
+      },
+      "cs": {
+        "question": "Kdo v 18. století zpopularizoval ve Francii brambory?",
+        "reponse": "Antoine Parmentier",
+        "fausses": ["Louis Pasteur", "Nicolas Appert"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel animal est un percheron ?",
+        "reponse": "Un cheval de trait",
+        "fausses": ["Un mouton", "Un chien de berger"]
+      },
+      "en": {
+        "question": "What kind of animal is a Percheron?",
+        "reponse": "A draught horse",
+        "fausses": ["A sheep", "A sheepdog"]
+      },
+      "cs": {
+        "question": "Jaké zvíře je perchéron?",
+        "reponse": "Tažný kůň",
+        "fausses": ["Ovce", "Ovčácký pes"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel animal est élevé pour la laine mérinos ?",
+        "reponse": "Le mouton",
+        "fausses": ["La chèvre", "Le lapin"]
+      },
+      "en": {
+        "question": "Which animal is bred for merino wool?",
+        "reponse": "The sheep",
+        "fausses": ["The goat", "The rabbit"]
+      },
+      "cs": {
+        "question": "Které zvíře se chová pro vlnu merino?",
+        "reponse": "Ovce",
+        "fausses": ["Koza", "Králík"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle légumineuse fait la réputation du Puy-en-Velay ?",
+        "reponse": "La lentille verte",
+        "fausses": ["Le pois chiche", "Le haricot blanc"]
+      },
+      "en": {
+        "question": "Which pulse is Le Puy-en-Velay in France famous for?",
+        "reponse": "The green lentil",
+        "fausses": ["The chickpea", "The white bean"]
+      },
+      "cs": {
+        "question": "Kterou luštěninou je proslulé francouzské město Le Puy-en-Velay?",
+        "reponse": "Zelenou čočkou",
+        "fausses": ["Cizrnou", "Bílými fazolemi"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel fromage la légende attribue-t-elle à la fermière Marie Harel ?",
+        "reponse": "Le camembert",
+        "fausses": ["Le brie", "Le cantal"]
+      },
+      "en": {
+        "question": "Which cheese is said to have been created by the farmer Marie Harel?",
+        "reponse": "Camembert",
+        "fausses": ["Brie", "Cantal"]
+      },
+      "cs": {
+        "question": "Který sýr prý vymyslela farmářka Marie Harelová?",
+        "reponse": "Camembert",
+        "fausses": ["Brie", "Cantal"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Avec le lait de quel animal fait-on le comté ?",
+        "reponse": "La vache",
+        "fausses": ["La brebis", "La chèvre"]
+      },
+      "en": {
+        "question": "Which animal’s milk is used to make Comté?",
+        "reponse": "The cow",
+        "fausses": ["The sheep", "The goat"]
+      },
+      "cs": {
+        "question": "Z mléka kterého zvířete se vyrábí sýr Comté?",
+        "reponse": "Z kravského",
+        "fausses": ["Z ovčího", "Z kozího"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment les chauves-souris se repèrent-elles dans le noir ?",
+        "reponse": "Par des ultrasons",
+        "fausses": ["Par l’odorat", "Par la chaleur"]
+      },
+      "en": {
+        "question": "How do bats find their way in the dark?",
+        "reponse": "With ultrasound",
+        "fausses": ["By smell", "By heat"]
+      },
+      "cs": {
+        "question": "Jak se netopýři orientují ve tmě?",
+        "reponse": "Pomocí ultrazvuku",
+        "fausses": ["Podle čichu", "Podle tepla"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Les feuilles de quel arbre nourrissent les vers à soie ?",
+        "reponse": "Le mûrier",
+        "fausses": ["Le noyer", "Le tilleul"]
+      },
+      "en": {
+        "question": "Which tree’s leaves do silkworms eat?",
+        "reponse": "The mulberry",
+        "fausses": ["The walnut", "The lime"]
+      },
+      "cs": {
+        "question": "Listy kterého stromu se živí bourec morušový?",
+        "reponse": "Morušovníku",
+        "fausses": ["Ořešáku", "Lípy"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel gaz à effet de serre les vaches rejettent-elles en digérant ?",
+        "reponse": "Le méthane",
+        "fausses": ["L’ozone", "L’hélium"]
+      },
+      "en": {
+        "question": "Which greenhouse gas do cows release when they digest?",
+        "reponse": "Methane",
+        "fausses": ["Ozone", "Helium"]
+      },
+      "cs": {
+        "question": "Který skleníkový plyn krávy vypouštějí při trávení?",
+        "reponse": "Metan",
+        "fausses": ["Ozon", "Helium"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel poisson carnassier des étangs a un museau plat et allongé ?",
+        "reponse": "Le brochet",
+        "fausses": ["La carpe", "La tanche"]
+      },
+      "en": {
+        "question": "Which predatory pond fish has a long, flat snout?",
+        "reponse": "The pike",
+        "fausses": ["The carp", "The tench"]
+      },
+      "cs": {
+        "question": "Která dravá ryba z rybníků má dlouhou plochou tlamu?",
+        "reponse": "Štika",
+        "fausses": ["Kapr", "Lín"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel fabuliste a écrit « La Laitière et le Pot au lait » ?",
+        "reponse": "Jean de La Fontaine",
+        "fausses": ["Charles Perrault", "Molière"]
+      },
+      "en": {
+        "question": "Who wrote the fable “The Milkmaid and the Pail” in French?",
+        "reponse": "Jean de La Fontaine",
+        "fausses": ["Charles Perrault", "Molière"]
+      },
+      "cs": {
+        "question": "Kdo napsal francouzskou bajku o mlékařce a džbánu mléka?",
+        "reponse": "Jean de La Fontaine",
+        "fausses": ["Charles Perrault", "Molière"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est l’un des plus petits oiseaux d’Europe, avec 5 à 6 grammes ?",
+        "reponse": "Le roitelet huppé",
+        "fausses": ["Le rouge-gorge", "La mésange charbonnière"]
+      },
+      "en": {
+        "question": "Which bird, at 5 to 6 grams, is one of the smallest in Europe?",
+        "reponse": "The goldcrest",
+        "fausses": ["The robin", "The great tit"]
+      },
+      "cs": {
+        "question": "Který pták patří s 5 až 6 gramy k nejmenším v Evropě?",
+        "reponse": "Králíček obecný",
+        "fausses": ["Červenka obecná", "Sýkora koňadra"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Sur quelle céréale le champignon appelé ergot pousse-t-il surtout ?",
+        "reponse": "Le seigle",
+        "fausses": ["Le riz", "Le maïs"]
+      },
+      "en": {
+        "question": "On which cereal does the ergot fungus mainly grow?",
+        "reponse": "Rye",
+        "fausses": ["Rice", "Maize"]
+      },
+      "cs": {
+        "question": "Na které obilovině roste hlavně námel?",
+        "reponse": "Na žitu",
+        "fausses": ["Na rýži", "Na kukuřici"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment appelle-t-on un mélange de blé et de seigle semés ensemble ?",
+        "reponse": "Le méteil",
+        "fausses": ["Le triticale", "L’épeautre"]
+      },
+      "en": {
+        "question": "What is a mixture of wheat and rye sown together called?",
+        "reponse": "Maslin",
+        "fausses": ["Triticale", "Spelt"]
+      },
+      "cs": {
+        "question": "Jak se říká směsi žita a pšenice seté společně?",
+        "reponse": "Souržice",
+        "fausses": ["Tritikale", "Špalda"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel agronome anglais a mis au point un semoir vers 1701 ?",
+        "reponse": "Jethro Tull",
+        "fausses": ["Robert Bakewell", "Arthur Young"],
+        "precision": "Un groupe de rock a pris son nom."
+      },
+      "en": {
+        "question": "Which English agronomist developed a seed drill around 1701?",
+        "reponse": "Jethro Tull",
+        "fausses": ["Robert Bakewell", "Arthur Young"],
+        "precision": "A rock band took his name."
+      },
+      "cs": {
+        "question": "Který anglický agronom sestrojil kolem roku 1701 secí stroj?",
+        "reponse": "Jethro Tull",
+        "fausses": ["Robert Bakewell", "Arthur Young"],
+        "precision": "Pojmenovala se po něm rocková skupina."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel agronome a publié « Le Théâtre d’agriculture » en 1600 ?",
+        "reponse": "Olivier de Serres",
+        "fausses": ["Bernard Palissy", "Mathieu de Dombasle"]
+      },
+      "en": {
+        "question": "Which French agronomist published “Le Théâtre d’agriculture” in 1600?",
+        "reponse": "Olivier de Serres",
+        "fausses": ["Bernard Palissy", "Mathieu de Dombasle"]
+      },
+      "cs": {
+        "question": "Který francouzský agronom vydal v roce 1600 dílo „Le Théâtre d’agriculture“?",
+        "reponse": "Olivier de Serres",
+        "fausses": ["Bernard Palissy", "Mathieu de Dombasle"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a décodé la danse des abeilles ?",
+        "reponse": "Karl von Frisch",
+        "fausses": ["Konrad Lorenz", "Jean-Henri Fabre"],
+        "precision": "Il a reçu le prix Nobel en 1973."
+      },
+      "en": {
+        "question": "Who decoded the dance of the honeybees?",
+        "reponse": "Karl von Frisch",
+        "fausses": ["Konrad Lorenz", "Jean-Henri Fabre"],
+        "precision": "He won the Nobel Prize in 1973."
+      },
+      "cs": {
+        "question": "Kdo rozluštil včelí tanec?",
+        "reponse": "Karl von Frisch",
+        "fausses": ["Konrad Lorenz", "Jean-Henri Fabre"],
+        "precision": "V roce 1973 dostal Nobelovu cenu."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien d’yeux possède une abeille ?",
+        "reponse": "Cinq",
+        "fausses": ["Deux", "Huit"],
+        "precision": "Deux gros yeux et trois petits."
+      },
+      "en": {
+        "question": "How many eyes does a bee have?",
+        "reponse": "Five",
+        "fausses": ["Two", "Eight"],
+        "precision": "Two large ones and three small ones."
+      },
+      "cs": {
+        "question": "Kolik očí má včela?",
+        "reponse": "Pět",
+        "fausses": ["Dvě", "Osm"],
+        "precision": "Dvě velké a tři malé."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De l’écorce de quel arbre vient l’acide salicylique, à l’origine de l’aspirine ?",
+        "reponse": "Le saule",
+        "fausses": ["Le chêne", "Le peuplier"]
+      },
+      "en": {
+        "question": "Which tree’s bark led to salicylic acid, the origin of aspirin?",
+        "reponse": "The willow",
+        "fausses": ["The oak", "The poplar"]
+      },
+      "cs": {
+        "question": "Z kůry kterého stromu pochází kyselina salicylová, předchůdce aspirinu?",
+        "reponse": "Z vrby",
+        "fausses": ["Z dubu", "Z topolu"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Vers quelle année le frelon asiatique est-il arrivé en France ?",
+        "reponse": "2004",
+        "fausses": ["1984", "2015"]
+      },
+      "en": {
+        "question": "Around which year did the Asian hornet arrive in France?",
+        "reponse": "2004",
+        "fausses": ["1984", "2015"]
+      },
+      "cs": {
+        "question": "Kolem kterého roku se ve Francii objevila sršeň asijská?",
+        "reponse": "2004",
+        "fausses": ["1984", "2015"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment appelle-t-on une petite forêt de saules coupés régulièrement ?",
+        "reponse": "Une oseraie",
+        "fausses": ["Une hêtraie", "Une chênaie"]
+      },
+      "en": {
+        "question": "What is a plantation of willows cut regularly for basket-making called?",
+        "reponse": "An osier bed",
+        "fausses": ["A beech wood", "An oak wood"]
+      },
+      "cs": {
+        "question": "Z kterého proutí se nejčastěji pletou košíky?",
+        "reponse": "Z vrbového",
+        "fausses": ["Z bukového", "Z dubového"]
+      }
     }
   ]
 }

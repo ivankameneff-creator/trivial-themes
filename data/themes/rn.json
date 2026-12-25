@@ -597,6 +597,927 @@
         "reponse": "2015",
         "fausses": ["2011", "2018"]
       }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui Jean-Marie Le Pen a-t-il devancé au premier tour de 2002 pour accéder au second ?",
+        "reponse": "Lionel Jospin",
+        "fausses": ["Jacques Chirac", "François Bayrou"]
+      },
+      "en": {
+        "question": "Who did Jean-Marie Le Pen beat into third place in the first round in 2002?",
+        "reponse": "Lionel Jospin",
+        "fausses": ["Jacques Chirac", "François Bayrou"]
+      },
+      "cs": {
+        "question": "Koho Jean-Marie Le Pen odsunul v prvním kole v roce 2002 na třetí místo?",
+        "reponse": "Lionela Jospina",
+        "fausses": ["Jacquese Chiraka", "Françoise Bayroua"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À quelle date a eu lieu le premier tour de la présidentielle de 2002 ?",
+        "reponse": "Le 21 avril",
+        "fausses": ["Le 10 mai", "Le 5 mars"]
+      },
+      "en": {
+        "question": "On which date was the first round of the 2002 French presidential election?",
+        "reponse": "21 April",
+        "fausses": ["10 May", "5 March"]
+      },
+      "cs": {
+        "question": "Kdy se konalo první kolo francouzských prezidentských voleb 2002?",
+        "reponse": "21. dubna",
+        "fausses": ["10. května", "5. března"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel lien de parenté unit Marion Maréchal et Marine Le Pen ?",
+        "reponse": "Sa nièce",
+        "fausses": ["Sa sœur", "Sa fille"]
+      },
+      "en": {
+        "question": "How is Marion Maréchal related to Marine Le Pen?",
+        "reponse": "She is her niece",
+        "fausses": ["She is her sister", "She is her daughter"]
+      },
+      "cs": {
+        "question": "Jaký je příbuzenský vztah Marion Maréchalové k Marine Le Penové?",
+        "reponse": "Je její neteř",
+        "fausses": ["Je její sestra", "Je její dcera"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quel département Marine Le Pen est-elle devenue députée en 2017 ?",
+        "reponse": "Le Pas-de-Calais",
+        "fausses": ["Le Var", "L’Aisne"]
+      },
+      "en": {
+        "question": "Which department did Marine Le Pen begin representing as an MP in 2017?",
+        "reponse": "Pas-de-Calais",
+        "fausses": ["Var", "Aisne"]
+      },
+      "cs": {
+        "question": "Za který departement se Marine Le Penová stala v roce 2017 poslankyní?",
+        "reponse": "Pas-de-Calais",
+        "fausses": ["Var", "Aisne"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel métier Marine Le Pen a-t-elle exercé avant la politique ?",
+        "reponse": "Avocate",
+        "fausses": ["Journaliste", "Pharmacienne"]
+      },
+      "en": {
+        "question": "What was Marine Le Pen’s profession before politics?",
+        "reponse": "Lawyer",
+        "fausses": ["Journalist", "Pharmacist"]
+      },
+      "cs": {
+        "question": "Jaké povolání měla Marine Le Penová před vstupem do politiky?",
+        "reponse": "Advokátka",
+        "fausses": ["Novinářka", "Lékárnice"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Pour quel poste Jordan Bardella était-il le candidat du RN en juin 2024 ?",
+        "reponse": "Premier ministre",
+        "fausses": ["Président de la République", "Maire de Paris"]
+      },
+      "en": {
+        "question": "For which post was Jordan Bardella the RN’s candidate in June 2024?",
+        "reponse": "Prime minister",
+        "fausses": ["President of France", "Mayor of Paris"]
+      },
+      "cs": {
+        "question": "Na který post kandidovalo RN v červnu 2024 Jordana Bardellu?",
+        "reponse": "Premiéra",
+        "fausses": ["Prezidenta", "Starosty Paříže"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel président des Républicains s’est allié au RN en juin 2024 ?",
+        "reponse": "Éric Ciotti",
+        "fausses": ["Laurent Wauquiez", "Christian Jacob"]
+      },
+      "en": {
+        "question": "Which leader of Les Républicains allied with the RN in June 2024?",
+        "reponse": "Éric Ciotti",
+        "fausses": ["Laurent Wauquiez", "Christian Jacob"]
+      },
+      "cs": {
+        "question": "Který předseda Les Républicains se v červnu 2024 spojil s RN?",
+        "reponse": "Éric Ciotti",
+        "fausses": ["Laurent Wauquiez", "Christian Jacob"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que signifiait le sigle FN ?",
+        "reponse": "Front national",
+        "fausses": ["Force nationale", "Fédération nationale"]
+      },
+      "en": {
+        "question": "What did the initials FN stand for?",
+        "reponse": "Front national",
+        "fausses": ["Force nationale", "Fédération nationale"]
+      },
+      "cs": {
+        "question": "Co znamenala zkratka FN?",
+        "reponse": "Front national",
+        "fausses": ["Force nationale", "Fédération nationale"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Combien de présidents le parti a-t-il eus entre 1972 et 2026 ?",
+        "reponse": "Trois",
+        "fausses": ["Deux", "Cinq"],
+        "precision": "Jean-Marie Le Pen, Marine Le Pen et Jordan Bardella."
+      },
+      "en": {
+        "question": "How many presidents did the party have between 1972 and 2026?",
+        "reponse": "Three",
+        "fausses": ["Two", "Five"],
+        "precision": "Jean-Marie Le Pen, Marine Le Pen and Jordan Bardella."
+      },
+      "cs": {
+        "question": "Kolik předsedů měla strana v letech 1972 až 2026?",
+        "reponse": "Tři",
+        "fausses": ["Dva", "Pět"],
+        "precision": "Jean-Marie Le Pen, Marine Le Penová a Jordan Bardella."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel jour férié le Front national défilait-il traditionnellement en l’honneur de Jeanne d’Arc ?",
+        "reponse": "Le 1er mai",
+        "fausses": ["Le 14 juillet", "Le 11 novembre"]
+      },
+      "en": {
+        "question": "On which public holiday did the National Front traditionally march in honour of Joan of Arc?",
+        "reponse": "1 May",
+        "fausses": ["14 July", "11 November"]
+      },
+      "cs": {
+        "question": "O kterém svátku Národní fronta tradičně pochodovala na počest Jany z Arku?",
+        "reponse": "1. května",
+        "fausses": ["14. července", "11. listopadu"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel animal Marine Le Pen aime-t-elle au point d’avoir obtenu un diplôme d’éleveuse ?",
+        "reponse": "Le chat",
+        "fausses": ["Le cheval", "Le perroquet"]
+      },
+      "en": {
+        "question": "Which animal is Marine Le Pen so fond of that she qualified as a breeder?",
+        "reponse": "The cat",
+        "fausses": ["The horse", "The parrot"]
+      },
+      "cs": {
+        "question": "Které zvíře má Marine Le Penová tak ráda, že si udělala chovatelskou zkoušku?",
+        "reponse": "Kočku",
+        "fausses": ["Koně", "Papouška"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "En quelle année Marine Le Pen s’est-elle présentée pour la première fois à la présidentielle ?",
+        "reponse": "2012",
+        "fausses": ["2007", "2017"]
+      },
+      "en": {
+        "question": "In which year did Marine Le Pen first stand for president?",
+        "reponse": "2012",
+        "fausses": ["2007", "2017"]
+      },
+      "cs": {
+        "question": "Ve kterém roce Marine Le Penová poprvé kandidovala na prezidentku?",
+        "reponse": "2012",
+        "fausses": ["2007", "2017"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle place le RN a-t-il obtenue aux européennes de 2024 en France ?",
+        "reponse": "Première",
+        "fausses": ["Deuxième", "Troisième"]
+      },
+      "en": {
+        "question": "Where did the RN finish in the 2024 European elections in France?",
+        "reponse": "First",
+        "fausses": ["Second", "Third"]
+      },
+      "cs": {
+        "question": "Kolikáté skončilo RN v evropských volbách 2024 ve Francii?",
+        "reponse": "První",
+        "fausses": ["Druhé", "Třetí"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle décision Emmanuel Macron a-t-il annoncée le soir des européennes de 2024, gagnées par le RN ?",
+        "reponse": "La dissolution de l’Assemblée",
+        "fausses": ["Sa démission", "Un référendum"]
+      },
+      "en": {
+        "question": "What did Emmanuel Macron announce on the night the RN won the 2024 European elections?",
+        "reponse": "The dissolution of the National Assembly",
+        "fausses": ["His resignation", "A referendum"]
+      },
+      "cs": {
+        "question": "Co oznámil Emmanuel Macron v noci, kdy RN vyhrálo evropské volby 2024?",
+        "reponse": "Rozpuštění Národního shromáždění",
+        "fausses": ["Svou rezignaci", "Referendum"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle commune du Morbihan Jean-Marie Le Pen est-il né ?",
+        "reponse": "La Trinité-sur-Mer",
+        "fausses": ["Quiberon", "Concarneau"]
+      },
+      "en": {
+        "question": "In which Brittany town was Jean-Marie Le Pen born?",
+        "reponse": "La Trinité-sur-Mer",
+        "fausses": ["Quiberon", "Concarneau"]
+      },
+      "cs": {
+        "question": "Ve kterém bretaňském městě se narodil Jean-Marie Le Pen?",
+        "reponse": "V La Trinité-sur-Mer",
+        "fausses": ["V Quiberonu", "V Concarneau"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "En quelle année Jean-Marie Le Pen est-il mort ?",
+        "reponse": "2025",
+        "fausses": ["2021", "2023"],
+        "precision": "Le 7 janvier, à 96 ans."
+      },
+      "en": {
+        "question": "In which year did Jean-Marie Le Pen die?",
+        "reponse": "2025",
+        "fausses": ["2021", "2023"],
+        "precision": "On 7 January, aged 96."
+      },
+      "cs": {
+        "question": "Ve kterém roce zemřel Jean-Marie Le Pen?",
+        "reponse": "2025",
+        "fausses": ["2021", "2023"],
+        "precision": "7. ledna, ve věku 96 let."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel dirigeant a quitté le Front national en 1998 pour créer son propre parti ?",
+        "reponse": "Bruno Mégret",
+        "fausses": ["Carl Lang", "Bruno Gollnisch"]
+      },
+      "en": {
+        "question": "Which leader split from the National Front in 1998 to form his own party?",
+        "reponse": "Bruno Mégret",
+        "fausses": ["Carl Lang", "Bruno Gollnisch"]
+      },
+      "cs": {
+        "question": "Který politik se v roce 1998 odtrhl od Národní fronty a založil vlastní stranu?",
+        "reponse": "Bruno Mégret",
+        "fausses": ["Carl Lang", "Bruno Gollnisch"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a perdu face à Marine Le Pen la présidence du Front national en 2011 ?",
+        "reponse": "Bruno Gollnisch",
+        "fausses": ["Louis Aliot", "Marie-Christine Arnautu"]
+      },
+      "en": {
+        "question": "Who lost to Marine Le Pen in the 2011 National Front leadership contest?",
+        "reponse": "Bruno Gollnisch",
+        "fausses": ["Louis Aliot", "Marie-Christine Arnautu"]
+      },
+      "cs": {
+        "question": "Kdo prohrál s Marine Le Penovou v roce 2011 volbu předsedy Národní fronty?",
+        "reponse": "Bruno Gollnisch",
+        "fausses": ["Louis Aliot", "Marie-Christine Arnautu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle place Marine Le Pen a-t-elle obtenue au premier tour de 2012 ?",
+        "reponse": "Troisième",
+        "fausses": ["Deuxième", "Cinquième"],
+        "precision": "Avec 17,90 % des voix."
+      },
+      "en": {
+        "question": "Where did Marine Le Pen finish in the first round in 2012?",
+        "reponse": "Third",
+        "fausses": ["Second", "Fifth"],
+        "precision": "With 17.90% of the vote."
+      },
+      "cs": {
+        "question": "Kolikátá skončila Marine Le Penová v prvním kole v roce 2012?",
+        "reponse": "Třetí",
+        "fausses": ["Druhá", "Pátá"],
+        "precision": "Se 17,90 % hlasů."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel score Marine Le Pen a-t-elle obtenu au premier tour de 2022 ?",
+        "reponse": "23,15 %",
+        "fausses": ["27,85 %", "17,90 %"]
+      },
+      "en": {
+        "question": "What share of the vote did Marine Le Pen win in the first round in 2022?",
+        "reponse": "23.15%",
+        "fausses": ["27.85%", "17.90%"]
+      },
+      "cs": {
+        "question": "Kolik procent získala Marine Le Penová v prvním kole v roce 2022?",
+        "reponse": "23,15 %",
+        "fausses": ["27,85 %", "17,90 %"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel âge avait Marion Maréchal quand elle a été élue députée en 2012 ?",
+        "reponse": "22 ans",
+        "fausses": ["28 ans", "35 ans"]
+      },
+      "en": {
+        "question": "How old was Marion Maréchal when she was elected as an MP in 2012?",
+        "reponse": "22",
+        "fausses": ["28", "35"]
+      },
+      "cs": {
+        "question": "Kolik let bylo Marion Maréchalové, když byla v roce 2012 zvolena poslankyní?",
+        "reponse": "22",
+        "fausses": ["28", "35"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel avocat a été élu député du Gard avec le soutien du Front national en 2012 ?",
+        "reponse": "Gilbert Collard",
+        "fausses": ["Éric Dupond-Moretti", "Georges-Marc Benamou"]
+      },
+      "en": {
+        "question": "Which lawyer was elected MP for Gard with National Front backing in 2012?",
+        "reponse": "Gilbert Collard",
+        "fausses": ["Éric Dupond-Moretti", "Georges-Marc Benamou"]
+      },
+      "cs": {
+        "question": "Který advokát byl v roce 2012 zvolen poslancem za Gard s podporou Národní fronty?",
+        "reponse": "Gilbert Collard",
+        "fausses": ["Éric Dupond-Moretti", "Georges-Marc Benamou"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel ancien vice-président du parti a fondé Les Patriotes en 2017 ?",
+        "reponse": "Florian Philippot",
+        "fausses": ["Nicolas Bay", "Wallerand de Saint-Just"]
+      },
+      "en": {
+        "question": "Which former party vice-president founded Les Patriotes in 2017?",
+        "reponse": "Florian Philippot",
+        "fausses": ["Nicolas Bay", "Wallerand de Saint-Just"]
+      },
+      "cs": {
+        "question": "Který bývalý místopředseda strany založil v roce 2017 hnutí Les Patriotes?",
+        "reponse": "Florian Philippot",
+        "fausses": ["Nicolas Bay", "Wallerand de Saint-Just"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel score le Front national a-t-il obtenu aux européennes de 2014 ?",
+        "reponse": "24,86 %",
+        "fausses": ["6,34 %", "31,37 %"]
+      },
+      "en": {
+        "question": "What share of the vote did the National Front win in the 2014 European elections?",
+        "reponse": "24.86%",
+        "fausses": ["6.34%", "31.37%"]
+      },
+      "cs": {
+        "question": "Kolik procent získala Národní fronta v evropských volbách 2014?",
+        "reponse": "24,86 %",
+        "fausses": ["6,34 %", "31,37 %"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel maire Front national a été élu dès le premier tour à Hénin-Beaumont en 2014 ?",
+        "reponse": "Steeve Briois",
+        "fausses": ["Fabien Engelmann", "Julien Sanchez"]
+      },
+      "en": {
+        "question": "Which National Front mayor was elected in the first round in Hénin-Beaumont in 2014?",
+        "reponse": "Steeve Briois",
+        "fausses": ["Fabien Engelmann", "Julien Sanchez"]
+      },
+      "cs": {
+        "question": "Kdo byl za Národní frontu zvolen starostou Hénin-Beaumont už v prvním kole v roce 2014?",
+        "reponse": "Steeve Briois",
+        "fausses": ["Fabien Engelmann", "Julien Sanchez"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quelle ville du Var David Rachline est-il devenu maire en 2014 ?",
+        "reponse": "Fréjus",
+        "fausses": ["Hyères", "Draguignan"]
+      },
+      "en": {
+        "question": "Which town in the Var elected David Rachline as mayor in 2014?",
+        "reponse": "Fréjus",
+        "fausses": ["Hyères", "Draguignan"]
+      },
+      "cs": {
+        "question": "Kterého města ve Varu se David Rachline stal v roce 2014 starostou?",
+        "reponse": "Fréjus",
+        "fausses": ["Hyères", "Draguignan"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel maire de Béziers a été élu en 2014 avec le soutien du Front national ?",
+        "reponse": "Robert Ménard",
+        "fausses": ["Louis Aliot", "Jacques Bompard"]
+      },
+      "en": {
+        "question": "Which mayor of Béziers was elected in 2014 with National Front backing?",
+        "reponse": "Robert Ménard",
+        "fausses": ["Louis Aliot", "Jacques Bompard"]
+      },
+      "cs": {
+        "question": "Který starosta Béziers byl v roce 2014 zvolen s podporou Národní fronty?",
+        "reponse": "Robert Ménard",
+        "fausses": ["Louis Aliot", "Jacques Bompard"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quel département Jordan Bardella a-t-il grandi ?",
+        "reponse": "La Seine-Saint-Denis",
+        "fausses": ["Les Yvelines", "Le Vaucluse"]
+      },
+      "en": {
+        "question": "In which department did Jordan Bardella grow up?",
+        "reponse": "Seine-Saint-Denis",
+        "fausses": ["Yvelines", "Vaucluse"]
+      },
+      "cs": {
+        "question": "Ve kterém departementu vyrostl Jordan Bardella?",
+        "reponse": "Seine-Saint-Denis",
+        "fausses": ["Yvelines", "Vaucluse"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment s’intitule le livre de Jordan Bardella paru en 2024 ?",
+        "reponse": "Ce que je cherche",
+        "fausses": ["À contre-courant", "Révolution"]
+      },
+      "en": {
+        "question": "What is Jordan Bardella’s 2024 book called?",
+        "reponse": "Ce que je cherche",
+        "fausses": ["À contre-courant", "Révolution"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje kniha Jordana Bardelly z roku 2024?",
+        "reponse": "Ce que je cherche",
+        "fausses": ["À contre-courant", "Révolution"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de députés comptait le groupe RN et ses apparentés en juillet 2024 ?",
+        "reponse": "126",
+        "fausses": ["89", "182"]
+      },
+      "en": {
+        "question": "How many MPs were in the RN group, including affiliates, in July 2024?",
+        "reponse": "126",
+        "fausses": ["89", "182"]
+      },
+      "cs": {
+        "question": "Kolik poslanců měla skupina RN včetně přidružených v červenci 2024?",
+        "reponse": "126",
+        "fausses": ["89", "182"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel député RN du Nord a été vice-président de l’Assemblée de 2022 à 2024 ?",
+        "reponse": "Sébastien Chenu",
+        "fausses": ["Jean-Philippe Tanguy", "Thomas Ménagé"]
+      },
+      "en": {
+        "question": "Which RN MP from the Nord was a vice-president of the National Assembly from 2022 to 2024?",
+        "reponse": "Sébastien Chenu",
+        "fausses": ["Jean-Philippe Tanguy", "Thomas Ménagé"]
+      },
+      "cs": {
+        "question": "Který poslanec RN z departementu Nord byl v letech 2022 až 2024 místopředsedou Národního shromáždění?",
+        "reponse": "Sébastien Chenu",
+        "fausses": ["Jean-Philippe Tanguy", "Thomas Ménagé"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel candidat RN a affronté Benoît Payan au second tour à Marseille en 2026 ?",
+        "reponse": "Franck Allisio",
+        "fausses": ["Stéphane Ravier", "Gilbert Collard"]
+      },
+      "en": {
+        "question": "Which RN candidate faced Benoît Payan in the Marseille run-off in 2026?",
+        "reponse": "Franck Allisio",
+        "fausses": ["Stéphane Ravier", "Gilbert Collard"]
+      },
+      "cs": {
+        "question": "Který kandidát RN se v roce 2026 utkal ve druhém kole v Marseille s Benoîtem Payanem?",
+        "reponse": "Franck Allisio",
+        "fausses": ["Stéphane Ravier", "Gilbert Collard"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville de la Côte d’Azur la députée RN Alexandra Masson a-t-elle gagnée en 2026 ?",
+        "reponse": "Menton",
+        "fausses": ["Cannes", "Antibes"]
+      },
+      "en": {
+        "question": "Which Riviera town did RN MP Alexandra Masson win in 2026?",
+        "reponse": "Menton",
+        "fausses": ["Cannes", "Antibes"]
+      },
+      "cs": {
+        "question": "Které město na Azurovém pobřeží získala v roce 2026 poslankyně RN Alexandra Massonová?",
+        "reponse": "Menton",
+        "fausses": ["Cannes", "Antibes"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel dirigeant hongrois a lancé Patriotes pour l’Europe, rejoint par le RN en 2024 ?",
+        "reponse": "Viktor Orbán",
+        "fausses": ["Péter Magyar", "Ferenc Gyurcsány"]
+      },
+      "en": {
+        "question": "Which Hungarian leader launched Patriots for Europe, which the RN joined in 2024?",
+        "reponse": "Viktor Orbán",
+        "fausses": ["Péter Magyar", "Ferenc Gyurcsány"]
+      },
+      "cs": {
+        "question": "Který maďarský politik založil Patrioty pro Evropu, k nimž se RN připojilo v roce 2024?",
+        "reponse": "Viktor Orbán",
+        "fausses": ["Péter Magyar", "Ferenc Gyurcsány"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle chambre du Parlement le RN a-t-il formé son premier groupe en octobre 2026 ?",
+        "reponse": "Le Sénat",
+        "fausses": ["L’Assemblée nationale", "Le Parlement européen"],
+        "precision": "Avec 15 membres."
+      },
+      "en": {
+        "question": "In which house of Parliament did the RN form its first group in October 2026?",
+        "reponse": "The Senate",
+        "fausses": ["The National Assembly", "The European Parliament"],
+        "precision": "With 15 members."
+      },
+      "cs": {
+        "question": "Ve které komoře parlamentu vytvořilo RN svou první skupinu v říjnu 2026?",
+        "reponse": "V Senátu",
+        "fausses": ["V Národním shromáždění", "V Evropském parlamentu"],
+        "precision": "S 15 členy."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel nom donne-t-on aux accords entre adversaires pour faire battre le RN au second tour ?",
+        "reponse": "Le front républicain",
+        "fausses": ["Le cordon bleu", "L’union sacrée"]
+      },
+      "en": {
+        "question": "What is the term for deals between rivals to defeat the RN in a run-off?",
+        "reponse": "The republican front",
+        "fausses": ["The cordon bleu", "The sacred union"]
+      },
+      "cs": {
+        "question": "Jak se říká dohodám soupeřů, které mají ve druhém kole porazit RN?",
+        "reponse": "Republikánská fronta",
+        "fausses": ["Modrá stuha", "Svatá unie"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel parti est arrivé deuxième au premier tour des législatives de 2024, derrière le RN et ses alliés ?",
+        "reponse": "Le Nouveau Front populaire",
+        "fausses": ["Ensemble", "Les Républicains"]
+      },
+      "en": {
+        "question": "Which alliance came second behind the RN and its allies in the first round of the 2024 parliamentary elections?",
+        "reponse": "The New Popular Front",
+        "fausses": ["Ensemble", "Les Républicains"]
+      },
+      "cs": {
+        "question": "Která aliance skončila v prvním kole parlamentních voleb 2024 druhá za RN a spojenci?",
+        "reponse": "Nová lidová fronta",
+        "fausses": ["Ensemble", "Les Républicains"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel score Jean-Marie Le Pen a-t-il obtenu à la présidentielle de 1974 ?",
+        "reponse": "0,75 %",
+        "fausses": ["4,20 %", "14,39 %"]
+      },
+      "en": {
+        "question": "What share of the vote did Jean-Marie Le Pen win in the 1974 presidential election?",
+        "reponse": "0.75%",
+        "fausses": ["4.20%", "14.39%"]
+      },
+      "cs": {
+        "question": "Kolik procent získal Jean-Marie Le Pen v prezidentských volbách 1974?",
+        "reponse": "0,75 %",
+        "fausses": ["4,20 %", "14,39 %"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien d’eurodéputés le Front national a-t-il eus en 1984 ?",
+        "reponse": "10",
+        "fausses": ["2", "24"],
+        "precision": "Avec 10,95 % des voix."
+      },
+      "en": {
+        "question": "How many MEPs did the National Front win in 1984?",
+        "reponse": "10",
+        "fausses": ["2", "24"],
+        "precision": "With 10.95% of the vote."
+      },
+      "cs": {
+        "question": "Kolik europoslanců získala Národní fronta v roce 1984?",
+        "reponse": "10",
+        "fausses": ["2", "24"],
+        "precision": "S 10,95 % hlasů."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quel mouvement Jean-Marie Le Pen a-t-il été élu député en 1956 ?",
+        "reponse": "Le poujadisme",
+        "fausses": ["Le gaullisme", "Le radicalisme"]
+      },
+      "en": {
+        "question": "With which movement was Jean-Marie Le Pen elected as an MP in 1956?",
+        "reponse": "The Poujadists",
+        "fausses": ["The Gaullists", "The Radicals"]
+      },
+      "cs": {
+        "question": "Za které hnutí byl Jean-Marie Le Pen v roce 1956 zvolen poslancem?",
+        "reponse": "Za poujadisty",
+        "fausses": ["Za gaullisty", "Za radikály"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle ville le Front national a-t-il gagnée avec Jean-Marie Le Chevallier en 1995 ?",
+        "reponse": "Toulon",
+        "fausses": ["Orange", "Marignane"]
+      },
+      "en": {
+        "question": "Which city did the National Front win with Jean-Marie Le Chevallier in 1995?",
+        "reponse": "Toulon",
+        "fausses": ["Orange", "Marignane"]
+      },
+      "cs": {
+        "question": "Které město získala Národní fronta v roce 1995 s Jeanem-Marie Le Chevallierem?",
+        "reponse": "Toulon",
+        "fausses": ["Orange", "Marignane"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel maire Front national a été élu à Orange en 1995 ?",
+        "reponse": "Jacques Bompard",
+        "fausses": ["Daniel Simonpieri", "Bruno Mégret"]
+      },
+      "en": {
+        "question": "Which National Front mayor was elected in Orange in 1995?",
+        "reponse": "Jacques Bompard",
+        "fausses": ["Daniel Simonpieri", "Bruno Mégret"]
+      },
+      "cs": {
+        "question": "Kdo byl v roce 1995 zvolen za Národní frontu starostou města Orange?",
+        "reponse": "Jacques Bompard",
+        "fausses": ["Daniel Simonpieri", "Bruno Mégret"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle ville Catherine Mégret a-t-elle gagnée en 1997 ?",
+        "reponse": "Vitrolles",
+        "fausses": ["Dreux", "Marignane"]
+      },
+      "en": {
+        "question": "Which town did Catherine Mégret win in 1997?",
+        "reponse": "Vitrolles",
+        "fausses": ["Dreux", "Marignane"]
+      },
+      "cs": {
+        "question": "Které město získala Catherine Mégretová v roce 1997?",
+        "reponse": "Vitrolles",
+        "fausses": ["Dreux", "Marignane"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel sigle désigne le parti fondé par Bruno Mégret après la scission ?",
+        "reponse": "MNR",
+        "fausses": ["MPF", "CNI"],
+        "precision": "Mouvement national républicain."
+      },
+      "en": {
+        "question": "What are the initials of the party Bruno Mégret founded after the split?",
+        "reponse": "MNR",
+        "fausses": ["MPF", "CNI"],
+        "precision": "National Republican Movement."
+      },
+      "cs": {
+        "question": "Jakou zkratku měla strana, kterou Bruno Mégret založil po rozkolu?",
+        "reponse": "MNR",
+        "fausses": ["MPF", "CNI"],
+        "precision": "Národní republikánské hnutí."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment surnommait-on l’ancien siège du parti à Saint-Cloud ?",
+        "reponse": "Le Paquebot",
+        "fausses": ["Le Bunker", "La Ruche"]
+      },
+      "en": {
+        "question": "What was the party’s former headquarters in Saint-Cloud nicknamed?",
+        "reponse": "The Ocean Liner",
+        "fausses": ["The Bunker", "The Beehive"]
+      },
+      "cs": {
+        "question": "Jak se přezdívalo bývalému sídlu strany v Saint-Cloud?",
+        "reponse": "Zaoceánský parník",
+        "fausses": ["Bunkr", "Úl"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle coalition Marine Le Pen a-t-elle lancée pour les législatives de 2012 ?",
+        "reponse": "Le Rassemblement bleu Marine",
+        "fausses": ["La Droite nationale", "Debout la France"]
+      },
+      "en": {
+        "question": "Which coalition did Marine Le Pen launch for the 2012 parliamentary elections?",
+        "reponse": "Le Rassemblement bleu Marine",
+        "fausses": ["La Droite nationale", "Debout la France"]
+      },
+      "cs": {
+        "question": "Kterou koalici založila Marine Le Penová pro parlamentní volby 2012?",
+        "reponse": "Le Rassemblement bleu Marine",
+        "fausses": ["La Droite nationale", "Debout la France"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel était le slogan de campagne de Marine Le Pen en 2017 ?",
+        "reponse": "Au nom du peuple",
+        "fausses": ["Ensemble, la France !", "La force tranquille"]
+      },
+      "en": {
+        "question": "What was Marine Le Pen’s campaign slogan in 2017?",
+        "reponse": "“In the name of the people”",
+        "fausses": ["“Together, France!”", "“The quiet strength”"]
+      },
+      "cs": {
+        "question": "Jaké bylo volební heslo Marine Le Penové v roce 2017?",
+        "reponse": "„Jménem lidu“",
+        "fausses": ["„Společně, Francie!“", "„Klidná síla“"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "À quel groupe européen le RN appartenait-il de 2019 à 2024 ?",
+        "reponse": "Identité et démocratie",
+        "fausses": ["Renew Europe", "Le PPE"]
+      },
+      "en": {
+        "question": "Which European Parliament group did the RN belong to from 2019 to 2024?",
+        "reponse": "Identity and Democracy",
+        "fausses": ["Renew Europe", "The EPP"]
+      },
+      "cs": {
+        "question": "Do které skupiny v Evropském parlamentu patřilo RN v letech 2019 až 2024?",
+        "reponse": "Identita a demokracie",
+        "fausses": ["Renew Europe", "EPP"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui préside le premier groupe du RN et de ses alliés au Sénat, formé en 2026 ?",
+        "reponse": "Edwige Diaz",
+        "fausses": ["Laure Lavalette", "Hélène Laporte"]
+      },
+      "en": {
+        "question": "Who chairs the first Senate group of the RN and its allies, formed in 2026?",
+        "reponse": "Edwige Diaz",
+        "fausses": ["Laure Lavalette", "Hélène Laporte"]
+      },
+      "cs": {
+        "question": "Kdo vede první senátní skupinu RN a spojenců z roku 2026?",
+        "reponse": "Edwige Diazová",
+        "fausses": ["Laure Lavaletteová", "Hélène Laporteová"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quelle ville s’est tenu le congrès de 2026 où Jordan Bardella a été réélu ?",
+        "reponse": "Orléans",
+        "fausses": ["Lille", "Tours"],
+        "precision": "Seul candidat, il a obtenu 98,98 % des voix."
+      },
+      "en": {
+        "question": "In which city was the 2026 congress that re-elected Jordan Bardella held?",
+        "reponse": "Orléans",
+        "fausses": ["Lille", "Tours"],
+        "precision": "The only candidate, he won 98.98% of the vote."
+      },
+      "cs": {
+        "question": "Ve kterém městě se konal sjezd 2026, který znovu zvolil Jordana Bardellu?",
+        "reponse": "V Orléansu",
+        "fausses": ["V Lille", "V Tours"],
+        "precision": "Jako jediný kandidát získal 98,98 % hlasů."
+      }
     }
   ]
 }

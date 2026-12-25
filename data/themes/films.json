@@ -580,6 +580,915 @@
         "fausses": ["1966", "1986"],
         "precision": "Ceremoniálu předsedal Jean Gabin."
       }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel animal terrorise les baigneurs dans « Les Dents de la mer » ?",
+        "reponse": "Un requin",
+        "fausses": ["Une pieuvre", "Un crocodile"]
+      },
+      "en": {
+        "question": "Which animal terrorises swimmers in “Jaws”?",
+        "reponse": "A shark",
+        "fausses": ["An octopus", "A crocodile"]
+      },
+      "cs": {
+        "question": "Které zvíře děsí plavce ve filmu „Čelisti“?",
+        "reponse": "Žralok",
+        "fausses": ["Chobotnice", "Krokodýl"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel acteur joue le capitaine Jack Sparrow ?",
+        "reponse": "Johnny Depp",
+        "fausses": ["Orlando Bloom", "Brad Pitt"]
+      },
+      "en": {
+        "question": "Which actor plays Captain Jack Sparrow?",
+        "reponse": "Johnny Depp",
+        "fausses": ["Orlando Bloom", "Brad Pitt"]
+      },
+      "cs": {
+        "question": "Který herec hraje kapitána Jacka Sparrowa?",
+        "reponse": "Johnny Depp",
+        "fausses": ["Orlando Bloom", "Brad Pitt"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment s’appelle le père de Simba dans « Le Roi lion » ?",
+        "reponse": "Mufasa",
+        "fausses": ["Scar", "Rafiki"]
+      },
+      "en": {
+        "question": "What is Simba’s father called in “The Lion King”?",
+        "reponse": "Mufasa",
+        "fausses": ["Scar", "Rafiki"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje Simbův otec ve „Lvím králi“?",
+        "reponse": "Mufasa",
+        "fausses": ["Scar", "Rafiki"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel acteur joue Harry Potter ?",
+        "reponse": "Daniel Radcliffe",
+        "fausses": ["Rupert Grint", "Elijah Wood"]
+      },
+      "en": {
+        "question": "Which actor plays Harry Potter?",
+        "reponse": "Daniel Radcliffe",
+        "fausses": ["Rupert Grint", "Elijah Wood"]
+      },
+      "cs": {
+        "question": "Který herec hraje Harryho Pottera?",
+        "reponse": "Daniel Radcliffe",
+        "fausses": ["Rupert Grint", "Elijah Wood"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel acteur a rendu célèbre Indiana Jones ?",
+        "reponse": "Harrison Ford",
+        "fausses": ["Mel Gibson", "Sean Connery"]
+      },
+      "en": {
+        "question": "Which actor made Indiana Jones famous?",
+        "reponse": "Harrison Ford",
+        "fausses": ["Mel Gibson", "Sean Connery"]
+      },
+      "cs": {
+        "question": "Který herec proslavil Indianu Jonese?",
+        "reponse": "Harrison Ford",
+        "fausses": ["Mel Gibson", "Sean Connery"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a réalisé « E.T., l’extra-terrestre » ?",
+        "reponse": "Steven Spielberg",
+        "fausses": ["George Lucas", "Robert Zemeckis"]
+      },
+      "en": {
+        "question": "Who directed “E.T. the Extra-Terrestrial”?",
+        "reponse": "Steven Spielberg",
+        "fausses": ["George Lucas", "Robert Zemeckis"]
+      },
+      "cs": {
+        "question": "Kdo režíroval film „E.T. – Mimozemšťan“?",
+        "reponse": "Steven Spielberg",
+        "fausses": ["George Lucas", "Robert Zemeckis"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment s’appelle la lune où se passe « Avatar » ?",
+        "reponse": "Pandora",
+        "fausses": ["Endor", "Titan"]
+      },
+      "en": {
+        "question": "What is the moon in “Avatar” called?",
+        "reponse": "Pandora",
+        "fausses": ["Endor", "Titan"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje měsíc, na kterém se odehrává „Avatar“?",
+        "reponse": "Pandora",
+        "fausses": ["Endor", "Titan"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel acteur joue Terminator ?",
+        "reponse": "Arnold Schwarzenegger",
+        "fausses": ["Sylvester Stallone", "Dolph Lundgren"]
+      },
+      "en": {
+        "question": "Which actor plays the Terminator?",
+        "reponse": "Arnold Schwarzenegger",
+        "fausses": ["Sylvester Stallone", "Dolph Lundgren"]
+      },
+      "cs": {
+        "question": "Který herec hraje Terminátora?",
+        "reponse": "Arnold Schwarzenegger",
+        "fausses": ["Sylvester Stallone", "Dolph Lundgren"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel sport pratique Rocky Balboa ?",
+        "reponse": "La boxe",
+        "fausses": ["La lutte", "Le judo"]
+      },
+      "en": {
+        "question": "Which sport does Rocky Balboa do?",
+        "reponse": "Boxing",
+        "fausses": ["Wrestling", "Judo"]
+      },
+      "cs": {
+        "question": "Kterému sportu se věnuje Rocky Balboa?",
+        "reponse": "Boxu",
+        "fausses": ["Zápasu", "Judu"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a réalisé la trilogie du « Seigneur des anneaux » ?",
+        "reponse": "Peter Jackson",
+        "fausses": ["Guillermo del Toro", "Chris Columbus"]
+      },
+      "en": {
+        "question": "Who directed the “Lord of the Rings” trilogy?",
+        "reponse": "Peter Jackson",
+        "fausses": ["Guillermo del Toro", "Chris Columbus"]
+      },
+      "cs": {
+        "question": "Kdo režíroval trilogii „Pán prstenů“?",
+        "reponse": "Peter Jackson",
+        "fausses": ["Guillermo del Toro", "Chris Columbus"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel acteur français joue l’agent OSS 117 dans les films de Michel Hazanavicius ?",
+        "reponse": "Jean Dujardin",
+        "fausses": ["Gilles Lellouche", "Alain Chabat"]
+      },
+      "en": {
+        "question": "Which French actor plays agent OSS 117 in Michel Hazanavicius’s films?",
+        "reponse": "Jean Dujardin",
+        "fausses": ["Gilles Lellouche", "Alain Chabat"]
+      },
+      "cs": {
+        "question": "Který francouzský herec hraje agenta OSS 117 ve filmech Michela Hazanaviciuse?",
+        "reponse": "Jean Dujardin",
+        "fausses": ["Gilles Lellouche", "Alain Chabat"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel acteur dirige la chorale dans « Les Choristes » ?",
+        "reponse": "Gérard Jugnot",
+        "fausses": ["Daniel Auteuil", "Kad Merad"]
+      },
+      "en": {
+        "question": "Which actor leads the choir in “The Chorus” (2004)?",
+        "reponse": "Gérard Jugnot",
+        "fausses": ["Daniel Auteuil", "Kad Merad"]
+      },
+      "cs": {
+        "question": "Který herec vede sbor ve filmu „Slavíci v kleci“?",
+        "reponse": "Gérard Jugnot",
+        "fausses": ["Daniel Auteuil", "Kad Merad"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel studio a produit « Toy Story » ?",
+        "reponse": "Pixar",
+        "fausses": ["DreamWorks", "Ghibli"]
+      },
+      "en": {
+        "question": "Which studio made “Toy Story”?",
+        "reponse": "Pixar",
+        "fausses": ["DreamWorks", "Ghibli"]
+      },
+      "cs": {
+        "question": "Které studio natočilo „Příběh hraček“?",
+        "reponse": "Pixar",
+        "fausses": ["DreamWorks", "Ghibli"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle actrice joue du ukulélé dans « Certains l’aiment chaud » ?",
+        "reponse": "Marilyn Monroe",
+        "fausses": ["Audrey Hepburn", "Grace Kelly"]
+      },
+      "en": {
+        "question": "Which actress plays the ukulele in “Some Like It Hot”?",
+        "reponse": "Marilyn Monroe",
+        "fausses": ["Audrey Hepburn", "Grace Kelly"]
+      },
+      "cs": {
+        "question": "Která herečka hraje na ukulele ve filmu „Někdo to rád horké“?",
+        "reponse": "Marilyn Monroe",
+        "fausses": ["Audrey Hepburn", "Grace Kelly"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel personnage à moustache Charlie Chaplin a-t-il créé ?",
+        "reponse": "Charlot",
+        "fausses": ["Zorro", "Monsieur Hulot"]
+      },
+      "en": {
+        "question": "Which moustached character did Charlie Chaplin create?",
+        "reponse": "The Tramp",
+        "fausses": ["Zorro", "Monsieur Hulot"]
+      },
+      "cs": {
+        "question": "Kterou postavu s knírkem vytvořil Charlie Chaplin?",
+        "reponse": "Tuláka",
+        "fausses": ["Zorra", "Pana Hulota"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quel pays se passe le film « Casablanca » ?",
+        "reponse": "Le Maroc",
+        "fausses": ["L’Algérie", "L’Égypte"]
+      },
+      "en": {
+        "question": "In which country is the film “Casablanca” set?",
+        "reponse": "Morocco",
+        "fausses": ["Algeria", "Egypt"]
+      },
+      "cs": {
+        "question": "Ve které zemi se odehrává film „Casablanca“?",
+        "reponse": "V Maroku",
+        "fausses": ["V Alžírsku", "V Egyptě"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a réalisé « Le Parrain » ?",
+        "reponse": "Francis Ford Coppola",
+        "fausses": ["Martin Scorsese", "Sergio Leone"]
+      },
+      "en": {
+        "question": "Who directed “The Godfather”?",
+        "reponse": "Francis Ford Coppola",
+        "fausses": ["Martin Scorsese", "Sergio Leone"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Kmotra“?",
+        "reponse": "Francis Ford Coppola",
+        "fausses": ["Martin Scorsese", "Sergio Leone"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a réalisé « Astérix et Obélix : Mission Cléopâtre » ?",
+        "reponse": "Alain Chabat",
+        "fausses": ["Claude Zidi", "Laurent Tirard"]
+      },
+      "en": {
+        "question": "Who directed “Asterix & Obelix: Mission Cleopatra”?",
+        "reponse": "Alain Chabat",
+        "fausses": ["Claude Zidi", "Laurent Tirard"]
+      },
+      "cs": {
+        "question": "Kdo režíroval film „Asterix a Obelix: Mise Kleopatra“?",
+        "reponse": "Alain Chabat",
+        "fausses": ["Claude Zidi", "Laurent Tirard"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur a reçu un Oscar pour « Joker » en 2020 ?",
+        "reponse": "Joaquin Phoenix",
+        "fausses": ["Heath Ledger", "Jared Leto"]
+      },
+      "en": {
+        "question": "Which actor won an Oscar for “Joker” in 2020?",
+        "reponse": "Joaquin Phoenix",
+        "fausses": ["Heath Ledger", "Jared Leto"]
+      },
+      "cs": {
+        "question": "Který herec získal v roce 2020 Oscara za film „Joker“?",
+        "reponse": "Joaquin Phoenix",
+        "fausses": ["Heath Ledger", "Jared Leto"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle actrice a reçu un Oscar pour « La La Land » ?",
+        "reponse": "Emma Stone",
+        "fausses": ["Emma Watson", "Natalie Portman"]
+      },
+      "en": {
+        "question": "Which actress won an Oscar for “La La Land”?",
+        "reponse": "Emma Stone",
+        "fausses": ["Emma Watson", "Natalie Portman"]
+      },
+      "cs": {
+        "question": "Která herečka získala Oscara za „La La Land“?",
+        "reponse": "Emma Stone",
+        "fausses": ["Emma Watson", "Natalie Portman"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a réalisé « Inception » ?",
+        "reponse": "Christopher Nolan",
+        "fausses": ["Denis Villeneuve", "David Fincher"]
+      },
+      "en": {
+        "question": "Who directed “Inception”?",
+        "reponse": "Christopher Nolan",
+        "fausses": ["Denis Villeneuve", "David Fincher"]
+      },
+      "cs": {
+        "question": "Kdo režíroval film „Počátek“?",
+        "reponse": "Christopher Nolan",
+        "fausses": ["Denis Villeneuve", "David Fincher"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur joue Maximus dans « Gladiator » ?",
+        "reponse": "Russell Crowe",
+        "fausses": ["Gerard Butler", "Hugh Jackman"]
+      },
+      "en": {
+        "question": "Which actor plays Maximus in “Gladiator”?",
+        "reponse": "Russell Crowe",
+        "fausses": ["Gerard Butler", "Hugh Jackman"]
+      },
+      "cs": {
+        "question": "Který herec hraje Maxima ve filmu „Gladiátor“?",
+        "reponse": "Russell Crowe",
+        "fausses": ["Gerard Butler", "Hugh Jackman"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel film d’Hitchcock contient la célèbre scène de la douche ?",
+        "reponse": "Psychose",
+        "fausses": ["Les Oiseaux", "Vertigo"]
+      },
+      "en": {
+        "question": "Which Hitchcock film has the famous shower scene?",
+        "reponse": "Psycho",
+        "fausses": ["The Birds", "Vertigo"]
+      },
+      "cs": {
+        "question": "Ve kterém Hitchcockově filmu je slavná scéna ve sprše?",
+        "reponse": "Psycho",
+        "fausses": ["Ptáci", "Vertigo"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur joue le chevalier Godefroy dans « Les Visiteurs » ?",
+        "reponse": "Jean Reno",
+        "fausses": ["Christian Clavier", "Thierry Lhermitte"]
+      },
+      "en": {
+        "question": "Which actor plays the knight Godefroy in “Les Visiteurs”?",
+        "reponse": "Jean Reno",
+        "fausses": ["Christian Clavier", "Thierry Lhermitte"]
+      },
+      "cs": {
+        "question": "Který herec hraje rytíře Godefroye v „Návštěvnících“?",
+        "reponse": "Jean Reno",
+        "fausses": ["Christian Clavier", "Thierry Lhermitte"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a réalisé « Le Grand Bleu » ?",
+        "reponse": "Luc Besson",
+        "fausses": ["Jean-Jacques Annaud", "Jean-Jacques Beineix"]
+      },
+      "en": {
+        "question": "Who directed “The Big Blue”?",
+        "reponse": "Luc Besson",
+        "fausses": ["Jean-Jacques Annaud", "Jean-Jacques Beineix"]
+      },
+      "cs": {
+        "question": "Kdo režíroval film „Magická hlubina“?",
+        "reponse": "Luc Besson",
+        "fausses": ["Jean-Jacques Annaud", "Jean-Jacques Beineix"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle actrice a débuté enfant dans « Léon » ?",
+        "reponse": "Natalie Portman",
+        "fausses": ["Scarlett Johansson", "Kirsten Dunst"]
+      },
+      "en": {
+        "question": "Which actress made her debut as a child in “Léon”?",
+        "reponse": "Natalie Portman",
+        "fausses": ["Scarlett Johansson", "Kirsten Dunst"]
+      },
+      "cs": {
+        "question": "Která herečka debutovala jako dítě ve filmu „Leon“?",
+        "reponse": "Natalie Portman",
+        "fausses": ["Scarlett Johansson", "Kirsten Dunst"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur américain est le héros du « Cinquième Élément » ?",
+        "reponse": "Bruce Willis",
+        "fausses": ["Kurt Russell", "Mel Gibson"]
+      },
+      "en": {
+        "question": "Which American actor is the hero of “The Fifth Element”?",
+        "reponse": "Bruce Willis",
+        "fausses": ["Kurt Russell", "Mel Gibson"]
+      },
+      "cs": {
+        "question": "Který americký herec je hrdinou „Pátého elementu“?",
+        "reponse": "Bruce Willis",
+        "fausses": ["Kurt Russell", "Mel Gibson"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment s’appelle l’ordinateur de « 2001, l’Odyssée de l’espace » ?",
+        "reponse": "HAL 9000",
+        "fausses": ["R2-D2", "Skynet"]
+      },
+      "en": {
+        "question": "What is the computer called in “2001: A Space Odyssey”?",
+        "reponse": "HAL 9000",
+        "fausses": ["R2-D2", "Skynet"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje počítač ve filmu „2001: Vesmírná odysea“?",
+        "reponse": "HAL 9000",
+        "fausses": ["R2-D2", "Skynet"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur joue Rick dans « Casablanca » ?",
+        "reponse": "Humphrey Bogart",
+        "fausses": ["Cary Grant", "Clark Gable"]
+      },
+      "en": {
+        "question": "Which actor plays Rick in “Casablanca”?",
+        "reponse": "Humphrey Bogart",
+        "fausses": ["Cary Grant", "Clark Gable"]
+      },
+      "cs": {
+        "question": "Který herec hraje Ricka v „Casablance“?",
+        "reponse": "Humphrey Bogart",
+        "fausses": ["Cary Grant", "Clark Gable"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui danse sous l’averse dans « Chantons sous la pluie » ?",
+        "reponse": "Gene Kelly",
+        "fausses": ["Fred Astaire", "Bing Crosby"]
+      },
+      "en": {
+        "question": "Who dances in the downpour in “Singin’ in the Rain”?",
+        "reponse": "Gene Kelly",
+        "fausses": ["Fred Astaire", "Bing Crosby"]
+      },
+      "cs": {
+        "question": "Kdo tančí v dešti ve filmu „Zpívání v dešti“?",
+        "reponse": "Gene Kelly",
+        "fausses": ["Fred Astaire", "Bing Crosby"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel cinéaste italien a réalisé « La Dolce Vita » ?",
+        "reponse": "Federico Fellini",
+        "fausses": ["Luchino Visconti", "Roberto Rossellini"]
+      },
+      "en": {
+        "question": "Which Italian director made “La Dolce Vita”?",
+        "reponse": "Federico Fellini",
+        "fausses": ["Luchino Visconti", "Roberto Rossellini"]
+      },
+      "cs": {
+        "question": "Který italský režisér natočil „Sladký život“?",
+        "reponse": "Federico Fellini",
+        "fausses": ["Luchino Visconti", "Roberto Rossellini"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur joue le chauffeur Travis Bickle dans « Taxi Driver » ?",
+        "reponse": "Robert De Niro",
+        "fausses": ["Al Pacino", "Harvey Keitel"]
+      },
+      "en": {
+        "question": "Which actor plays driver Travis Bickle in “Taxi Driver”?",
+        "reponse": "Robert De Niro",
+        "fausses": ["Al Pacino", "Harvey Keitel"]
+      },
+      "cs": {
+        "question": "Který herec hraje Travise Bickla v „Taxikáři“?",
+        "reponse": "Robert De Niro",
+        "fausses": ["Al Pacino", "Harvey Keitel"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur joue Hannibal Lecter dans « Le Silence des agneaux » ?",
+        "reponse": "Anthony Hopkins",
+        "fausses": ["Jack Nicholson", "Gary Oldman"]
+      },
+      "en": {
+        "question": "Which actor plays Hannibal Lecter in “The Silence of the Lambs”?",
+        "reponse": "Anthony Hopkins",
+        "fausses": ["Jack Nicholson", "Gary Oldman"]
+      },
+      "cs": {
+        "question": "Který herec hraje Hannibala Lectera v „Mlčení jehňátek“?",
+        "reponse": "Anthony Hopkins",
+        "fausses": ["Jack Nicholson", "Gary Oldman"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle actrice joue Ripley dans « Alien » ?",
+        "reponse": "Sigourney Weaver",
+        "fausses": ["Linda Hamilton", "Jodie Foster"]
+      },
+      "en": {
+        "question": "Which actress plays Ripley in “Alien”?",
+        "reponse": "Sigourney Weaver",
+        "fausses": ["Linda Hamilton", "Jodie Foster"]
+      },
+      "cs": {
+        "question": "Která herečka hraje Ripleyovou ve „Vetřelci“?",
+        "reponse": "Sigourney Weaver",
+        "fausses": ["Linda Hamilton", "Jodie Foster"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel acteur joue J. Robert Oppenheimer dans le film de 2023 ?",
+        "reponse": "Cillian Murphy",
+        "fausses": ["Matt Damon", "Robert Downey Jr."]
+      },
+      "en": {
+        "question": "Which actor plays J. Robert Oppenheimer in the 2023 film?",
+        "reponse": "Cillian Murphy",
+        "fausses": ["Matt Damon", "Robert Downey Jr."]
+      },
+      "cs": {
+        "question": "Který herec hraje J. Roberta Oppenheimera ve filmu z roku 2023?",
+        "reponse": "Cillian Murphy",
+        "fausses": ["Matt Damon", "Robert Downey Jr."]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle récompense suprême remet le festival de Venise ?",
+        "reponse": "Le Lion d’or",
+        "fausses": ["L’Ours d’or", "La Palme d’or"],
+        "precision": "L’Ours d’or est remis à Berlin."
+      },
+      "en": {
+        "question": "What is the top prize at the Venice Film Festival?",
+        "reponse": "The Golden Lion",
+        "fausses": ["The Golden Bear", "The Palme d’Or"],
+        "precision": "The Golden Bear is awarded in Berlin."
+      },
+      "cs": {
+        "question": "Jaká je hlavní cena festivalu v Benátkách?",
+        "reponse": "Zlatý lev",
+        "fausses": ["Zlatý medvěd", "Zlatá palma"],
+        "precision": "Zlatého medvěda uděluje Berlín."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle actrice joue Scarlett O’Hara dans « Autant en emporte le vent » ?",
+        "reponse": "Vivien Leigh",
+        "fausses": ["Ingrid Bergman", "Bette Davis"]
+      },
+      "en": {
+        "question": "Which actress plays Scarlett O’Hara in “Gone with the Wind”?",
+        "reponse": "Vivien Leigh",
+        "fausses": ["Ingrid Bergman", "Bette Davis"]
+      },
+      "cs": {
+        "question": "Která herečka hraje Scarlett O’Harovou ve filmu „Jih proti Severu“?",
+        "reponse": "Vivien Leigh",
+        "fausses": ["Ingrid Bergman", "Bette Davis"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle actrice est l’héroïne de « Diamants sur canapé » ?",
+        "reponse": "Audrey Hepburn",
+        "fausses": ["Elizabeth Taylor", "Doris Day"]
+      },
+      "en": {
+        "question": "Which actress stars in “Breakfast at Tiffany’s”?",
+        "reponse": "Audrey Hepburn",
+        "fausses": ["Elizabeth Taylor", "Doris Day"]
+      },
+      "cs": {
+        "question": "Která herečka hraje hlavní roli ve „Snídani u Tiffanyho“?",
+        "reponse": "Audrey Hepburn",
+        "fausses": ["Elizabeth Taylor", "Doris Day"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel premier long métrage d’animation Disney est sorti en 1937 ?",
+        "reponse": "Blanche-Neige et les Sept Nains",
+        "fausses": ["Pinocchio", "Bambi"]
+      },
+      "en": {
+        "question": "Which was Disney’s first animated feature, released in 1937?",
+        "reponse": "Snow White and the Seven Dwarfs",
+        "fausses": ["Pinocchio", "Bambi"]
+      },
+      "cs": {
+        "question": "Který první celovečerní animovaný film uvedl Disney v roce 1937?",
+        "reponse": "Sněhurka a sedm trpaslíků",
+        "fausses": ["Pinocchio", "Bambi"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle réalisatrice a reçu la Palme d’or 2021 pour « Titane » ?",
+        "reponse": "Julia Ducournau",
+        "fausses": ["Mia Hansen-Løve", "Céline Sciamma"]
+      },
+      "en": {
+        "question": "Which director won the 2021 Palme d’Or for “Titane”?",
+        "reponse": "Julia Ducournau",
+        "fausses": ["Mia Hansen-Løve", "Céline Sciamma"]
+      },
+      "cs": {
+        "question": "Která režisérka získala Zlatou palmu 2021 za film „Titane“?",
+        "reponse": "Julia Ducournau",
+        "fausses": ["Mia Hansen-Løve", "Céline Sciamma"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « Les Parapluies de Cherbourg » ?",
+        "reponse": "Jacques Demy",
+        "fausses": ["Claude Lelouch", "Éric Rohmer"]
+      },
+      "en": {
+        "question": "Who directed “The Umbrellas of Cherbourg”?",
+        "reponse": "Jacques Demy",
+        "fausses": ["Claude Lelouch", "Éric Rohmer"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Paraplíčka ze Cherbourgu“?",
+        "reponse": "Jacques Demy",
+        "fausses": ["Claude Lelouch", "Éric Rohmer"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « La Grande Illusion » en 1937 ?",
+        "reponse": "Jean Renoir",
+        "fausses": ["Marcel Carné", "René Clair"]
+      },
+      "en": {
+        "question": "Who directed “La Grande Illusion” in 1937?",
+        "reponse": "Jean Renoir",
+        "fausses": ["Marcel Carné", "René Clair"]
+      },
+      "cs": {
+        "question": "Kdo režíroval v roce 1937 „Velkou iluzi“?",
+        "reponse": "Jean Renoir",
+        "fausses": ["Marcel Carné", "René Clair"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « Les Enfants du paradis » ?",
+        "reponse": "Marcel Carné",
+        "fausses": ["Jean Cocteau", "Jacques Becker"],
+        "precision": "Sur un scénario de Jacques Prévert."
+      },
+      "en": {
+        "question": "Who directed “Children of Paradise” (1945)?",
+        "reponse": "Marcel Carné",
+        "fausses": ["Jean Cocteau", "Jacques Becker"],
+        "precision": "From a script by Jacques Prévert."
+      },
+      "cs": {
+        "question": "Kdo režíroval „Děti ráje“?",
+        "reponse": "Marcel Carné",
+        "fausses": ["Jean Cocteau", "Jacques Becker"],
+        "precision": "Podle scénáře Jacquese Préverta."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel cinéaste soviétique a réalisé « Le Cuirassé Potemkine » ?",
+        "reponse": "Sergueï Eisenstein",
+        "fausses": ["Dziga Vertov", "Andreï Tarkovski"]
+      },
+      "en": {
+        "question": "Which Soviet director made “Battleship Potemkin”?",
+        "reponse": "Sergei Eisenstein",
+        "fausses": ["Dziga Vertov", "Andrei Tarkovsky"]
+      },
+      "cs": {
+        "question": "Který sovětský režisér natočil „Křižník Potěmkin“?",
+        "reponse": "Sergej Ejzenštejn",
+        "fausses": ["Dziga Vertov", "Andrej Tarkovskij"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « Le Voleur de bicyclette » ?",
+        "reponse": "Vittorio De Sica",
+        "fausses": ["Michelangelo Antonioni", "Pier Paolo Pasolini"]
+      },
+      "en": {
+        "question": "Who directed “Bicycle Thieves”?",
+        "reponse": "Vittorio De Sica",
+        "fausses": ["Michelangelo Antonioni", "Pier Paolo Pasolini"]
+      },
+      "cs": {
+        "question": "Kdo režíroval film „Zloději kol“?",
+        "reponse": "Vittorio De Sica",
+        "fausses": ["Michelangelo Antonioni", "Pier Paolo Pasolini"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel film de 1927 est considéré comme le premier film parlant ?",
+        "reponse": "Le Chanteur de jazz",
+        "fausses": ["L’Aurore", "Les Ailes"]
+      },
+      "en": {
+        "question": "Which 1927 film is regarded as the first talkie?",
+        "reponse": "The Jazz Singer",
+        "fausses": ["Sunrise", "Wings"]
+      },
+      "cs": {
+        "question": "Který film z roku 1927 je považován za první zvukový?",
+        "reponse": "Jazzový zpěvák",
+        "fausses": ["Východ slunce", "Křídla"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel comique a reçu le César du meilleur acteur pour « Tchao Pantin » ?",
+        "reponse": "Coluche",
+        "fausses": ["Michel Serrault", "Pierre Richard"]
+      },
+      "en": {
+        "question": "Which comedian won the César for Best Actor for “Tchao Pantin”?",
+        "reponse": "Coluche",
+        "fausses": ["Michel Serrault", "Pierre Richard"]
+      },
+      "cs": {
+        "question": "Který komik získal Césara za hlavní roli ve filmu „Tchao Pantin“?",
+        "reponse": "Coluche",
+        "fausses": ["Michel Serrault", "Pierre Richard"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « Belle de jour », avec Catherine Deneuve ?",
+        "reponse": "Luis Buñuel",
+        "fausses": ["Roman Polanski", "Louis Malle"]
+      },
+      "en": {
+        "question": "Who directed “Belle de Jour”, starring Catherine Deneuve?",
+        "reponse": "Luis Buñuel",
+        "fausses": ["Roman Polanski", "Louis Malle"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Krásku dne“ s Catherine Deneuveovou?",
+        "reponse": "Luis Buñuel",
+        "fausses": ["Roman Polański", "Louis Malle"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel film a reçu l’Oscar du meilleur film en 2023 ?",
+        "reponse": "Everything Everywhere All at Once",
+        "fausses": ["Top Gun: Maverick", "The Fabelmans"]
+      },
+      "en": {
+        "question": "Which film won the Oscar for Best Picture in 2023?",
+        "reponse": "Everything Everywhere All at Once",
+        "fausses": ["Top Gun: Maverick", "The Fabelmans"]
+      },
+      "cs": {
+        "question": "Který film získal v roce 2023 Oscara za nejlepší film?",
+        "reponse": "Všechno, všude, najednou",
+        "fausses": ["Top Gun: Maverick", "Fabelmanovi"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel film de Sean Baker a reçu la Palme d’or en 2024 ?",
+        "reponse": "Anora",
+        "fausses": ["Tangerine", "The Florida Project"],
+        "precision": "Il a aussi reçu l’Oscar du meilleur film en 2025."
+      },
+      "en": {
+        "question": "Which Sean Baker film won the Palme d’Or in 2024?",
+        "reponse": "Anora",
+        "fausses": ["Tangerine", "The Florida Project"],
+        "precision": "It also won the Oscar for Best Picture in 2025."
+      },
+      "cs": {
+        "question": "Který film Seana Bakera získal v roce 2024 Zlatou palmu?",
+        "reponse": "Anora",
+        "fausses": ["Tangerine", "The Florida Project"],
+        "precision": "V roce 2025 získal i Oscara za nejlepší film."
+      }
     }
   ]
 }

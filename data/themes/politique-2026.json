@@ -599,6 +599,918 @@
         "fausses": ["V Antarktidě", "Na Faerských ostrovech"],
         "precision": "V Nuuku."
       }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui est président de la République française en 2026 ?",
+        "reponse": "Emmanuel Macron",
+        "fausses": ["François Hollande", "Édouard Philippe"]
+      },
+      "en": {
+        "question": "Who is president of France in 2026?",
+        "reponse": "Emmanuel Macron",
+        "fausses": ["François Hollande", "Édouard Philippe"]
+      },
+      "cs": {
+        "question": "Kdo je v roce 2026 francouzským prezidentem?",
+        "reponse": "Emmanuel Macron",
+        "fausses": ["François Hollande", "Édouard Philippe"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui est ministre de l’Intérieur en 2026 dans le gouvernement Lecornu ?",
+        "reponse": "Laurent Nuñez",
+        "fausses": ["Bruno Retailleau", "Christophe Castaner"]
+      },
+      "en": {
+        "question": "Who is France’s interior minister in 2026 in the Lecornu government?",
+        "reponse": "Laurent Nuñez",
+        "fausses": ["Bruno Retailleau", "Christophe Castaner"]
+      },
+      "cs": {
+        "question": "Kdo je v roce 2026 ministrem vnitra v Lecornuově vládě?",
+        "reponse": "Laurent Nuñez",
+        "fausses": ["Bruno Retailleau", "Christophe Castaner"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel ministre de la Justice siège dans le gouvernement Lecornu en 2026 ?",
+        "reponse": "Gérald Darmanin",
+        "fausses": ["Éric Dupond-Moretti", "Didier Migaud"]
+      },
+      "en": {
+        "question": "Who is justice minister in the Lecornu government in 2026?",
+        "reponse": "Gérald Darmanin",
+        "fausses": ["Éric Dupond-Moretti", "Didier Migaud"]
+      },
+      "cs": {
+        "question": "Kdo je v roce 2026 ministrem spravedlnosti v Lecornuově vládě?",
+        "reponse": "Gérald Darmanin",
+        "fausses": ["Éric Dupond-Moretti", "Didier Migaud"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quelle ville française s’est tenu le G7 de juin 2026 ?",
+        "reponse": "Évian",
+        "fausses": ["Biarritz", "Deauville"]
+      },
+      "en": {
+        "question": "In which French town was the June 2026 G7 summit held?",
+        "reponse": "Évian",
+        "fausses": ["Biarritz", "Deauville"]
+      },
+      "cs": {
+        "question": "Ve kterém francouzském městě se konal summit G7 v červnu 2026?",
+        "reponse": "V Évianu",
+        "fausses": ["V Biarritz", "V Deauville"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel pape est venu en France en septembre 2026 ?",
+        "reponse": "Léon XIV",
+        "fausses": ["François", "Benoît XVI"]
+      },
+      "en": {
+        "question": "Which pope visited France in September 2026?",
+        "reponse": "Leo XIV",
+        "fausses": ["Francis", "Benedict XVI"]
+      },
+      "cs": {
+        "question": "Který papež navštívil Francii v září 2026?",
+        "reponse": "Lev XIV.",
+        "fausses": ["František", "Benedikt XVI."]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel champion de judo s’est déclaré candidat à la présidentielle en novembre 2026 ?",
+        "reponse": "Teddy Riner",
+        "fausses": ["David Douillet", "Lucie Décosse"]
+      },
+      "en": {
+        "question": "Which judo champion declared himself a presidential candidate in November 2026?",
+        "reponse": "Teddy Riner",
+        "fausses": ["David Douillet", "Lucie Décosse"]
+      },
+      "cs": {
+        "question": "Který mistr v judu oznámil v listopadu 2026 kandidaturu na prezidenta?",
+        "reponse": "Teddy Riner",
+        "fausses": ["David Douillet", "Lucie Décosseová"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle maire de Paris n’a pas brigué de nouveau mandat en 2026 ?",
+        "reponse": "Anne Hidalgo",
+        "fausses": ["Rachida Dati", "Valérie Pécresse"]
+      },
+      "en": {
+        "question": "Which mayor of Paris did not seek another term in 2026?",
+        "reponse": "Anne Hidalgo",
+        "fausses": ["Rachida Dati", "Valérie Pécresse"]
+      },
+      "cs": {
+        "question": "Která starostka Paříže se v roce 2026 už neucházela o další mandát?",
+        "reponse": "Anne Hidalgová",
+        "fausses": ["Rachida Datiová", "Valérie Pécresseová"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui préside l’Assemblée nationale en 2026 ?",
+        "reponse": "Yaël Braun-Pivet",
+        "fausses": ["Clémence Guetté", "Richard Ferrand"]
+      },
+      "en": {
+        "question": "Who is president of the French National Assembly in 2026?",
+        "reponse": "Yaël Braun-Pivet",
+        "fausses": ["Clémence Guetté", "Richard Ferrand"]
+      },
+      "cs": {
+        "question": "Kdo v roce 2026 předsedá Národnímu shromáždění?",
+        "reponse": "Yaël Braun-Pivetová",
+        "fausses": ["Clémence Guettéová", "Richard Ferrand"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quels camps politiques ont conservé Paris, Lyon et Marseille en mars 2026 ?",
+        "reponse": "La gauche",
+        "fausses": ["La droite", "Le centre"]
+      },
+      "en": {
+        "question": "Which political side kept Paris, Lyon and Marseille in March 2026?",
+        "reponse": "The left",
+        "fausses": ["The right", "The centre"]
+      },
+      "cs": {
+        "question": "Který tábor si v březnu 2026 udržel Paříž, Lyon a Marseille?",
+        "reponse": "Levice",
+        "fausses": ["Pravice", "Střed"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel maire a été réélu à Lyon en mars 2026 ?",
+        "reponse": "Grégory Doucet",
+        "fausses": ["Gérard Collomb", "Laurent Wauquiez"]
+      },
+      "en": {
+        "question": "Which mayor was re-elected in Lyon in March 2026?",
+        "reponse": "Grégory Doucet",
+        "fausses": ["Gérard Collomb", "Laurent Wauquiez"]
+      },
+      "cs": {
+        "question": "Který starosta byl v březnu 2026 znovu zvolen v Lyonu?",
+        "reponse": "Grégory Doucet",
+        "fausses": ["Gérard Collomb", "Laurent Wauquiez"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel ancien président a été condamné en appel dans l’affaire libyenne en novembre 2026 ?",
+        "reponse": "Nicolas Sarkozy",
+        "fausses": ["François Hollande", "Valéry Giscard d’Estaing"],
+        "precision": "Ses avocats ont annoncé un pourvoi en cassation."
+      },
+      "en": {
+        "question": "Which former president was convicted on appeal in the Libya case in November 2026?",
+        "reponse": "Nicolas Sarkozy",
+        "fausses": ["François Hollande", "Valéry Giscard d’Estaing"],
+        "precision": "His lawyers announced a further appeal."
+      },
+      "cs": {
+        "question": "Který bývalý prezident byl v listopadu 2026 odsouzen odvolacím soudem v libyjské kauze?",
+        "reponse": "Nicolas Sarkozy",
+        "fausses": ["François Hollande", "Valéry Giscard d’Estaing"],
+        "precision": "Jeho advokáti oznámili dovolání ke kasačnímu soudu."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel dirigeant du Parti socialiste critiquait Jean-Luc Mélenchon après les municipales de 2026 ?",
+        "reponse": "Olivier Faure",
+        "fausses": ["Benoît Hamon", "Jean-Christophe Cambadélis"]
+      },
+      "en": {
+        "question": "Which Socialist Party leader criticised Jean-Luc Mélenchon after the 2026 local elections?",
+        "reponse": "Olivier Faure",
+        "fausses": ["Benoît Hamon", "Jean-Christophe Cambadélis"]
+      },
+      "cs": {
+        "question": "Který šéf socialistů kritizoval Jeana-Luca Mélenchona po komunálních volbách 2026?",
+        "reponse": "Olivier Faure",
+        "fausses": ["Benoît Hamon", "Jean-Christophe Cambadélis"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Combien de tours ont eu les élections municipales de mars 2026 ?",
+        "reponse": "Deux",
+        "fausses": ["Un", "Trois"]
+      },
+      "en": {
+        "question": "How many rounds were there in the March 2026 local elections?",
+        "reponse": "Two",
+        "fausses": ["One", "Three"]
+      },
+      "cs": {
+        "question": "Kolik kol měly komunální volby v březnu 2026?",
+        "reponse": "Dvě",
+        "fausses": ["Jedno", "Tři"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est ministre des Affaires étrangères après le remaniement de février 2026 ?",
+        "reponse": "Jean-Noël Barrot",
+        "fausses": ["Stéphane Séjourné", "Jean-Yves Le Drian"]
+      },
+      "en": {
+        "question": "Who is French foreign minister after the February 2026 reshuffle?",
+        "reponse": "Jean-Noël Barrot",
+        "fausses": ["Stéphane Séjourné", "Jean-Yves Le Drian"]
+      },
+      "cs": {
+        "question": "Kdo je francouzským ministrem zahraničí po obměně vlády v únoru 2026?",
+        "reponse": "Jean-Noël Barrot",
+        "fausses": ["Stéphane Séjourné", "Jean-Yves Le Drian"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est ministre des Armées après le remaniement de février 2026 ?",
+        "reponse": "Catherine Vautrin",
+        "fausses": ["Florence Parly", "Alice Rufo"]
+      },
+      "en": {
+        "question": "Who is French armed forces minister after the February 2026 reshuffle?",
+        "reponse": "Catherine Vautrin",
+        "fausses": ["Florence Parly", "Alice Rufo"]
+      },
+      "cs": {
+        "question": "Kdo je po obměně vlády v únoru 2026 ministrem obrany?",
+        "reponse": "Catherine Vautrinová",
+        "fausses": ["Florence Parlyová", "Alice Rufoová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est ministre de l’Économie après le remaniement de février 2026 ?",
+        "reponse": "Roland Lescure",
+        "fausses": ["Bruno Le Maire", "Éric Lombard"]
+      },
+      "en": {
+        "question": "Who is French economy minister after the February 2026 reshuffle?",
+        "reponse": "Roland Lescure",
+        "fausses": ["Bruno Le Maire", "Éric Lombard"]
+      },
+      "cs": {
+        "question": "Kdo je po obměně vlády v únoru 2026 ministrem hospodářství?",
+        "reponse": "Roland Lescure",
+        "fausses": ["Bruno Le Maire", "Éric Lombard"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est ministre de l’Éducation nationale après le remaniement de février 2026 ?",
+        "reponse": "Édouard Geffray",
+        "fausses": ["Pap Ndiaye", "Jean-Michel Blanquer"]
+      },
+      "en": {
+        "question": "Who is French education minister after the February 2026 reshuffle?",
+        "reponse": "Édouard Geffray",
+        "fausses": ["Pap Ndiaye", "Jean-Michel Blanquer"]
+      },
+      "cs": {
+        "question": "Kdo je po obměně vlády v únoru 2026 ministrem školství?",
+        "reponse": "Édouard Geffray",
+        "fausses": ["Pap Ndiaye", "Jean-Michel Blanquer"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est porte-parole du gouvernement au début de 2026 ?",
+        "reponse": "Maud Bregeon",
+        "fausses": ["Sibeth Ndiaye", "Prisca Thevenot"]
+      },
+      "en": {
+        "question": "Who is the French government spokesperson in early 2026?",
+        "reponse": "Maud Bregeon",
+        "fausses": ["Sibeth Ndiaye", "Prisca Thevenot"]
+      },
+      "cs": {
+        "question": "Kdo je na začátku roku 2026 mluvčím francouzské vlády?",
+        "reponse": "Maud Bregeonová",
+        "fausses": ["Sibeth Ndiayeová", "Prisca Thevenotová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ministre a pris la tête de la Cour des comptes en février 2026 ?",
+        "reponse": "Amélie de Montchalin",
+        "fausses": ["Agnès Pannier-Runacher", "Élisabeth Borne"]
+      },
+      "en": {
+        "question": "Which minister became head of France’s Court of Audit in February 2026?",
+        "reponse": "Amélie de Montchalin",
+        "fausses": ["Agnès Pannier-Runacher", "Élisabeth Borne"]
+      },
+      "cs": {
+        "question": "Která ministryně se v únoru 2026 postavila do čela účetního dvora?",
+        "reponse": "Amélie de Montchalinová",
+        "fausses": ["Agnès Pannier-Runacherová", "Élisabeth Borneová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel ancien ministre a quitté la présidence de l’Institut du monde arabe en février 2026 ?",
+        "reponse": "Jack Lang",
+        "fausses": ["Dominique Baudis", "Frédéric Mitterrand"]
+      },
+      "en": {
+        "question": "Which former minister left the presidency of the Arab World Institute in February 2026?",
+        "reponse": "Jack Lang",
+        "fausses": ["Dominique Baudis", "Frédéric Mitterrand"]
+      },
+      "cs": {
+        "question": "Který bývalý ministr odešel v únoru 2026 z čela Institutu arabského světa?",
+        "reponse": "Jack Lang",
+        "fausses": ["Dominique Baudis", "Frédéric Mitterrand"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel ancien Premier ministre est mort le 23 mars 2026 ?",
+        "reponse": "Lionel Jospin",
+        "fausses": ["Édouard Balladur", "Alain Juppé"],
+        "precision": "Il a dirigé le gouvernement de 1997 à 2002."
+      },
+      "en": {
+        "question": "Which former French prime minister died on 23 March 2026?",
+        "reponse": "Lionel Jospin",
+        "fausses": ["Édouard Balladur", "Alain Juppé"],
+        "precision": "He led the government from 1997 to 2002."
+      },
+      "cs": {
+        "question": "Který bývalý francouzský premiér zemřel 23. března 2026?",
+        "reponse": "Lionel Jospin",
+        "fausses": ["Édouard Balladur", "Alain Juppé"],
+        "precision": "Vládu vedl v letech 1997 až 2002."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel est le nom du futur sous-marin nucléaire annoncé par Emmanuel Macron en mars 2026 ?",
+        "reponse": "L’Invincible",
+        "fausses": ["Le Redoutable", "Le Charlemagne"]
+      },
+      "en": {
+        "question": "What is the name of the future nuclear submarine announced by Emmanuel Macron in March 2026?",
+        "reponse": "L’Invincible",
+        "fausses": ["Le Redoutable", "Le Charlemagne"]
+      },
+      "cs": {
+        "question": "Jak se bude jmenovat jaderná ponorka, kterou Emmanuel Macron oznámil v březnu 2026?",
+        "reponse": "L’Invincible",
+        "fausses": ["Le Redoutable", "Le Charlemagne"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quel pays Cécile Kohler et Jacques Paris, revenus en avril 2026, étaient-ils détenus ?",
+        "reponse": "L’Iran",
+        "fausses": ["La Russie", "Le Mali"]
+      },
+      "en": {
+        "question": "In which country had Cécile Kohler and Jacques Paris, who returned in April 2026, been held?",
+        "reponse": "Iran",
+        "fausses": ["Russia", "Mali"]
+      },
+      "cs": {
+        "question": "Ve které zemi byli drženi Cécile Kohlerová a Jacques Paris, kteří se vrátili v dubnu 2026?",
+        "reponse": "V Íránu",
+        "fausses": ["V Rusku", "V Mali"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quel territoire les élections provinciales ont-elles eu lieu le 28 juin 2026 ?",
+        "reponse": "La Nouvelle-Calédonie",
+        "fausses": ["La Polynésie française", "Mayotte"]
+      },
+      "en": {
+        "question": "Which French territory held provincial elections on 28 June 2026?",
+        "reponse": "New Caledonia",
+        "fausses": ["French Polynesia", "Mayotte"]
+      },
+      "cs": {
+        "question": "Ve kterém francouzském území se 28. června 2026 konaly provinční volby?",
+        "reponse": "V Nové Kaledonii",
+        "fausses": ["Ve Francouzské Polynésii", "Na Mayotte"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle peine de prison la cour d’appel a-t-elle prononcée contre Nicolas Sarkozy le 30 novembre 2026 ?",
+        "reponse": "Cinq ans",
+        "fausses": ["Un an", "Dix ans"],
+        "precision": "Il a annoncé un pourvoi en cassation."
+      },
+      "en": {
+        "question": "What prison sentence did the appeal court give Nicolas Sarkozy on 30 November 2026?",
+        "reponse": "Five years",
+        "fausses": ["One year", "Ten years"],
+        "precision": "He announced a further appeal."
+      },
+      "cs": {
+        "question": "Jaký trest vězení uložil odvolací soud Nicolasi Sarkozymu 30. listopadu 2026?",
+        "reponse": "Pět let",
+        "fausses": ["Jeden rok", "Deset let"],
+        "precision": "Oznámil dovolání ke kasačnímu soudu."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle maire socialiste a été réélue à Nantes en 2026 ?",
+        "reponse": "Johanna Rolland",
+        "fausses": ["Nathalie Appéré", "Martine Aubry"]
+      },
+      "en": {
+        "question": "Which Socialist mayor was re-elected in Nantes in 2026?",
+        "reponse": "Johanna Rolland",
+        "fausses": ["Nathalie Appéré", "Martine Aubry"]
+      },
+      "cs": {
+        "question": "Která socialistická starostka byla v roce 2026 znovu zvolena v Nantes?",
+        "reponse": "Johanna Rollandová",
+        "fausses": ["Nathalie Appéréová", "Martine Aubryová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle maire a été réélue à Rennes en 2026 ?",
+        "reponse": "Nathalie Appéré",
+        "fausses": ["Johanna Rolland", "Anne Vignot"]
+      },
+      "en": {
+        "question": "Which mayor was re-elected in Rennes in 2026?",
+        "reponse": "Nathalie Appéré",
+        "fausses": ["Johanna Rolland", "Anne Vignot"]
+      },
+      "cs": {
+        "question": "Která starostka byla v roce 2026 znovu zvolena v Rennes?",
+        "reponse": "Nathalie Appéréová",
+        "fausses": ["Johanna Rollandová", "Anne Vignotová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel maire a été réélu à Toulouse en 2026 ?",
+        "reponse": "Jean-Luc Moudenc",
+        "fausses": ["Pierre Cohen", "François Piquemal"]
+      },
+      "en": {
+        "question": "Which mayor was re-elected in Toulouse in 2026?",
+        "reponse": "Jean-Luc Moudenc",
+        "fausses": ["Pierre Cohen", "François Piquemal"]
+      },
+      "cs": {
+        "question": "Který starosta byl v roce 2026 znovu zvolen v Toulouse?",
+        "reponse": "Jean-Luc Moudenc",
+        "fausses": ["Pierre Cohen", "François Piquemal"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel maire socialiste a été réélu à Montpellier en 2026 ?",
+        "reponse": "Michaël Delafosse",
+        "fausses": ["Philippe Saurel", "Mohed Altrad"]
+      },
+      "en": {
+        "question": "Which Socialist mayor was re-elected in Montpellier in 2026?",
+        "reponse": "Michaël Delafosse",
+        "fausses": ["Philippe Saurel", "Mohed Altrad"]
+      },
+      "cs": {
+        "question": "Který socialistický starosta byl v roce 2026 znovu zvolen v Montpellieru?",
+        "reponse": "Michaël Delafosse",
+        "fausses": ["Philippe Saurel", "Mohed Altrad"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle ville Christophe Béchu a-t-il été réélu maire en 2026 ?",
+        "reponse": "Angers",
+        "fausses": ["Le Mans", "Tours"]
+      },
+      "en": {
+        "question": "In which city was Christophe Béchu re-elected mayor in 2026?",
+        "reponse": "Angers",
+        "fausses": ["Le Mans", "Tours"]
+      },
+      "cs": {
+        "question": "Ve kterém městě byl v roce 2026 znovu zvolen starostou Christophe Béchu?",
+        "reponse": "V Angers",
+        "fausses": ["V Le Mans", "V Tours"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle ville l’ancien ministre Stéphane Le Foll a-t-il été réélu en 2026 ?",
+        "reponse": "Le Mans",
+        "fausses": ["Nancy", "Rouen"]
+      },
+      "en": {
+        "question": "In which city was former minister Stéphane Le Foll re-elected in 2026?",
+        "reponse": "Le Mans",
+        "fausses": ["Nancy", "Rouen"]
+      },
+      "cs": {
+        "question": "Ve kterém městě byl v roce 2026 znovu zvolen bývalý ministr Stéphane Le Foll?",
+        "reponse": "V Le Mans",
+        "fausses": ["V Nancy", "V Rouenu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle grande ville bretonne est passée à droite en 2026, après 37 ans à gauche ?",
+        "reponse": "Brest",
+        "fausses": ["Rennes", "Quimper"]
+      },
+      "en": {
+        "question": "Which big Breton city moved to the right in 2026 after 37 years on the left?",
+        "reponse": "Brest",
+        "fausses": ["Rennes", "Quimper"]
+      },
+      "cs": {
+        "question": "Které velké bretaňské město přešlo v roce 2026 k pravici po 37 letech vlády levice?",
+        "reponse": "Brest",
+        "fausses": ["Rennes", "Quimper"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel député de la Somme a retiré sa candidature à la présidentielle en novembre 2026 ?",
+        "reponse": "François Ruffin",
+        "fausses": ["Alexis Corbière", "Jérôme Guedj"]
+      },
+      "en": {
+        "question": "Which MP for the Somme withdrew from the presidential race in November 2026?",
+        "reponse": "François Ruffin",
+        "fausses": ["Alexis Corbière", "Jérôme Guedj"]
+      },
+      "cs": {
+        "question": "Který poslanec za departement Somme odstoupil v listopadu 2026 z prezidentské volby?",
+        "reponse": "François Ruffin",
+        "fausses": ["Alexis Corbière", "Jérôme Guedj"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle journaliste a annoncé sa candidature en octobre 2026 sur France Inter ?",
+        "reponse": "Natacha Polony",
+        "fausses": ["Léa Salamé", "Élise Lucet"]
+      },
+      "en": {
+        "question": "Which journalist announced her presidential bid on France Inter in October 2026?",
+        "reponse": "Natacha Polony",
+        "fausses": ["Léa Salamé", "Élise Lucet"]
+      },
+      "cs": {
+        "question": "Která novinářka oznámila v říjnu 2026 kandidaturu ve vysílání France Inter?",
+        "reponse": "Natacha Polonyová",
+        "fausses": ["Léa Salaméová", "Élise Lucetová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle région Xavier Bertrand préside-t-il en 2026 ?",
+        "reponse": "Les Hauts-de-France",
+        "fausses": ["Le Grand Est", "La Normandie"]
+      },
+      "en": {
+        "question": "Which region does Xavier Bertrand head in 2026?",
+        "reponse": "Hauts-de-France",
+        "fausses": ["Grand Est", "Normandy"]
+      },
+      "cs": {
+        "question": "Kterému regionu v roce 2026 předsedá Xavier Bertrand?",
+        "reponse": "Hauts-de-France",
+        "fausses": ["Grand Est", "Normandie"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel est le parti d’Édouard Philippe ?",
+        "reponse": "Horizons",
+        "fausses": ["Renaissance", "Le MoDem"]
+      },
+      "en": {
+        "question": "What is Édouard Philippe’s party?",
+        "reponse": "Horizons",
+        "fausses": ["Renaissance", "MoDem"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje strana Édouarda Philippa?",
+        "reponse": "Horizons",
+        "fausses": ["Renaissance", "MoDem"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a succédé à Amélie de Montchalin aux Comptes publics en février 2026 ?",
+        "reponse": "David Amiel",
+        "fausses": ["Thomas Cazenave", "Laurent Saint-Martin"]
+      },
+      "en": {
+        "question": "Who succeeded Amélie de Montchalin as public accounts minister in February 2026?",
+        "reponse": "David Amiel",
+        "fausses": ["Thomas Cazenave", "Laurent Saint-Martin"]
+      },
+      "cs": {
+        "question": "Kdo v únoru 2026 vystřídal Amélii de Montchalinovou na ministerstvu veřejných účtů?",
+        "reponse": "David Amiel",
+        "fausses": ["Thomas Cazenave", "Laurent Saint-Martin"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "À qui Amélie de Montchalin a-t-elle succédé à la Cour des comptes ?",
+        "reponse": "Pierre Moscovici",
+        "fausses": ["Didier Migaud", "Philippe Séguin"]
+      },
+      "en": {
+        "question": "Whom did Amélie de Montchalin replace at the Court of Audit?",
+        "reponse": "Pierre Moscovici",
+        "fausses": ["Didier Migaud", "Philippe Séguin"]
+      },
+      "cs": {
+        "question": "Koho vystřídala Amélie de Montchalinová v čele účetního dvora?",
+        "reponse": "Pierra Moscoviciho",
+        "fausses": ["Didiera Migauda", "Philippa Séguina"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui est devenue la première présidente du CESE en mai 2026 ?",
+        "reponse": "Claire Thoury",
+        "fausses": ["Laurence Parisot", "Sophie Binet"]
+      },
+      "en": {
+        "question": "Who became the first woman to chair France’s economic, social and environmental council in May 2026?",
+        "reponse": "Claire Thoury",
+        "fausses": ["Laurence Parisot", "Sophie Binet"]
+      },
+      "cs": {
+        "question": "Která žena se v květnu 2026 poprvé stala předsedkyní Hospodářské, sociální a environmentální rady?",
+        "reponse": "Claire Thouryová",
+        "fausses": ["Laurence Parisotová", "Sophie Binetová"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel ministre du Travail de 2026 avait dirigé la SNCF ?",
+        "reponse": "Jean-Pierre Farandou",
+        "fausses": ["Guillaume Pepy", "Clément Beaune"]
+      },
+      "en": {
+        "question": "Which 2026 labour minister used to run the SNCF railway company?",
+        "reponse": "Jean-Pierre Farandou",
+        "fausses": ["Guillaume Pepy", "Clément Beaune"]
+      },
+      "cs": {
+        "question": "Který ministr práce z roku 2026 dříve řídil železnice SNCF?",
+        "reponse": "Jean-Pierre Farandou",
+        "fausses": ["Guillaume Pepy", "Clément Beaune"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel communiste a gagné la mairie de Nîmes en 2026 ?",
+        "reponse": "Vincent Bouget",
+        "fausses": ["Julien Sanchez", "Franck Proust"]
+      },
+      "en": {
+        "question": "Which Communist won the city of Nîmes in 2026?",
+        "reponse": "Vincent Bouget",
+        "fausses": ["Julien Sanchez", "Franck Proust"]
+      },
+      "cs": {
+        "question": "Který komunista získal v roce 2026 radnici v Nîmes?",
+        "reponse": "Vincent Bouget",
+        "fausses": ["Julien Sanchez", "Franck Proust"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a fait passer Saint-Étienne à gauche en 2026 ?",
+        "reponse": "Régis Juanico",
+        "fausses": ["Gaël Perdriau", "Dino Cinieri"]
+      },
+      "en": {
+        "question": "Who won Saint-Étienne for the left in 2026?",
+        "reponse": "Régis Juanico",
+        "fausses": ["Gaël Perdriau", "Dino Cinieri"]
+      },
+      "cs": {
+        "question": "Kdo získal v roce 2026 Saint-Étienne pro levici?",
+        "reponse": "Régis Juanico",
+        "fausses": ["Gaël Perdriau", "Dino Cinieri"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel ancien ministre de l’Économie est devenu maire d’Annecy en 2026 ?",
+        "reponse": "Antoine Armand",
+        "fausses": ["Éric Lombard", "Arnaud Montebourg"]
+      },
+      "en": {
+        "question": "Which former economy minister became mayor of Annecy in 2026?",
+        "reponse": "Antoine Armand",
+        "fausses": ["Éric Lombard", "Arnaud Montebourg"]
+      },
+      "cs": {
+        "question": "Který bývalý ministr hospodářství se v roce 2026 stal starostou Annecy?",
+        "reponse": "Antoine Armand",
+        "fausses": ["Éric Lombard", "Arnaud Montebourg"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel candidat de droite a gagné Limoges en 2026 ?",
+        "reponse": "Guillaume Guérin",
+        "fausses": ["Émile Roger Lombertie", "Damien Maudet"]
+      },
+      "en": {
+        "question": "Which right-wing candidate won Limoges in 2026?",
+        "reponse": "Guillaume Guérin",
+        "fausses": ["Émile Roger Lombertie", "Damien Maudet"]
+      },
+      "cs": {
+        "question": "Který pravicový kandidát získal v roce 2026 Limoges?",
+        "reponse": "Guillaume Guérin",
+        "fausses": ["Émile Roger Lombertie", "Damien Maudet"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a gagné la mairie de Grenoble en 2026 face à Alain Carignon ?",
+        "reponse": "Laurence Ruffin",
+        "fausses": ["Éric Piolle", "Émilie Chalas"]
+      },
+      "en": {
+        "question": "Who won Grenoble in 2026 against Alain Carignon?",
+        "reponse": "Laurence Ruffin",
+        "fausses": ["Éric Piolle", "Émilie Chalas"]
+      },
+      "cs": {
+        "question": "Kdo v roce 2026 vyhrál v Grenoblu nad Alainem Carignonem?",
+        "reponse": "Laurence Ruffinová",
+        "fausses": ["Éric Piolle", "Émilie Chalasová"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a été réélue maire de Dijon en 2026 ?",
+        "reponse": "Nathalie Koenders",
+        "fausses": ["Anne Vignot", "François Rebsamen"]
+      },
+      "en": {
+        "question": "Who was re-elected mayor of Dijon in 2026?",
+        "reponse": "Nathalie Koenders",
+        "fausses": ["Anne Vignot", "François Rebsamen"]
+      },
+      "cs": {
+        "question": "Kdo byl v roce 2026 znovu zvolen do čela Dijonu?",
+        "reponse": "Nathalie Koendersová",
+        "fausses": ["Anne Vignotová", "François Rebsamen"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de sénateurs compte le groupe LR après le renouvellement de 2026 ?",
+        "reponse": "124",
+        "fausses": ["63", "175"],
+        "precision": "C’est le premier groupe du Sénat."
+      },
+      "en": {
+        "question": "How many senators are in the Les Républicains group after the 2026 elections?",
+        "reponse": "124",
+        "fausses": ["63", "175"],
+        "precision": "It is the largest group in the Senate."
+      },
+      "cs": {
+        "question": "Kolik senátorů má skupina Les Républicains po volbách 2026?",
+        "reponse": "124",
+        "fausses": ["63", "175"],
+        "precision": "Je to největší skupina v Senátu."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Avec quel pourcentage Bruno Retailleau a-t-il été désigné candidat par les adhérents LR ?",
+        "reponse": "73,8 %",
+        "fausses": ["51,2 %", "92,4 %"]
+      },
+      "en": {
+        "question": "With what share of the vote did LR members choose Bruno Retailleau as their candidate?",
+        "reponse": "73.8%",
+        "fausses": ["51.2%", "92.4%"]
+      },
+      "cs": {
+        "question": "S kolika procenty zvolili členové LR Bruna Retailleaua kandidátem?",
+        "reponse": "73,8 %",
+        "fausses": ["51,2 %", "92,4 %"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de sièges compte le Congrès de la Nouvelle-Calédonie élu en juin 2026 ?",
+        "reponse": "54",
+        "fausses": ["28", "101"]
+      },
+      "en": {
+        "question": "How many seats are there in the Congress of New Caledonia elected in June 2026?",
+        "reponse": "54",
+        "fausses": ["28", "101"]
+      },
+      "cs": {
+        "question": "Kolik křesel má Kongres Nové Kaledonie zvolený v červnu 2026?",
+        "reponse": "54",
+        "fausses": ["28", "101"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel jour de février 2026 le budget de l’État pour 2026 a-t-il été définitivement adopté ?",
+        "reponse": "Le 2 février",
+        "fausses": ["Le 14 février", "Le 28 février"]
+      },
+      "en": {
+        "question": "On which day in February 2026 was the 2026 state budget finally adopted?",
+        "reponse": "2 February",
+        "fausses": ["14 February", "28 February"]
+      },
+      "cs": {
+        "question": "Který den v únoru 2026 byl definitivně přijat státní rozpočet na rok 2026?",
+        "reponse": "2. února",
+        "fausses": ["14. února", "28. února"]
+      }
     }
   ]
 }

@@ -608,6 +608,924 @@
         "fausses": ["U Marseille", "U Toulouse"],
         "precision": "V Saint-André-lez-Lille. Část účastníků byla vylosována."
       }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle République La France insoumise propose-t-elle d’instaurer ?",
+        "reponse": "La VIe",
+        "fausses": ["La VIIe", "La IVe"]
+      },
+      "en": {
+        "question": "Which French Republic does LFI want to create?",
+        "reponse": "The Sixth",
+        "fausses": ["The Seventh", "The Fourth"]
+      },
+      "cs": {
+        "question": "Kolikátou republiku chce LFI ve Francii nastolit?",
+        "reponse": "Šestou",
+        "fausses": ["Sedmou", "Čtvrtou"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À quel âge le programme de LFI fixe-t-il le départ à la retraite ?",
+        "reponse": "60 ans",
+        "fausses": ["62 ans", "65 ans"]
+      },
+      "en": {
+        "question": "What retirement age does the LFI manifesto propose?",
+        "reponse": "60",
+        "fausses": ["62", "65"]
+      },
+      "cs": {
+        "question": "Jaký věk odchodu do důchodu navrhuje program LFI?",
+        "reponse": "60 let",
+        "fausses": ["62 let", "65 let"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quelle ville Jean-Luc Mélenchon a-t-il été élu député en 2017 ?",
+        "reponse": "Marseille",
+        "fausses": ["Lille", "Toulouse"]
+      },
+      "en": {
+        "question": "In which city was Jean-Luc Mélenchon elected as an MP in 2017?",
+        "reponse": "Marseille",
+        "fausses": ["Lille", "Toulouse"]
+      },
+      "cs": {
+        "question": "Ve kterém městě byl Jean-Luc Mélenchon v roce 2017 zvolen poslancem?",
+        "reponse": "V Marseille",
+        "fausses": ["V Lille", "V Toulouse"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle place Jean-Luc Mélenchon a-t-il obtenue au premier tour de 2017 ?",
+        "reponse": "Quatrième",
+        "fausses": ["Troisième", "Deuxième"]
+      },
+      "en": {
+        "question": "Where did Jean-Luc Mélenchon finish in the first round in 2017?",
+        "reponse": "Fourth",
+        "fausses": ["Third", "Second"]
+      },
+      "cs": {
+        "question": "Kolikátý byl Jean-Luc Mélenchon v prvním kole v roce 2017?",
+        "reponse": "Čtvrtý",
+        "fausses": ["Třetí", "Druhý"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel député élu en 2017 avait réalisé le film « Merci patron ! » ?",
+        "reponse": "François Ruffin",
+        "fausses": ["Alexis Corbière", "Adrien Quatennens"]
+      },
+      "en": {
+        "question": "Which MP elected in 2017 had directed the film “Merci patron!”?",
+        "reponse": "François Ruffin",
+        "fausses": ["Alexis Corbière", "Adrien Quatennens"]
+      },
+      "cs": {
+        "question": "Který poslanec zvolený v roce 2017 předtím natočil film „Merci patron!“?",
+        "reponse": "François Ruffin",
+        "fausses": ["Alexis Corbière", "Adrien Quatennens"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle juriste franco-palestinienne a été élue eurodéputée LFI en 2024 ?",
+        "reponse": "Rima Hassan",
+        "fausses": ["Rachida Dati", "Danièle Obono"]
+      },
+      "en": {
+        "question": "Which French-Palestinian lawyer was elected as an LFI MEP in 2024?",
+        "reponse": "Rima Hassan",
+        "fausses": ["Rachida Dati", "Danièle Obono"]
+      },
+      "cs": {
+        "question": "Která francouzsko-palestinská právnička byla v roce 2024 zvolena europoslankyní LFI?",
+        "reponse": "Rima Hassan",
+        "fausses": ["Rachida Datiová", "Danièle Obono"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui le Nouveau Front populaire a-t-il proposé comme Première ministre à l’été 2024 ?",
+        "reponse": "Lucie Castets",
+        "fausses": ["Clémence Guetté", "Marine Tondelier"]
+      },
+      "en": {
+        "question": "Who did the New Popular Front put forward as prime minister in summer 2024?",
+        "reponse": "Lucie Castets",
+        "fausses": ["Clémence Guetté", "Marine Tondelier"]
+      },
+      "cs": {
+        "question": "Koho navrhla Nová lidová fronta v létě 2024 na premiérku?",
+        "reponse": "Lucie Castets",
+        "fausses": ["Clémence Guetté", "Marine Tondelier"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel parti s’est rallié à Jean-Luc Mélenchon en décembre 2026 ?",
+        "reponse": "Les Écologistes",
+        "fausses": ["Le Parti socialiste", "Le Parti communiste"]
+      },
+      "en": {
+        "question": "Which party rallied behind Jean-Luc Mélenchon in December 2026?",
+        "reponse": "The Greens",
+        "fausses": ["The Socialist Party", "The Communist Party"]
+      },
+      "cs": {
+        "question": "Která strana v prosinci 2026 podpořila Jeana-Luca Mélenchona?",
+        "reponse": "Zelení",
+        "fausses": ["Socialisté", "Komunisté"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel surnom familier donne-t-on parfois à Jean-Luc Mélenchon ?",
+        "reponse": "Méluche",
+        "fausses": ["Tonton", "Flanby"]
+      },
+      "en": {
+        "question": "What nickname is sometimes given to Jean-Luc Mélenchon?",
+        "reponse": "Méluche",
+        "fausses": ["Tonton", "Flanby"]
+      },
+      "cs": {
+        "question": "Jak se někdy přezdívá Jeanu-Lucu Mélenchonovi?",
+        "reponse": "Méluche",
+        "fausses": ["Tonton", "Flanby"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quelle couleur est le triangle que Jean-Luc Mélenchon porte à la boutonnière ?",
+        "reponse": "Rouge",
+        "fausses": ["Vert", "Violet"],
+        "precision": "Il rappelle le symbole des déportés politiques."
+      },
+      "en": {
+        "question": "What colour is the triangle badge Jean-Luc Mélenchon wears?",
+        "reponse": "Red",
+        "fausses": ["Green", "Purple"],
+        "precision": "It recalls the symbol worn by political deportees."
+      },
+      "cs": {
+        "question": "Jakou barvu má trojúhelník, který nosí Jean-Luc Mélenchon na klopě?",
+        "reponse": "Červenou",
+        "fausses": ["Zelenou", "Fialovou"],
+        "precision": "Připomíná označení politických vězňů."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel parti espagnol a été une source d’inspiration du mouvement ?",
+        "reponse": "Podemos",
+        "fausses": ["Ciudadanos", "Vox"]
+      },
+      "en": {
+        "question": "Which Spanish party was an inspiration for the movement?",
+        "reponse": "Podemos",
+        "fausses": ["Ciudadanos", "Vox"]
+      },
+      "cs": {
+        "question": "Která španělská strana byla pro hnutí inspirací?",
+        "reponse": "Podemos",
+        "fausses": ["Ciudadanos", "Vox"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment appelle-t-on en français les membres de LFI ?",
+        "reponse": "Les insoumis",
+        "fausses": ["Les marcheurs", "Les frondeurs"]
+      },
+      "en": {
+        "question": "What are LFI members called in French?",
+        "reponse": "Insoumis",
+        "fausses": ["Marcheurs", "Frondeurs"]
+      },
+      "cs": {
+        "question": "Jak se francouzsky říká členům LFI?",
+        "reponse": "Insoumis",
+        "fausses": ["Marcheurs", "Frondeurs"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que dit la « règle verte » du programme ?",
+        "reponse": "Ne pas prélever plus que la nature ne renouvelle",
+        "fausses": ["Planter un arbre par habitant", "Interdire les voitures en ville"]
+      },
+      "en": {
+        "question": "What does the manifesto’s “green rule” say?",
+        "reponse": "Never take more than nature can renew",
+        "fausses": ["Plant one tree per person", "Ban cars from cities"]
+      },
+      "cs": {
+        "question": "Co říká „zelené pravidlo“ z programu?",
+        "reponse": "Nebrat víc, než příroda obnoví",
+        "fausses": ["Zasadit strom na každého obyvatele", "Zakázat auta ve městech"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quel département Jean-Luc Mélenchon a-t-il été sénateur ?",
+        "reponse": "L’Essonne",
+        "fausses": ["Les Yvelines", "Le Rhône"]
+      },
+      "en": {
+        "question": "Which French department did Jean-Luc Mélenchon represent as a senator?",
+        "reponse": "Essonne",
+        "fausses": ["Yvelines", "Rhône"]
+      },
+      "cs": {
+        "question": "Za který departement byl Jean-Luc Mélenchon senátorem?",
+        "reponse": "Essonne",
+        "fausses": ["Yvelines", "Rhône"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel mandat Jean-Luc Mélenchon a-t-il exercé de 2009 à 2017 ?",
+        "reponse": "Député européen",
+        "fausses": ["Maire", "Président de région"]
+      },
+      "en": {
+        "question": "Which office did Jean-Luc Mélenchon hold from 2009 to 2017?",
+        "reponse": "Member of the European Parliament",
+        "fausses": ["Mayor", "Regional president"]
+      },
+      "cs": {
+        "question": "Jakou funkci zastával Jean-Luc Mélenchon v letech 2009 až 2017?",
+        "reponse": "Europoslanec",
+        "fausses": ["Starosta", "Předseda regionu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de voix ont manqué à Jean-Luc Mélenchon pour le second tour de 2022 ?",
+        "reponse": "Environ 420 000",
+        "fausses": ["Environ 42 000", "Environ 2 millions"]
+      },
+      "en": {
+        "question": "How many votes short of the second round was Jean-Luc Mélenchon in 2022?",
+        "reponse": "About 420,000",
+        "fausses": ["About 42,000", "About 2 million"]
+      },
+      "cs": {
+        "question": "Kolik hlasů chybělo Jeanu-Lucu Mélenchonovi do druhého kola v roce 2022?",
+        "reponse": "Asi 420 000",
+        "fausses": ["Asi 42 000", "Asi 2 miliony"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel journal picard François Ruffin a-t-il fondé ?",
+        "reponse": "Fakir",
+        "fausses": ["Politis", "Regards"]
+      },
+      "en": {
+        "question": "Which Picardy newspaper did François Ruffin found?",
+        "reponse": "Fakir",
+        "fausses": ["Politis", "Regards"]
+      },
+      "cs": {
+        "question": "Který pikardský časopis založil François Ruffin?",
+        "reponse": "Fakir",
+        "fausses": ["Politis", "Regards"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quel département François Ruffin est-il député ?",
+        "reponse": "La Somme",
+        "fausses": ["Le Nord", "L’Oise"]
+      },
+      "en": {
+        "question": "Which department does François Ruffin represent as an MP?",
+        "reponse": "Somme",
+        "fausses": ["Nord", "Oise"]
+      },
+      "cs": {
+        "question": "Za který departement je poslancem François Ruffin?",
+        "reponse": "Somme",
+        "fausses": ["Nord", "Oise"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel ancien chroniqueur de télévision a été élu député avec LFI en 2022 ?",
+        "reponse": "Aymeric Caron",
+        "fausses": ["Éric Naulleau", "Laurent Ruquier"]
+      },
+      "en": {
+        "question": "Which former TV commentator was elected as an MP alongside LFI in 2022?",
+        "reponse": "Aymeric Caron",
+        "fausses": ["Éric Naulleau", "Laurent Ruquier"]
+      },
+      "cs": {
+        "question": "Který bývalý televizní komentátor byl v roce 2022 zvolen poslancem za LFI?",
+        "reponse": "Aymeric Caron",
+        "fausses": ["Éric Naulleau", "Laurent Ruquier"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle députée élue en 2022 avait mené la grève des femmes de chambre d’un hôtel Ibis ?",
+        "reponse": "Rachel Keke",
+        "fausses": ["Danièle Obono", "Clémentine Autain"]
+      },
+      "en": {
+        "question": "Which MP elected in 2022 had led a strike of chambermaids at an Ibis hotel?",
+        "reponse": "Rachel Keke",
+        "fausses": ["Danièle Obono", "Clémentine Autain"]
+      },
+      "cs": {
+        "question": "Která poslankyně zvolená v roce 2022 vedla stávku pokojských hotelu Ibis?",
+        "reponse": "Rachel Keke",
+        "fausses": ["Danièle Obono", "Clémentine Autain"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle insoumise est devenue vice-présidente de l’Assemblée nationale en 2024 ?",
+        "reponse": "Clémence Guetté",
+        "fausses": ["Sophia Chikirou", "Raquel Garrido"]
+      },
+      "en": {
+        "question": "Which LFI member became a vice-president of the National Assembly in 2024?",
+        "reponse": "Clémence Guetté",
+        "fausses": ["Sophia Chikirou", "Raquel Garrido"]
+      },
+      "cs": {
+        "question": "Která členka LFI se v roce 2024 stala místopředsedkyní Národního shromáždění?",
+        "reponse": "Clémence Guetté",
+        "fausses": ["Sophia Chikirou", "Raquel Garrido"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel drapeau Sébastien Delogu a-t-il brandi à l’Assemblée en 2024 ?",
+        "reponse": "Le drapeau palestinien",
+        "fausses": ["Le drapeau ukrainien", "Le drapeau corse"],
+        "precision": "Il a été exclu 15 jours de l’Assemblée."
+      },
+      "en": {
+        "question": "Which flag did Sébastien Delogu wave in the National Assembly in 2024?",
+        "reponse": "The Palestinian flag",
+        "fausses": ["The Ukrainian flag", "The Corsican flag"],
+        "precision": "He was suspended for 15 days."
+      },
+      "cs": {
+        "question": "Kterou vlajkou mával Sébastien Delogu v Národním shromáždění v roce 2024?",
+        "reponse": "Palestinskou",
+        "fausses": ["Ukrajinskou", "Korsickou"],
+        "precision": "Byl na 15 dní vyloučen z jednání."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui menait la liste LFI à Toulouse aux municipales de 2026 ?",
+        "reponse": "François Piquemal",
+        "fausses": ["Hadrien Clouet", "Manuel Bompard"]
+      },
+      "en": {
+        "question": "Who led the LFI list in Toulouse in the 2026 local elections?",
+        "reponse": "François Piquemal",
+        "fausses": ["Hadrien Clouet", "Manuel Bompard"]
+      },
+      "cs": {
+        "question": "Kdo vedl kandidátku LFI v Toulouse v komunálních volbách 2026?",
+        "reponse": "François Piquemal",
+        "fausses": ["Hadrien Clouet", "Manuel Bompard"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui était la candidate de LFI à la mairie de Paris en 2026 ?",
+        "reponse": "Sophia Chikirou",
+        "fausses": ["Danielle Simonnet", "Manon Aubry"]
+      },
+      "en": {
+        "question": "Who was the LFI candidate for mayor of Paris in 2026?",
+        "reponse": "Sophia Chikirou",
+        "fausses": ["Danielle Simonnet", "Manon Aubry"]
+      },
+      "cs": {
+        "question": "Kdo kandidoval za LFI na starostku Paříže v roce 2026?",
+        "reponse": "Sophia Chikirou",
+        "fausses": ["Danielle Simonnet", "Manon Aubryová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville de la banlieue lyonnaise LFI a-t-elle gagnée en 2026 ?",
+        "reponse": "Vénissieux",
+        "fausses": ["Villeurbanne", "Bron"]
+      },
+      "en": {
+        "question": "Which suburb of Lyon did LFI win in 2026?",
+        "reponse": "Vénissieux",
+        "fausses": ["Villeurbanne", "Bron"]
+      },
+      "cs": {
+        "question": "Které město na předměstí Lyonu získala LFI v roce 2026?",
+        "reponse": "Vénissieux",
+        "fausses": ["Villeurbanne", "Bron"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est devenu le premier sénateur LFI élu en septembre 2026 ?",
+        "reponse": "Gabriel Amard",
+        "fausses": ["Paul Vannier", "Éric Coquerel"],
+        "precision": "Dans le Rhône."
+      },
+      "en": {
+        "question": "Who became the first LFI senator, elected in September 2026?",
+        "reponse": "Gabriel Amard",
+        "fausses": ["Paul Vannier", "Éric Coquerel"],
+        "precision": "In the Rhône department."
+      },
+      "cs": {
+        "question": "Kdo se v září 2026 stal prvním senátorem LFI?",
+        "reponse": "Gabriel Amard",
+        "fausses": ["Paul Vannier", "Éric Coquerel"],
+        "precision": "V departementu Rhône."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de députés LFI ont été élus en 2022, selon le groupe formé alors ?",
+        "reponse": "75",
+        "fausses": ["17", "131"]
+      },
+      "en": {
+        "question": "How many MPs were in the LFI group formed in 2022?",
+        "reponse": "75",
+        "fausses": ["17", "131"]
+      },
+      "cs": {
+        "question": "Kolik poslanců měla skupina LFI vytvořená v roce 2022?",
+        "reponse": "75",
+        "fausses": ["17", "131"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle phrase de Jean-Luc Mélenchon, lors d’une perquisition en 2018, est restée célèbre ?",
+        "reponse": "« La République, c’est moi ! »",
+        "fausses": ["« Vous n’avez pas le monopole du cœur »", "« Je vous ai compris ! »"]
+      },
+      "en": {
+        "question": "What did Jean-Luc Mélenchon famously shout during a police search in 2018?",
+        "reponse": "“The Republic is me!”",
+        "fausses": ["“You don’t have a monopoly on compassion”", "“I have understood you!”"]
+      },
+      "cs": {
+        "question": "Která Mélenchonova věta z policejní prohlídky v roce 2018 se proslavila?",
+        "reponse": "„Republika jsem já!“",
+        "fausses": ["„Nemáte monopol na srdce“", "„Pochopil jsem vás!“"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel parti était l’allié de Jean-Luc Mélenchon dans le Front de gauche ?",
+        "reponse": "Le Parti communiste",
+        "fausses": ["Le Parti radical", "Le MoDem"]
+      },
+      "en": {
+        "question": "Which party was Jean-Luc Mélenchon’s ally in the Left Front?",
+        "reponse": "The Communist Party",
+        "fausses": ["The Radical Party", "MoDem"]
+      },
+      "cs": {
+        "question": "Která strana byla spojencem Jeana-Luca Mélenchona v Levé frontě?",
+        "reponse": "Komunistická strana",
+        "fausses": ["Radikální strana", "MoDem"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quel écrivain La Boétie, qui a donné son nom à l’institut de LFI, était-il l’ami ?",
+        "reponse": "Montaigne",
+        "fausses": ["Ronsard", "Voltaire"]
+      },
+      "en": {
+        "question": "Which writer was a close friend of La Boétie, the namesake of LFI’s institute?",
+        "reponse": "Montaigne",
+        "fausses": ["Ronsard", "Voltaire"]
+      },
+      "cs": {
+        "question": "S kterým spisovatelem se přátelil La Boétie, po němž se jmenuje institut LFI?",
+        "reponse": "S Montaignem",
+        "fausses": ["S Ronsardem", "S Voltairem"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quel département Mathilde Panot est-elle députée ?",
+        "reponse": "Le Val-de-Marne",
+        "fausses": ["Le Val-d’Oise", "Les Hauts-de-Seine"]
+      },
+      "en": {
+        "question": "Which department does Mathilde Panot represent as an MP?",
+        "reponse": "Val-de-Marne",
+        "fausses": ["Val-d’Oise", "Hauts-de-Seine"]
+      },
+      "cs": {
+        "question": "Za který departement je poslankyní Mathilde Panotová?",
+        "reponse": "Val-de-Marne",
+        "fausses": ["Val-d’Oise", "Hauts-de-Seine"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel jeune député LFI avait été chroniqueur chez Cyril Hanouna ?",
+        "reponse": "Louis Boyard",
+        "fausses": ["David Guiraud", "Hadrien Clouet"]
+      },
+      "en": {
+        "question": "Which young LFI MP had been a commentator on Cyril Hanouna’s TV show?",
+        "reponse": "Louis Boyard",
+        "fausses": ["David Guiraud", "Hadrien Clouet"]
+      },
+      "cs": {
+        "question": "Který mladý poslanec LFI vystupoval v televizním pořadu Cyrila Hanouny?",
+        "reponse": "Louis Boyard",
+        "fausses": ["David Guiraud", "Hadrien Clouet"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel score Jean-Luc Mélenchon a-t-il obtenu au premier tour de 2012 ?",
+        "reponse": "11,10 %",
+        "fausses": ["6,31 %", "15,40 %"]
+      },
+      "en": {
+        "question": "What share of the vote did Jean-Luc Mélenchon win in the first round in 2012?",
+        "reponse": "11.10%",
+        "fausses": ["6.31%", "15.40%"]
+      },
+      "cs": {
+        "question": "Kolik procent získal Jean-Luc Mélenchon v prvním kole v roce 2012?",
+        "reponse": "11,10 %",
+        "fausses": ["6,31 %", "15,40 %"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel SMIC net mensuel proposait le candidat LFI à la présidentielle de 2022 ?",
+        "reponse": "1 400 €",
+        "fausses": ["1 250 €", "2 000 €"]
+      },
+      "en": {
+        "question": "What net monthly minimum wage did the LFI candidate propose in the 2022 presidential election?",
+        "reponse": "€1,400",
+        "fausses": ["€1,250", "€2,000"]
+      },
+      "cs": {
+        "question": "Jakou čistou měsíční minimální mzdu navrhoval kandidát LFI v prezidentských volbách 2022?",
+        "reponse": "1 400 €",
+        "fausses": ["1 250 €", "2 000 €"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel mouvement des dissidents de LFI ont-ils créé en 2024 ?",
+        "reponse": "L’Après",
+        "fausses": ["Génération.s", "Ensemble !"],
+        "precision": "Avec notamment Alexis Corbière et Raquel Garrido."
+      },
+      "en": {
+        "question": "Which movement did LFI dissidents create in 2024?",
+        "reponse": "L’Après",
+        "fausses": ["Génération.s", "Ensemble !"],
+        "precision": "With Alexis Corbière and Raquel Garrido, among others."
+      },
+      "cs": {
+        "question": "Které hnutí založili v roce 2024 disidenti z LFI?",
+        "reponse": "L’Après",
+        "fausses": ["Génération.s", "Ensemble !"],
+        "precision": "Mimo jiné Alexis Corbière a Raquel Garridová."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel métier Alexis Corbière exerçait-il avant d’être député ?",
+        "reponse": "Professeur d’histoire-géographie",
+        "fausses": ["Avocat", "Infirmier"]
+      },
+      "en": {
+        "question": "What was Alexis Corbière’s job before becoming an MP?",
+        "reponse": "History and geography teacher",
+        "fausses": ["Lawyer", "Nurse"]
+      },
+      "cs": {
+        "question": "Čím byl Alexis Corbière, než se stal poslancem?",
+        "reponse": "Učitelem dějepisu a zeměpisu",
+        "fausses": ["Advokátem", "Zdravotníkem"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel métier exerce Raquel Garrido ?",
+        "reponse": "Avocate",
+        "fausses": ["Médecin", "Actrice"]
+      },
+      "en": {
+        "question": "What is Raquel Garrido’s profession?",
+        "reponse": "Lawyer",
+        "fausses": ["Doctor", "Actress"]
+      },
+      "cs": {
+        "question": "Jaké povolání má Raquel Garridová?",
+        "reponse": "Advokátka",
+        "fausses": ["Lékařka", "Herečka"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment s’appelle le parti d’Aymeric Caron ?",
+        "reponse": "Révolution écologique pour le vivant",
+        "fausses": ["Parti animaliste", "Génération écologie"]
+      },
+      "en": {
+        "question": "What is Aymeric Caron’s party called?",
+        "reponse": "Révolution écologique pour le vivant",
+        "fausses": ["Parti animaliste", "Génération écologie"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje strana Aymerica Carona?",
+        "reponse": "Révolution écologique pour le vivant",
+        "fausses": ["Parti animaliste", "Génération écologie"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quelle ville Sébastien Delogu était-il candidat aux municipales de 2026 ?",
+        "reponse": "Marseille",
+        "fausses": ["Nîmes", "Montpellier"],
+        "precision": "Il a obtenu 11,94 % au premier tour."
+      },
+      "en": {
+        "question": "In which city did Sébastien Delogu stand in the 2026 local elections?",
+        "reponse": "Marseille",
+        "fausses": ["Nîmes", "Montpellier"],
+        "precision": "He won 11.94% in the first round."
+      },
+      "cs": {
+        "question": "Ve kterém městě kandidoval Sébastien Delogu v komunálních volbách 2026?",
+        "reponse": "V Marseille",
+        "fausses": ["V Nîmes", "V Montpellieru"],
+        "precision": "V prvním kole získal 11,94 %."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle était la plus grande ville dirigée par LFI après les municipales de 2020 ?",
+        "reponse": "Faches-Thumesnil",
+        "fausses": ["Grigny", "Trappes"],
+        "precision": "Environ 18 000 habitants, dans le Nord."
+      },
+      "en": {
+        "question": "What was the largest town run by LFI after the 2020 local elections?",
+        "reponse": "Faches-Thumesnil",
+        "fausses": ["Grigny", "Trappes"],
+        "precision": "About 18,000 people, in the Nord department."
+      },
+      "cs": {
+        "question": "Které bylo největší město vedené LFI po komunálních volbách 2020?",
+        "reponse": "Faches-Thumesnil",
+        "fausses": ["Grigny", "Trappes"],
+        "precision": "Asi 18 000 obyvatel, v departementu Nord."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quel département Jean-Luc Mélenchon est-il arrivé en tête dans 37 villes sur 40 en 2022 ?",
+        "reponse": "La Seine-Saint-Denis",
+        "fausses": ["Le Nord", "L’Hérault"]
+      },
+      "en": {
+        "question": "In which department did Jean-Luc Mélenchon come first in 37 of 40 towns in 2022?",
+        "reponse": "Seine-Saint-Denis",
+        "fausses": ["Nord", "Hérault"]
+      },
+      "cs": {
+        "question": "Ve kterém departementu vyhrál Jean-Luc Mélenchon v roce 2022 ve 37 ze 40 měst?",
+        "reponse": "Seine-Saint-Denis",
+        "fausses": ["Nord", "Hérault"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "En quel mois de 2020 Jean-Luc Mélenchon a-t-il annoncé sa candidature pour 2022 ?",
+        "reponse": "Novembre",
+        "fausses": ["Mars", "Juillet"]
+      },
+      "en": {
+        "question": "In which month of 2020 did Jean-Luc Mélenchon announce his 2022 candidacy?",
+        "reponse": "November",
+        "fausses": ["March", "July"]
+      },
+      "cs": {
+        "question": "Ve kterém měsíci roku 2020 oznámil Jean-Luc Mélenchon kandidaturu pro rok 2022?",
+        "reponse": "V listopadu",
+        "fausses": ["V březnu", "V červenci"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de parrainages citoyens Jean-Luc Mélenchon s’était-il fixés en 2020 ?",
+        "reponse": "150 000",
+        "fausses": ["50 000", "1 million"]
+      },
+      "en": {
+        "question": "How many citizen endorsements did Jean-Luc Mélenchon set as his target in 2020?",
+        "reponse": "150,000",
+        "fausses": ["50,000", "1 million"]
+      },
+      "cs": {
+        "question": "Kolik podpisů občanů si Jean-Luc Mélenchon stanovil jako cíl v roce 2020?",
+        "reponse": "150 000",
+        "fausses": ["50 000", "1 milion"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quelle discipline Manuel Bompard a-t-il un doctorat ?",
+        "reponse": "Les mathématiques",
+        "fausses": ["Le droit", "La philosophie"]
+      },
+      "en": {
+        "question": "In which subject does Manuel Bompard have a PhD?",
+        "reponse": "Mathematics",
+        "fausses": ["Law", "Philosophy"]
+      },
+      "cs": {
+        "question": "Ve kterém oboru má Manuel Bompard doktorát?",
+        "reponse": "V matematice",
+        "fausses": ["V právu", "Ve filozofii"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quel département Éric Coquerel est-il député ?",
+        "reponse": "La Seine-Saint-Denis",
+        "fausses": ["Le Val-de-Marne", "L’Essonne"]
+      },
+      "en": {
+        "question": "Which department does Éric Coquerel represent as an MP?",
+        "reponse": "Seine-Saint-Denis",
+        "fausses": ["Val-de-Marne", "Essonne"]
+      },
+      "cs": {
+        "question": "Za který departement je poslancem Éric Coquerel?",
+        "reponse": "Seine-Saint-Denis",
+        "fausses": ["Val-de-Marne", "Essonne"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quelle île l’eurodéputé Younous Omarjee est-il originaire ?",
+        "reponse": "La Réunion",
+        "fausses": ["La Martinique", "Mayotte"]
+      },
+      "en": {
+        "question": "Which island is MEP Younous Omarjee from?",
+        "reponse": "Réunion",
+        "fausses": ["Martinique", "Mayotte"]
+      },
+      "cs": {
+        "question": "Ze kterého ostrova pochází europoslanec Younous Omarjee?",
+        "reponse": "Z Réunionu",
+        "fausses": ["Z Martiniku", "Z Mayotte"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quelle ville du Nord Damien Carême, eurodéputé élu avec LFI en 2024, a-t-il été maire ?",
+        "reponse": "Grande-Synthe",
+        "fausses": ["Dunkerque", "Calais"]
+      },
+      "en": {
+        "question": "Damien Carême, elected as an LFI MEP in 2024, was mayor of which northern town?",
+        "reponse": "Grande-Synthe",
+        "fausses": ["Dunkirk", "Calais"]
+      },
+      "cs": {
+        "question": "Kterému městu na severu Francie starostoval Damien Carême, zvolený v roce 2024 za LFI?",
+        "reponse": "Grande-Synthe",
+        "fausses": ["Dunkerque", "Calais"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel pourcentage des Écologistes a approuvé l’accord avec LFI en décembre 2026 ?",
+        "reponse": "67 %",
+        "fausses": ["51 %", "89 %"]
+      },
+      "en": {
+        "question": "What share of Green party members approved the deal with LFI in December 2026?",
+        "reponse": "67%",
+        "fausses": ["51%", "89%"]
+      },
+      "cs": {
+        "question": "Kolik procent členů Zelených schválilo v prosinci 2026 dohodu s LFI?",
+        "reponse": "67 %",
+        "fausses": ["51 %", "89 %"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quel département Adrien Quatennens était-il député ?",
+        "reponse": "Le Nord",
+        "fausses": ["Le Gard", "La Loire"]
+      },
+      "en": {
+        "question": "Which department did Adrien Quatennens represent as an MP?",
+        "reponse": "Nord",
+        "fausses": ["Gard", "Loire"]
+      },
+      "cs": {
+        "question": "Za který departement byl poslancem Adrien Quatennens?",
+        "reponse": "Nord",
+        "fausses": ["Gard", "Loire"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel était le nom de l’alliance européenne lancée en 2018 avec Podemos et le Bloco portugais ?",
+        "reponse": "Maintenant le peuple",
+        "fausses": ["DiEM25", "Volt"]
+      },
+      "en": {
+        "question": "What was the European alliance launched in 2018 with Podemos and Portugal’s Bloco called?",
+        "reponse": "Now the People",
+        "fausses": ["DiEM25", "Volt"]
+      },
+      "cs": {
+        "question": "Jak se jmenovala evropská aliance založená v roce 2018 s Podemos a portugalským Blocem?",
+        "reponse": "Teď lid",
+        "fausses": ["DiEM25", "Volt"]
+      }
     }
   ]
 }
