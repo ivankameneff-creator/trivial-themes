@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="240" viewBox="0 0 700 240">
+<defs><linearGradient id="jour" x2="0" y2="1"><stop stop-color="#7cc3e6"/><stop offset="1" stop-color="#fdf1cf"/></linearGradient></defs>
+<path d="M0 0h700v240H0z" fill="url(#jour)"/>
+<circle cx="610" cy="48" r="26" fill="#fff3b0"/>
+<path d="M0 170Q180 120 380 165T700 150v90H0z" fill="#a8c97b"/>
+<path d="M60 128h130v82h-130z" fill="#fbf3e0"/>
+<path d="M154 128h36v82h-36z" fill="#0002"/>
+<path d="M50 128L125 73L200 128z" fill="#b8452f"/>
+<path d="M76 174h20v36h-20z" fill="#2f5d7c"/>
+<path d="M125 170h16v18h-16zM125 142h16v16h-16z" fill="#dff1f7"/>
+<path d="M161 170h16v18h-16zM161 142h16v16h-16z" fill="#dff1f7"/>
+<path d="M250 58h110v152H250z" fill="#e9d9b8"/>
+<path d="M330 58h30v152h-30z" fill="#0002"/>
+<path d="M244 50h122v10H244z" fill="#8a5a38"/>
+<path d="M264 72h16v20h-16z" fill="#6fa7c4"/>
+<path d="M297 72h16v20h-16z" fill="#6fa7c4"/>
+<path d="M330 72h16v20h-16z" fill="#6fa7c4"/>
+<path d="M264 104h16v20h-16z" fill="#6fa7c4"/>
+<path d="M297 104h16v20h-16z" fill="#6fa7c4"/>
+<path d="M330 104h16v20h-16z" fill="#6fa7c4"/>
+<path d="M264 136h16v20h-16z" fill="#6fa7c4"/>
+<path d="M297 136h16v20h-16z" fill="#6fa7c4"/>
+<path d="M330 136h16v20h-16z" fill="#6fa7c4"/>
+<path d="M294 172h24v38h-24z" fill="#6d4529"/>
+<path d="M410 138h110v72h-110z" fill="#f3dfbd"/>
+<path d="M489 138h31v72h-31z" fill="#0002"/>
+<path d="M400 138L465 92L530 138z" fill="#5b6a7a"/>
+<path d="M423 174h20v36h-20z" fill="#8a3b2a"/>
+<path d="M465 170h16v18h-16zM465 152h16v16h-16z" fill="#dff1f7"/>
+<path d="M496 170h16v18h-16zM496 152h16v16h-16z" fill="#dff1f7"/>
+<path d="M0 208h700v32H0z" fill="#7d8a5a"/>
+<path d="M0 222h700v18H0z" fill="#59605c"/>
+<path d="M30 231h50M130 231h50M230 231h50M330 231h50M430 231h50M530 231h50M630 231h50" stroke="#f3e9c8" stroke-width="3"/>
+<path d="M548 118h6v94h-6z" fill="#5a3a24"/>
+<path d="M554 122h96v50h-96z" fill="#fff"/>
+<path d="M554 122h96v10h-96z" fill="#5d6b14"/>
+<path d="M566 164v-10h12v10zM584 164v-17h12v17zM602 164v-13h12v13zM620 164v-24h12v24z" fill="#d9832b"/>
+</svg>

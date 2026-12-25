@@ -1,0 +1,1692 @@
+{
+  "nom": {
+    "fr": "STMG Immo",
+    "en": "STMG Property",
+    "cs": "STMG Reality"
+  },
+  "couleur": "#5d6b14",
+  "image": "images/stmg-immobilier.svg",
+  "icone": "images/icones/stmg-immobilier.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que calcule-t-on en faisant « produits moins charges » ?",
+        "reponse": "Le résultat",
+        "fausses": ["La trésorerie", "Le chiffre d’affaires"],
+        "precision": "S’il est positif, c’est un bénéfice ; sinon, une perte."
+      },
+      "en": {
+        "question": "What do you get from “income minus expenses”?",
+        "reponse": "The profit or loss",
+        "fausses": ["The cash balance", "The turnover"],
+        "precision": "If positive it is a profit, otherwise a loss."
+      },
+      "cs": {
+        "question": "Co vyjde z výpočtu „výnosy minus náklady“?",
+        "reponse": "Výsledek hospodaření",
+        "fausses": ["Hotovost", "Obrat"],
+        "precision": "Je-li kladný, jde o zisk, jinak o ztrátu."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Une agence facture 200 € HT avec 20 % de TVA. Quel est le prix TTC ?",
+        "reponse": "240 €",
+        "fausses": ["220 €", "250 €"],
+        "precision": "200 × 1,20 = 240."
+      },
+      "en": {
+        "question": "An agency charges €200 before tax, with 20% VAT. What is the price including tax?",
+        "reponse": "€240",
+        "fausses": ["€220", "€250"],
+        "precision": "200 × 1.20 = 240."
+      },
+      "cs": {
+        "question": "Agentura účtuje 200 € bez daně, DPH je 20 %. Jaká je cena s daní?",
+        "reponse": "240 €",
+        "fausses": ["220 €", "250 €"],
+        "precision": "200 × 1,20 = 240."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que mesure le PIB ?",
+        "reponse": "La richesse produite dans un pays en un an",
+        "fausses": ["Le patrimoine total des ménages", "Les recettes de l’État"],
+        "precision": "C’est la somme des valeurs ajoutées."
+      },
+      "en": {
+        "question": "What does GDP measure?",
+        "reponse": "The wealth produced in a country in a year",
+        "fausses": ["Households’ total wealth", "Government revenue"],
+        "precision": "It is the sum of value added."
+      },
+      "cs": {
+        "question": "Co měří HDP?",
+        "reponse": "Bohatství vytvořené v zemi za rok",
+        "fausses": ["Celkový majetek domácností", "Příjmy státu"],
+        "precision": "Je to součet přidaných hodnot."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment appelle-t-on la hausse générale et durable des prix ?",
+        "reponse": "L’inflation",
+        "fausses": ["La récession", "La spéculation"],
+        "precision": "L’Insee la mesure avec l’indice des prix à la consommation."
+      },
+      "en": {
+        "question": "What is a general, lasting rise in prices called?",
+        "reponse": "Inflation",
+        "fausses": ["Recession", "Speculation"],
+        "precision": "In France, Insee measures it with the consumer price index."
+      },
+      "cs": {
+        "question": "Jak se říká všeobecnému a trvalému růstu cen?",
+        "reponse": "Inflace",
+        "fausses": ["Recese", "Spekulace"],
+        "precision": "Ve Francii ji měří Insee indexem spotřebitelských cen."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel contrat de travail n’a pas de date de fin prévue ?",
+        "reponse": "Le CDI",
+        "fausses": ["Le CDD", "L’intérim"],
+        "precision": "CDI : contrat à durée indéterminée, la forme normale du contrat de travail."
+      },
+      "en": {
+        "question": "Which French employment contract has no planned end date?",
+        "reponse": "The CDI",
+        "fausses": ["The CDD", "Temporary agency work"],
+        "precision": "CDI means open-ended contract, the standard form in France."
+      },
+      "cs": {
+        "question": "Která francouzská pracovní smlouva nemá stanovený konec?",
+        "reponse": "CDI",
+        "fausses": ["CDD", "Agenturní práce"],
+        "precision": "CDI je smlouva na dobu neurčitou, ve Francii běžná forma."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel tribunal juge un litige entre un salarié et son employeur ?",
+        "reponse": "Le conseil de prud’hommes",
+        "fausses": ["Le tribunal de commerce", "La cour d’assises"],
+        "precision": "Ses juges représentent à parts égales salariés et employeurs."
+      },
+      "en": {
+        "question": "Which French court hears disputes between an employee and an employer?",
+        "reponse": "The conseil de prud’hommes",
+        "fausses": ["The commercial court", "The assize court"],
+        "precision": "Its judges represent employees and employers equally."
+      },
+      "cs": {
+        "question": "Který francouzský soud řeší spory mezi zaměstnancem a zaměstnavatelem?",
+        "reponse": "Conseil de prud’hommes",
+        "fausses": ["Obchodní soud", "Porotní soud"],
+        "precision": "Soudci zastupují rovným dílem zaměstnance a zaměstnavatele."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel est le texte le plus haut dans la hiérarchie des normes en France ?",
+        "reponse": "La Constitution",
+        "fausses": ["La loi", "Le décret"],
+        "precision": "Une loi contraire à la Constitution peut être censurée."
+      },
+      "en": {
+        "question": "Which text ranks highest in the French legal order?",
+        "reponse": "The Constitution",
+        "fausses": ["Statute law", "A decree"],
+        "precision": "A law that breaches it can be struck down."
+      },
+      "cs": {
+        "question": "Který předpis stojí ve francouzském právu nejvýš?",
+        "reponse": "Ústava",
+        "fausses": ["Zákon", "Nařízení"],
+        "precision": "Zákon, který jí odporuje, může být zrušen."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que signifie le sigle RSE ?",
+        "reponse": "Responsabilité sociétale des entreprises",
+        "fausses": ["Résultat et stratégie d’entreprise", "Réseau social d’entreprise"],
+        "precision": "L’entreprise prend en compte l’environnement et la société, pas seulement son profit."
+      },
+      "en": {
+        "question": "What does CSR (RSE in French) stand for?",
+        "reponse": "Corporate social responsibility",
+        "fausses": ["Company strategy review", "Corporate support resources"],
+        "precision": "Firms consider society and the environment, not just profit."
+      },
+      "cs": {
+        "question": "Co znamená francouzská zkratka RSE (anglicky CSR)?",
+        "reponse": "Společenská odpovědnost firem",
+        "fausses": ["Výsledek a strategie firmy", "Firemní sociální síť"],
+        "precision": "Firma bere ohled na společnost a životní prostředí, nejen na zisk."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quels sont les « 4 P » de la mercatique ?",
+        "reponse": "Produit, prix, place, promotion",
+        "fausses": ["Projet, plan, profit, personnel", "Public, presse, prix, pub"],
+        "precision": "« Place » désigne la distribution."
+      },
+      "en": {
+        "question": "What are the “4 Ps” of marketing?",
+        "reponse": "Product, price, place, promotion",
+        "fausses": ["Project, plan, profit, people", "Public, press, price, publicity"],
+        "precision": "“Place” means distribution."
+      },
+      "cs": {
+        "question": "Co jsou „4 P“ marketingu?",
+        "reponse": "Produkt, cena, distribuce, propagace",
+        "fausses": ["Projekt, plán, zisk, personál", "Publikum, tisk, cena, reklama"],
+        "precision": "„Place“ znamená distribuci."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que regroupe la matrice SWOT ?",
+        "reponse": "Forces, faiblesses, opportunités, menaces",
+        "fausses": ["Salaires, ventes, objectifs, taxes", "Stocks, achats, coûts, délais"],
+        "precision": "Forces et faiblesses sont internes ; opportunités et menaces, externes."
+      },
+      "en": {
+        "question": "What does a SWOT matrix bring together?",
+        "reponse": "Strengths, weaknesses, opportunities, threats",
+        "fausses": ["Salaries, sales, objectives, taxes", "Stock, purchases, costs, deadlines"],
+        "precision": "The first two are internal, the last two external."
+      },
+      "cs": {
+        "question": "Co shrnuje matice SWOT?",
+        "reponse": "Silné a slabé stránky, příležitosti, hrozby",
+        "fausses": ["Mzdy, prodeje, cíle, daně", "Zásoby, nákupy, náklady, termíny"],
+        "precision": "První dvě jsou vnitřní, druhé dvě vnější."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel diplôme en deux ans après le bac prépare directement aux métiers de l’immobilier ?",
+        "reponse": "Le BTS Professions immobilières",
+        "fausses": ["Le BTS Tourisme", "Le CAPES"],
+        "precision": "Il permet aussi de demander la carte professionnelle."
+      },
+      "en": {
+        "question": "Which two-year French diploma after the bac leads straight into real estate?",
+        "reponse": "The BTS Professions immobilières",
+        "fausses": ["The BTS Tourisme", "The CAPES"],
+        "precision": "It also qualifies you for the professional card."
+      },
+      "cs": {
+        "question": "Který dvouletý francouzský diplom po maturitě připravuje přímo na práci v realitách?",
+        "reponse": "BTS Professions immobilières",
+        "fausses": ["BTS Tourisme", "CAPES"],
+        "precision": "Umožňuje také požádat o profesní kartu."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel professionnel signe l’acte authentique de vente d’un logement ?",
+        "reponse": "Le notaire",
+        "fausses": ["L’agent immobilier", "Le maire"],
+        "precision": "C’est un officier public : il garantit la sécurité juridique de la vente."
+      },
+      "en": {
+        "question": "Who formalises the final deed when a home is sold in France?",
+        "reponse": "The notaire",
+        "fausses": ["The estate agent", "The mayor"],
+        "precision": "A public officer who guarantees the sale is legally sound."
+      },
+      "cs": {
+        "question": "Kdo ve Francii sepisuje konečnou kupní smlouvu na byt?",
+        "reponse": "Notář",
+        "fausses": ["Realitní makléř", "Starosta"],
+        "precision": "Je to veřejný činitel, který zaručuje právní jistotu prodeje."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que signifie DPE ?",
+        "reponse": "Diagnostic de performance énergétique",
+        "fausses": ["Dossier de prêt à l’emprunteur", "Droit de propriété exclusif"],
+        "precision": "Il classe les logements de A à G."
+      },
+      "en": {
+        "question": "What does the French property term DPE mean?",
+        "reponse": "Energy performance certificate",
+        "fausses": ["Borrower’s loan file", "Exclusive property right"],
+        "precision": "It rates homes from A to G."
+      },
+      "cs": {
+        "question": "Co znamená francouzská realitní zkratka DPE?",
+        "reponse": "Průkaz energetické náročnosti",
+        "fausses": ["Úvěrová složka", "Výlučné vlastnické právo"],
+        "precision": "Hodnotí byty od A do G."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que contient un appartement « T3 » ou « F3 » ?",
+        "reponse": "Trois pièces principales, plus cuisine et salle de bains",
+        "fausses": ["Trois chambres et un salon", "Trois étages"],
+        "precision": "Un T3 a donc en général un séjour et deux chambres."
+      },
+      "en": {
+        "question": "What is in a French “T3” flat?",
+        "reponse": "Three main rooms, plus kitchen and bathroom",
+        "fausses": ["Three bedrooms and a living room", "Three floors"],
+        "precision": "So usually a living room and two bedrooms."
+      },
+      "cs": {
+        "question": "Co má francouzský byt označený „T3“?",
+        "reponse": "Tři hlavní pokoje, kuchyň a koupelnu",
+        "fausses": ["Tři ložnice a obývací pokoj", "Tři patra"],
+        "precision": "Obvykle tedy obývací pokoj a dvě ložnice."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment appelle-t-on le propriétaire qui met un logement en location ?",
+        "reponse": "Le bailleur",
+        "fausses": ["Le preneur", "Le syndic"],
+        "precision": "Le locataire est aussi appelé « preneur »."
+      },
+      "en": {
+        "question": "What is the owner who rents out a home called?",
+        "reponse": "The landlord",
+        "fausses": ["The tenant", "The managing agent"],
+        "precision": "In French, the tenant is the “preneur”."
+      },
+      "cs": {
+        "question": "Jak se říká majiteli, který byt pronajímá?",
+        "reponse": "Pronajímatel",
+        "fausses": ["Nájemce", "Správce"],
+        "precision": "Nájemce je francouzsky „preneur“."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Un bien de 60 m² est vendu 240 000 €. Quel est le prix au m² ?",
+        "reponse": "4 000 €",
+        "fausses": ["3 600 €", "4 500 €"],
+        "precision": "240 000 ÷ 60 = 4 000."
+      },
+      "en": {
+        "question": "A 60 m² property sells for €240,000. What is the price per m²?",
+        "reponse": "€4,000",
+        "fausses": ["€3,600", "€4,500"],
+        "precision": "240,000 ÷ 60 = 4,000."
+      },
+      "cs": {
+        "question": "Byt o ploše 60 m² se prodává za 240 000 €. Jaká je cena za m²?",
+        "reponse": "4 000 €",
+        "fausses": ["3 600 €", "4 500 €"],
+        "precision": "240 000 ÷ 60 = 4 000."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "L’agence prend 5 % sur une vente de 200 000 €. Combien touche-t-elle ?",
+        "reponse": "10 000 €",
+        "fausses": ["5 000 €", "20 000 €"],
+        "precision": "200 000 × 0,05 = 10 000."
+      },
+      "en": {
+        "question": "An agency takes 5% on a €200,000 sale. How much does it earn?",
+        "reponse": "€10,000",
+        "fausses": ["€5,000", "€20,000"],
+        "precision": "200,000 × 0.05 = 10,000."
+      },
+      "cs": {
+        "question": "Agentura má 5 % z prodeje za 200 000 €. Kolik dostane?",
+        "reponse": "10 000 €",
+        "fausses": ["5 000 €", "20 000 €"],
+        "precision": "200 000 × 0,05 = 10 000."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que fait-on à l’entrée et à la sortie d’un locataire pour comparer l’état du logement ?",
+        "reponse": "Un état des lieux",
+        "fausses": ["Une hypothèque", "Un avenant"],
+        "precision": "Il sert à justifier une retenue sur le dépôt de garantie."
+      },
+      "en": {
+        "question": "What is done when a tenant moves in and out, to compare the state of the home?",
+        "reponse": "An inventory check",
+        "fausses": ["A mortgage", "An amendment"],
+        "precision": "It can justify a deduction from the deposit."
+      },
+      "cs": {
+        "question": "Co se sepisuje při nastěhování a odchodu nájemce, aby se porovnal stav bytu?",
+        "reponse": "Předávací protokol",
+        "fausses": ["Hypotéka", "Dodatek"],
+        "precision": "Slouží jako podklad pro srážku z kauce."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que gère un syndic ?",
+        "reponse": "Une copropriété",
+        "fausses": ["Une banque", "Une mairie"],
+        "precision": "Il applique les décisions votées en assemblée générale."
+      },
+      "en": {
+        "question": "What does a French “syndic” manage?",
+        "reponse": "A co-owned building",
+        "fausses": ["A bank", "A town hall"],
+        "precision": "It carries out decisions voted at the owners’ meeting."
+      },
+      "cs": {
+        "question": "Co spravuje francouzský „syndic“?",
+        "reponse": "Dům ve spoluvlastnictví",
+        "fausses": ["Banku", "Radnici"],
+        "precision": "Provádí rozhodnutí shromáždění vlastníků."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que désigne le « loyer charges comprises » ?",
+        "reponse": "Le loyer plus les charges locatives",
+        "fausses": ["Le loyer sans les charges", "Le loyer plus la taxe foncière"],
+        "precision": "Hors charges = loyer seul."
+      },
+      "en": {
+        "question": "What does rent “charges comprises” mean in France?",
+        "reponse": "Rent plus service charges",
+        "fausses": ["Rent without service charges", "Rent plus property tax"],
+        "precision": "“Hors charges” means rent alone."
+      },
+      "cs": {
+        "question": "Co znamená ve Francii nájem „charges comprises“?",
+        "reponse": "Nájem včetně poplatků",
+        "fausses": ["Nájem bez poplatků", "Nájem včetně daně z nemovitosti"],
+        "precision": "„Hors charges“ je samotný nájem."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui fixe les taux directeurs dans la zone euro ?",
+        "reponse": "La Banque centrale européenne",
+        "fausses": ["Le gouvernement français", "La Commission européenne"],
+        "precision": "Quand ils montent, les crédits immobiliers deviennent en général plus chers."
+      },
+      "en": {
+        "question": "Who sets key interest rates in the euro area?",
+        "reponse": "The European Central Bank",
+        "fausses": ["The French government", "The European Commission"],
+        "precision": "When they rise, home loans usually cost more."
+      },
+      "cs": {
+        "question": "Kdo stanovuje základní úrokové sazby v eurozóně?",
+        "reponse": "Evropská centrální banka",
+        "fausses": ["Francouzská vláda", "Evropská komise"],
+        "precision": "Když rostou, hypotéky obvykle zdražují."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Une société comme une SARL est une personne…",
+        "reponse": "Morale",
+        "fausses": ["Physique", "Publique"],
+        "precision": "Elle a son nom, son patrimoine et peut agir en justice."
+      },
+      "en": {
+        "question": "In law, a company such as an SARL is a…",
+        "reponse": "Legal person",
+        "fausses": ["Natural person", "Public person"],
+        "precision": "It has its own name and assets, and can go to court."
+      },
+      "cs": {
+        "question": "Společnost, například SARL, je z právního hlediska…",
+        "reponse": "Právnická osoba",
+        "fausses": ["Fyzická osoba", "Veřejná osoba"],
+        "precision": "Má vlastní název a majetek a může se soudit."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quand la demande dépasse l’offre, que font en général les prix ?",
+        "reponse": "Ils ont tendance à monter",
+        "fausses": ["Ils ont tendance à baisser", "Ils restent bloqués"],
+        "precision": "C’est ce qui se passe dans les « zones tendues » du logement."
+      },
+      "en": {
+        "question": "If demand exceeds supply, what tends to happen to prices?",
+        "reponse": "They tend to rise",
+        "fausses": ["They tend to fall", "They stay frozen"],
+        "precision": "That is what happens in tight housing markets."
+      },
+      "cs": {
+        "question": "Když poptávka převyšuje nabídku, co se obvykle děje s cenami?",
+        "reponse": "Rostou",
+        "fausses": ["Klesají", "Zůstávají stejné"],
+        "precision": "Tak je tomu v oblastech s nedostatkem bytů."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que représente le chiffre d’affaires ?",
+        "reponse": "Le total des ventes",
+        "fausses": ["Le bénéfice", "L’argent en banque"],
+        "precision": "Prix de vente × quantités vendues, hors taxes."
+      },
+      "en": {
+        "question": "What is turnover?",
+        "reponse": "Total sales",
+        "fausses": ["The profit", "Money in the bank"],
+        "precision": "Selling price × quantity, before tax."
+      },
+      "cs": {
+        "question": "Co je obrat?",
+        "reponse": "Celkové tržby",
+        "fausses": ["Zisk", "Peníze na účtu"],
+        "precision": "Prodejní cena × množství, bez daně."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "FRNG de 50 000 € et BFR de 35 000 € : quelle est la trésorerie nette ?",
+        "reponse": "15 000 €",
+        "fausses": ["85 000 €", "− 15 000 €"],
+        "precision": "Trésorerie nette = FRNG − BFR."
+      },
+      "en": {
+        "question": "Net working capital is €50,000 and the working capital requirement €35,000. What is net cash?",
+        "reponse": "€15,000",
+        "fausses": ["€85,000", "−€15,000"],
+        "precision": "Net cash = net working capital − requirement."
+      },
+      "cs": {
+        "question": "Čistý pracovní kapitál je 50 000 € a jeho potřeba 35 000 €. Jaká je čistá hotovost?",
+        "reponse": "15 000 €",
+        "fausses": ["85 000 €", "− 15 000 €"],
+        "precision": "Čistá hotovost = pracovní kapitál − jeho potřeba."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que montre le bilan d’une entreprise ?",
+        "reponse": "Son patrimoine à une date donnée",
+        "fausses": ["Ses ventes de l’année", "La liste de ses clients"],
+        "precision": "Actif = emplois ; passif = ressources. Les deux totaux sont égaux."
+      },
+      "en": {
+        "question": "What does a balance sheet show?",
+        "reponse": "What it owns and owes on a given date",
+        "fausses": ["Its sales for the year", "Its customer list"],
+        "precision": "Assets on one side, funding on the other; both totals are equal."
+      },
+      "cs": {
+        "question": "Co ukazuje rozvaha?",
+        "reponse": "Majetek a závazky k určitému dni",
+        "fausses": ["Tržby za rok", "Seznam zákazníků"],
+        "precision": "Aktiva na jedné straně, pasiva na druhé; součty se rovnají."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel document regroupe les charges et les produits d’un exercice ?",
+        "reponse": "Le compte de résultat",
+        "fausses": ["Le bilan", "Le devis"],
+        "precision": "Le bilan est une photo ; le compte de résultat, un film de l’année."
+      },
+      "en": {
+        "question": "Which document lists a year’s income and expenses?",
+        "reponse": "The income statement",
+        "fausses": ["The balance sheet", "The quote"],
+        "precision": "The balance sheet is a photo; this is the film of the year."
+      },
+      "cs": {
+        "question": "Který výkaz shrnuje náklady a výnosy za účetní období?",
+        "reponse": "Výkaz zisku a ztráty",
+        "fausses": ["Rozvaha", "Cenová nabídka"],
+        "precision": "Rozvaha je fotografie, tento výkaz je film celého roku."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Un bien acheté 80 € est revendu 100 € HT. Quel est le taux de marge ?",
+        "reponse": "25 %",
+        "fausses": ["20 %", "80 %"],
+        "precision": "Marge 20 ÷ coût d’achat 80. Le taux de marque, lui, serait de 20 ÷ 100 = 20 %."
+      },
+      "en": {
+        "question": "Something bought for €80 is sold for €100 before tax. What is the markup on cost?",
+        "reponse": "25%",
+        "fausses": ["20%", "80%"],
+        "precision": "20 ÷ cost 80. As a share of the selling price it would be 20%."
+      },
+      "cs": {
+        "question": "Zboží koupené za 80 € se prodá za 100 € bez daně. Jaká je přirážka k nákupní ceně?",
+        "reponse": "25 %",
+        "fausses": ["20 %", "80 %"],
+        "precision": "20 ÷ nákupní cena 80. Z prodejní ceny by to bylo 20 %."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Des ventes de 100 000 € avec 40 000 € de consommations achetées : quelle est la valeur ajoutée ?",
+        "reponse": "60 000 €",
+        "fausses": ["140 000 €", "40 000 €"],
+        "precision": "Elle sert à payer salariés, État, banques et propriétaires."
+      },
+      "en": {
+        "question": "Sales are €100,000 and bought-in goods and services €40,000. What is the value added?",
+        "reponse": "€60,000",
+        "fausses": ["€140,000", "€40,000"],
+        "precision": "It pays staff, the state, banks and owners."
+      },
+      "cs": {
+        "question": "Tržby jsou 100 000 €, nakoupené zboží a služby 40 000 €. Jaká je přidaná hodnota?",
+        "reponse": "60 000 €",
+        "fausses": ["140 000 €", "40 000 €"],
+        "precision": "Platí se z ní zaměstnanci, stát, banky a vlastníci."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Un ordinateur de 1 500 € est amorti sur 3 ans en linéaire. Quelle est l’annuité ?",
+        "reponse": "500 €",
+        "fausses": ["450 €", "1 500 €"],
+        "precision": "1 500 ÷ 3. L’amortissement constate l’usure du bien."
+      },
+      "en": {
+        "question": "A €1,500 computer is depreciated evenly over 3 years. What is the yearly charge?",
+        "reponse": "€500",
+        "fausses": ["€450", "€1,500"],
+        "precision": "1,500 ÷ 3. Depreciation records wear and tear."
+      },
+      "cs": {
+        "question": "Počítač za 1 500 € se odepisuje rovnoměrně 3 roky. Jaký je roční odpis?",
+        "reponse": "500 €",
+        "fausses": ["450 €", "1 500 €"],
+        "precision": "1 500 ÷ 3. Odpis vyjadřuje opotřebení majetku."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Un prix monte de 10 %, puis baisse de 10 %. Au total, il a…",
+        "reponse": "Baissé de 1 %",
+        "fausses": ["Retrouvé son niveau", "Monté de 1 %"],
+        "precision": "1,10 × 0,90 = 0,99."
+      },
+      "en": {
+        "question": "A price rises by 10%, then falls by 10%. Overall, it has…",
+        "reponse": "Fallen by 1%",
+        "fausses": ["Returned to the start", "Risen by 1%"],
+        "precision": "1.10 × 0.90 = 0.99."
+      },
+      "cs": {
+        "question": "Cena vzroste o 10 % a pak klesne o 10 %. Celkem se…",
+        "reponse": "Snížila o 1 %",
+        "fausses": ["Vrátila na začátek", "Zvýšila o 1 %"],
+        "precision": "1,10 × 0,90 = 0,99."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Loyer de 750 € par mois pour un bien à 150 000 € : quel est le rendement brut ?",
+        "reponse": "6 %",
+        "fausses": ["5 %", "9 %"],
+        "precision": "750 × 12 = 9 000 ; 9 000 ÷ 150 000 = 6 %."
+      },
+      "en": {
+        "question": "A €150,000 property rents for €750 a month. What is the gross yield?",
+        "reponse": "6%",
+        "fausses": ["5%", "9%"],
+        "precision": "750 × 12 = 9,000; 9,000 ÷ 150,000 = 6%."
+      },
+      "cs": {
+        "question": "Byt za 150 000 € se pronajímá za 750 € měsíčně. Jaký je hrubý výnos?",
+        "reponse": "6 %",
+        "fausses": ["5 %", "9 %"],
+        "precision": "750 × 12 = 9 000; 9 000 ÷ 150 000 = 6 %."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Un couple gagne 3 000 € nets. À 35 % de taux d’effort, quelle mensualité maximale ?",
+        "reponse": "1 050 €",
+        "fausses": ["900 €", "1 350 €"],
+        "precision": "Règle du HCSF en 2026, assurance de prêt comprise."
+      },
+      "en": {
+        "question": "A couple earns €3,000 net. At a 35% debt ratio, what is the maximum monthly payment?",
+        "reponse": "€1,050",
+        "fausses": ["€900", "€1,350"],
+        "precision": "French HCSF rule in 2026, loan insurance included."
+      },
+      "cs": {
+        "question": "Pár vydělává čistých 3 000 €. Jaká je nejvyšší splátka při limitu 35 %?",
+        "reponse": "1 050 €",
+        "fausses": ["900 €", "1 350 €"],
+        "precision": "Francouzské pravidlo HCSF v roce 2026, včetně pojištění úvěru."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Un copropriétaire a 120 tantièmes sur 1 000. Que paie-t-il sur 5 000 € de charges générales ?",
+        "reponse": "600 €",
+        "fausses": ["120 €", "500 €"],
+        "precision": "5 000 × 120 ÷ 1 000. Les tantièmes fixent la part de chacun."
+      },
+      "en": {
+        "question": "An owner holds 120 of 1,000 shares in a building. What does he pay of €5,000 in general charges?",
+        "reponse": "€600",
+        "fausses": ["€120", "€500"],
+        "precision": "5,000 × 120 ÷ 1,000. Shares set what each owner pays."
+      },
+      "cs": {
+        "question": "Vlastník má 120 z 1 000 podílů v domě. Kolik zaplatí z 5 000 € společných nákladů?",
+        "reponse": "600 €",
+        "fausses": ["120 €", "500 €"],
+        "precision": "5 000 × 120 ÷ 1 000. Podíly určují, kolik kdo platí."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Le prix affiché est de 210 000 €, dont 10 000 € d’honoraires d’agence à la charge de l’acquéreur. Quel est le prix net vendeur ?",
+        "reponse": "200 000 €",
+        "fausses": ["210 000 €", "220 000 €"],
+        "precision": "Prix net vendeur = prix affiché − honoraires."
+      },
+      "en": {
+        "question": "A home is listed at €210,000, including €10,000 agency fees paid by the buyer. What does the seller get?",
+        "reponse": "€200,000",
+        "fausses": ["€210,000", "€220,000"],
+        "precision": "Net to seller = listed price − fees."
+      },
+      "cs": {
+        "question": "Byt stojí 210 000 € včetně 10 000 € provize placené kupujícím. Kolik dostane prodávající?",
+        "reponse": "200 000 €",
+        "fausses": ["210 000 €", "220 000 €"],
+        "precision": "Čistá částka = uvedená cena − provize."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de temps un acheteur non professionnel peut-il se rétracter après un compromis ?",
+        "reponse": "10 jours",
+        "fausses": ["3 jours", "30 jours"],
+        "precision": "Sans se justifier. Le vendeur, lui, est engagé."
+      },
+      "en": {
+        "question": "How long does a private buyer have to withdraw after signing a preliminary sale agreement in France?",
+        "reponse": "10 days",
+        "fausses": ["3 days", "30 days"],
+        "precision": "With no reason needed. The seller is bound."
+      },
+      "cs": {
+        "question": "Jak dlouho může ve Francii neprofesionální kupující odstoupit od předběžné smlouvy?",
+        "reponse": "10 dní",
+        "fausses": ["3 dny", "30 dní"],
+        "precision": "Bez udání důvodu. Prodávající je vázán."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "À quoi sert une condition suspensive de prêt dans un compromis ?",
+        "reponse": "À annuler la vente sans frais si le prêt est refusé",
+        "fausses": ["À baisser le taux du crédit", "À payer en plusieurs fois"],
+        "precision": "L’acheteur récupère alors son dépôt de garantie."
+      },
+      "en": {
+        "question": "What is the point of a loan condition in a preliminary sale agreement?",
+        "reponse": "To cancel the sale at no cost if the loan is refused",
+        "fausses": ["To lower the loan rate", "To pay in instalments"],
+        "precision": "The buyer then gets the deposit back."
+      },
+      "cs": {
+        "question": "K čemu slouží podmínka získání úvěru v předběžné smlouvě?",
+        "reponse": "Zrušit prodej bez nákladů, když banka úvěr zamítne",
+        "fausses": ["Snížit úrok", "Platit na splátky"],
+        "precision": "Kupující pak dostane zálohu zpět."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle loi de 1970 encadre le métier d’agent immobilier ?",
+        "reponse": "La loi Hoguet",
+        "fausses": ["La loi Carrez", "La loi Évin"],
+        "precision": "Elle impose carte professionnelle, assurance et mandat écrit."
+      },
+      "en": {
+        "question": "Which 1970 law regulates estate agents in France?",
+        "reponse": "The Hoguet Act",
+        "fausses": ["The Carrez Act", "The Évin Act"],
+        "precision": "It requires a professional card, insurance and a written mandate."
+      },
+      "cs": {
+        "question": "Který zákon z roku 1970 upravuje ve Francii práci realitních makléřů?",
+        "reponse": "Zákon Hoguet",
+        "fausses": ["Zákon Carrez", "Zákon Évin"],
+        "precision": "Vyžaduje profesní kartu, pojištění a písemné pověření."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle carte professionnelle permet de faire de la transaction immobilière ?",
+        "reponse": "La carte T",
+        "fausses": ["La carte G", "La carte S"],
+        "precision": "T : transaction ; G : gestion ; S : syndic."
+      },
+      "en": {
+        "question": "Which professional card allows property sales in France?",
+        "reponse": "Card T",
+        "fausses": ["Card G", "Card S"],
+        "precision": "T is for transactions, G for management, S for syndic."
+      },
+      "cs": {
+        "question": "Která profesní karta umožňuje ve Francii obchodovat s nemovitostmi?",
+        "reponse": "Karta T",
+        "fausses": ["Karta G", "Karta S"],
+        "precision": "T jsou transakce, G správa, S správce domu."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel organisme délivre la carte professionnelle d’agent immobilier ?",
+        "reponse": "La CCI",
+        "fausses": ["La mairie", "La chambre des notaires"],
+        "precision": "Elle est valable 3 ans. Pour la renouveler, il faut 42 heures de formation."
+      },
+      "en": {
+        "question": "Who issues the French estate agent’s professional card?",
+        "reponse": "The chamber of commerce (CCI)",
+        "fausses": ["The town hall", "The chamber of notaires"],
+        "precision": "It lasts 3 years; renewal requires 42 hours of training."
+      },
+      "cs": {
+        "question": "Kdo ve Francii vydává profesní kartu realitního makléře?",
+        "reponse": "Obchodní komora (CCI)",
+        "fausses": ["Radnice", "Notářská komora"],
+        "precision": "Platí 3 roky; k obnovení je třeba 42 hodin školení."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que doit avoir l’agent immobilier avant de proposer un bien à la vente ?",
+        "reponse": "Un mandat écrit",
+        "fausses": ["Un permis de construire", "Un bail signé"],
+        "precision": "Sans mandat valable, il n’a pas droit à sa commission."
+      },
+      "en": {
+        "question": "What must an estate agent have before marketing a property in France?",
+        "reponse": "A written mandate",
+        "fausses": ["Planning permission", "A signed lease"],
+        "precision": "Without a valid one, no commission is due."
+      },
+      "cs": {
+        "question": "Co musí mít makléř ve Francii, než začne nemovitost nabízet?",
+        "reponse": "Písemné pověření",
+        "fausses": ["Stavební povolení", "Podepsanou nájemní smlouvu"],
+        "precision": "Bez platného pověření nemá nárok na provizi."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Avec un mandat exclusif, qui peut vendre le bien ?",
+        "reponse": "Une seule agence",
+        "fausses": ["Toutes les agences", "Seulement le notaire"],
+        "precision": "Avec un mandat simple, le vendeur peut en choisir plusieurs."
+      },
+      "en": {
+        "question": "Under an exclusive mandate, who can market the property?",
+        "reponse": "One agency only",
+        "fausses": ["Any agency", "Only the notaire"],
+        "precision": "With a simple mandate, the seller can use several."
+      },
+      "cs": {
+        "question": "Kdo může prodávat nemovitost při výhradním pověření?",
+        "reponse": "Jen jedna agentura",
+        "fausses": ["Všechny agentury", "Jen notář"],
+        "precision": "Při nevýhradním jich může být několik."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle est la durée minimale d’un bail vide quand le bailleur est un particulier ?",
+        "reponse": "3 ans",
+        "fausses": ["1 an", "6 ans"],
+        "precision": "En meublé, c’est 1 an, ou 9 mois pour un étudiant."
+      },
+      "en": {
+        "question": "What is the minimum lease on an unfurnished home let by a private landlord in France?",
+        "reponse": "3 years",
+        "fausses": ["1 year", "6 years"],
+        "precision": "Furnished: 1 year, or 9 months for a student."
+      },
+      "cs": {
+        "question": "Jaká je ve Francii nejkratší doba nájmu nezařízeného bytu od soukromé osoby?",
+        "reponse": "3 roky",
+        "fausses": ["1 rok", "6 let"],
+        "precision": "U zařízeného 1 rok, pro studenta 9 měsíců."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel est le dépôt de garantie maximal pour une location vide ?",
+        "reponse": "1 mois de loyer hors charges",
+        "fausses": ["2 mois de loyer hors charges", "3 mois de loyer hors charges"],
+        "precision": "En meublé, le maximum est de 2 mois."
+      },
+      "en": {
+        "question": "What is the maximum deposit for an unfurnished rental in France?",
+        "reponse": "1 month’s rent before charges",
+        "fausses": ["2 months’ rent before charges", "3 months’ rent before charges"],
+        "precision": "For a furnished home it is 2 months."
+      },
+      "cs": {
+        "question": "Jaká je ve Francii nejvyšší kauce u nezařízeného bytu?",
+        "reponse": "1 měsíční nájem bez poplatků",
+        "fausses": ["2 měsíční nájmy bez poplatků", "3 měsíční nájmy bez poplatků"],
+        "precision": "U zařízeného bytu jsou to 2 měsíce."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "En zone tendue, quel est le préavis d’un locataire qui quitte un logement vide ?",
+        "reponse": "1 mois",
+        "fausses": ["3 mois", "6 mois"],
+        "precision": "Hors zone tendue, c’est 3 mois, sauf cas particuliers."
+      },
+      "en": {
+        "question": "In a tight housing area, how much notice must a tenant of an unfurnished home give in France?",
+        "reponse": "1 month",
+        "fausses": ["3 months", "6 months"],
+        "precision": "Elsewhere it is 3 months, with exceptions."
+      },
+      "cs": {
+        "question": "Jaká je výpovědní lhůta nájemce nezařízeného bytu v oblasti s nedostatkem bytů ve Francii?",
+        "reponse": "1 měsíc",
+        "fausses": ["3 měsíce", "6 měsíců"],
+        "precision": "Jinde jsou to 3 měsíce, s výjimkami."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle classe du DPE est interdite aux nouvelles locations en métropole depuis 2025 ?",
+        "reponse": "G",
+        "fausses": ["D", "C"],
+        "precision": "Une « passoire thermique » est un logement classé F ou G."
+      },
+      "en": {
+        "question": "Which energy class has been banned from new lettings in mainland France since 2025?",
+        "reponse": "G",
+        "fausses": ["D", "C"],
+        "precision": "Homes rated F or G are called “thermal sieves”."
+      },
+      "cs": {
+        "question": "Která energetická třída se v metropolitní Francii od roku 2025 nesmí nově pronajímat?",
+        "reponse": "G",
+        "fausses": ["D", "C"],
+        "precision": "Bytům třídy F nebo G se říká „tepelná síta“."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que mesure la loi Carrez ?",
+        "reponse": "La surface privative d’un lot de copropriété vendu",
+        "fausses": ["La consommation d’énergie", "Le niveau de bruit"],
+        "precision": "Seules comptent les surfaces d’au moins 1,80 m de hauteur."
+      },
+      "en": {
+        "question": "What does the Carrez Act measure?",
+        "reponse": "The private floor area of a co-owned flat being sold",
+        "fausses": ["Energy use", "Noise levels"],
+        "precision": "Only areas at least 1.80 m high count."
+      },
+      "cs": {
+        "question": "Co měří zákon Carrez?",
+        "reponse": "Soukromou plochu prodávaného bytu ve spoluvlastnictví",
+        "fausses": ["Spotřebu energie", "Hladinu hluku"],
+        "precision": "Počítají se jen plochy s výškou alespoň 1,80 m."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle stratégie vise à proposer les prix les plus bas du marché ?",
+        "reponse": "La domination par les coûts",
+        "fausses": ["La différenciation", "La focalisation"],
+        "precision": "Michael Porter l’oppose à la différenciation."
+      },
+      "en": {
+        "question": "Which strategy aims to offer the lowest prices on the market?",
+        "reponse": "Cost leadership",
+        "fausses": ["Differentiation", "Focus"],
+        "precision": "Michael Porter contrasts it with differentiation."
+      },
+      "cs": {
+        "question": "Která strategie usiluje o nejnižší ceny na trhu?",
+        "reponse": "Nákladové vůdcovství",
+        "fausses": ["Diferenciace", "Zaměření"],
+        "precision": "Michael Porter ji staví proti diferenciaci."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Une agence facture plus cher parce que son service est unique. Quelle stratégie suit-elle ?",
+        "reponse": "La différenciation",
+        "fausses": ["Le recentrage", "L’externalisation"],
+        "precision": "Le client perçoit une valeur que les concurrents n’offrent pas."
+      },
+      "en": {
+        "question": "An agency charges more because its service is unique. Which strategy is that?",
+        "reponse": "Differentiation",
+        "fausses": ["Refocusing", "Outsourcing"],
+        "precision": "Customers see a value rivals do not offer."
+      },
+      "cs": {
+        "question": "Agentura účtuje víc, protože nabízí jedinečnou službu. Jaká je to strategie?",
+        "reponse": "Diferenciace",
+        "fausses": ["Návrat k hlavní činnosti", "Outsourcing"],
+        "precision": "Zákazník vnímá hodnotu, kterou konkurence nemá."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qu’est-ce qu’une partie prenante ?",
+        "reponse": "Un acteur concerné par les décisions de l’organisation",
+        "fausses": ["Une filiale", "Une clause du contrat"],
+        "precision": "Salariés, clients, fournisseurs, riverains, État, associations…"
+      },
+      "en": {
+        "question": "What is a stakeholder?",
+        "reponse": "Someone affected by the organisation’s decisions",
+        "fausses": ["A subsidiary", "A contract clause"],
+        "precision": "Staff, customers, suppliers, neighbours, the state…"
+      },
+      "cs": {
+        "question": "Kdo je „stakeholder“ (zainteresovaná strana)?",
+        "reponse": "Ten, koho se rozhodnutí organizace týkají",
+        "fausses": ["Dceřiná společnost", "Smluvní doložka"],
+        "precision": "Zaměstnanci, zákazníci, dodavatelé, sousedé, stát…"
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que faut-il prouver pour engager la responsabilité civile de quelqu’un ?",
+        "reponse": "Un fait générateur, un dommage et un lien de causalité",
+        "fausses": ["Une plainte et deux témoins", "Un contrat signé et une facture"],
+        "precision": "Les trois éléments sont indispensables."
+      },
+      "en": {
+        "question": "What must be proven to establish civil liability?",
+        "reponse": "A wrongful act, damage and a causal link",
+        "fausses": ["A complaint and two witnesses", "A signed contract and an invoice"],
+        "precision": "All three are required."
+      },
+      "cs": {
+        "question": "Co je třeba prokázat pro občanskoprávní odpovědnost?",
+        "reponse": "Škodnou událost, škodu a příčinnou souvislost",
+        "fausses": ["Stížnost a dva svědky", "Podepsanou smlouvu a fakturu"],
+        "precision": "Všechny tři prvky jsou nezbytné."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel élément distingue le salarié de l’indépendant ?",
+        "reponse": "Le lien de subordination",
+        "fausses": ["Le montant de ses revenus", "Le port d’un uniforme"],
+        "precision": "Un agent commercial en immobilier est souvent indépendant."
+      },
+      "en": {
+        "question": "What sets an employee apart from a self-employed worker?",
+        "reponse": "Subordination to an employer",
+        "fausses": ["How much they earn", "Wearing a uniform"],
+        "precision": "Many French property agents are self-employed."
+      },
+      "cs": {
+        "question": "Čím se liší zaměstnanec od osoby samostatně výdělečné?",
+        "reponse": "Podřízenost zaměstnavateli",
+        "fausses": ["Výše příjmů", "Nošení uniformy"],
+        "precision": "Mnoho francouzských realitních zástupců je samostatných."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment appelle-t-on l’effet d’une activité sur des tiers, sans compensation financière ?",
+        "reponse": "Une externalité",
+        "fausses": ["Une subvention", "Un oligopole"],
+        "precision": "La pollution est une externalité négative : l’État peut la taxer."
+      },
+      "en": {
+        "question": "What is the uncompensated effect of an activity on third parties called?",
+        "reponse": "An externality",
+        "fausses": ["A subsidy", "An oligopoly"],
+        "precision": "Pollution is a negative one; the state can tax it."
+      },
+      "cs": {
+        "question": "Jak se říká dopadu činnosti na třetí osoby bez finanční náhrady?",
+        "reponse": "Externalita",
+        "fausses": ["Dotace", "Oligopol"],
+        "precision": "Znečištění je negativní; stát ho může zdanit."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle est la différence entre déficit public et dette publique ?",
+        "reponse": "Le déficit porte sur un an, la dette est le total accumulé",
+        "fausses": ["Aucune, ce sont des synonymes", "La dette porte sur un an, le déficit est le total"],
+        "precision": "Un déficit chaque année fait grossir la dette."
+      },
+      "en": {
+        "question": "What is the difference between the public deficit and public debt?",
+        "reponse": "The deficit covers one year, debt is the accumulated total",
+        "fausses": ["None, they are synonyms", "Debt covers one year, the deficit is the total"],
+        "precision": "Yearly deficits make the debt grow."
+      },
+      "cs": {
+        "question": "Jaký je rozdíl mezi veřejným deficitem a veřejným dluhem?",
+        "reponse": "Deficit je za rok, dluh je nahromaděný součet",
+        "fausses": ["Žádný, jsou to synonyma", "Dluh je za rok, deficit je celkový součet"],
+        "precision": "Každoroční deficity dluh zvyšují."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que fait l’État quand il augmente ses dépenses pour relancer l’activité ?",
+        "reponse": "Une politique budgétaire de relance",
+        "fausses": ["Une politique monétaire", "Une politique de rigueur"],
+        "precision": "Budgétaire : l’État. Monétaire : la banque centrale."
+      },
+      "en": {
+        "question": "What is it called when the state raises spending to boost the economy?",
+        "reponse": "An expansionary fiscal policy",
+        "fausses": ["Monetary policy", "Austerity"],
+        "precision": "Fiscal is the government; monetary is the central bank."
+      },
+      "cs": {
+        "question": "Jak se říká tomu, když stát zvýší výdaje, aby oživil ekonomiku?",
+        "reponse": "Expanzivní fiskální politika",
+        "fausses": ["Měnová politika", "Úsporná politika"],
+        "precision": "Fiskální vede vláda, měnovou centrální banka."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle vente porte sur un logement qui n’est pas encore construit ?",
+        "reponse": "La VEFA",
+        "fausses": ["Le viager", "La licitation"],
+        "precision": "Vente en l’état futur d’achèvement, ou « achat sur plan ». L’acheteur paie au fil du chantier."
+      },
+      "en": {
+        "question": "What is the French term for buying a home before it is built?",
+        "reponse": "VEFA",
+        "fausses": ["Viager", "Licitation"],
+        "precision": "An off-plan sale, paid in stages as work progresses."
+      },
+      "cs": {
+        "question": "Jak se ve Francii nazývá koupě bytu, který ještě není postaven?",
+        "reponse": "VEFA",
+        "fausses": ["Viager", "Licitation"],
+        "precision": "Koupě „podle plánu“, platí se postupně podle stavby."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans un viager, que verse l’acheteur au vendeur jusqu’à son décès ?",
+        "reponse": "Une rente",
+        "fausses": ["Un loyer", "Une taxe"],
+        "precision": "S’y ajoute souvent un capital de départ, le « bouquet »."
+      },
+      "en": {
+        "question": "In a French “viager” sale, what does the buyer pay the seller for life?",
+        "reponse": "An annuity",
+        "fausses": ["Rent", "A tax"],
+        "precision": "Often with a lump sum up front, the “bouquet”."
+      },
+      "cs": {
+        "question": "Co platí kupující prodávajícímu doživotně při francouzském prodeji „viager“?",
+        "reponse": "Rentu",
+        "fausses": ["Nájem", "Daň"],
+        "precision": "Často i s počáteční částkou zvanou „bouquet“."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel document local dit ce qu’on peut construire sur un terrain ?",
+        "reponse": "Le plan local d’urbanisme (PLU)",
+        "fausses": ["Le cadastre", "Le DPE"],
+        "precision": "Il se consulte en mairie ou en ligne."
+      },
+      "en": {
+        "question": "Which local document says what may be built on a plot in France?",
+        "reponse": "The local development plan (PLU)",
+        "fausses": ["The land register map", "The energy certificate"],
+        "precision": "It can be read at the town hall or online."
+      },
+      "cs": {
+        "question": "Který místní dokument ve Francii určuje, co se smí na pozemku stavět?",
+        "reponse": "Místní územní plán (PLU)",
+        "fausses": ["Katastr", "Energetický průkaz"],
+        "precision": "Lze do něj nahlédnout na radnici nebo online."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle est la méthode la plus courante pour estimer un appartement ?",
+        "reponse": "Comparer avec des ventes récentes de biens similaires",
+        "fausses": ["Demander son prix au voisin", "Doubler le prix d’achat"],
+        "precision": "La base publique DVF recense les ventes passées en France."
+      },
+      "en": {
+        "question": "What is the most common way to value a flat?",
+        "reponse": "Compare it with recent sales of similar homes",
+        "fausses": ["Ask the neighbour’s price", "Double the purchase price"],
+        "precision": "France’s public DVF database lists past sales."
+      },
+      "cs": {
+        "question": "Jak se nejčastěji odhaduje cena bytu?",
+        "reponse": "Porovnat s nedávnými prodeji podobných bytů",
+        "fausses": ["Zeptat se souseda", "Zdvojnásobit kupní cenu"],
+        "precision": "Francouzská veřejná databáze DVF eviduje minulé prodeje."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Charges fixes de 30 000 € et taux de marge sur coût variable de 40 % : quel est le seuil de rentabilité ?",
+        "reponse": "75 000 €",
+        "fausses": ["42 000 €", "12 000 €"],
+        "precision": "30 000 ÷ 0,40. Au-delà, l’entreprise fait un bénéfice."
+      },
+      "en": {
+        "question": "Fixed costs are €30,000 and the contribution margin is 40%. What is the break-even turnover?",
+        "reponse": "€75,000",
+        "fausses": ["€42,000", "€12,000"],
+        "precision": "30,000 ÷ 0.40. Above that, the firm makes a profit."
+      },
+      "cs": {
+        "question": "Fixní náklady jsou 30 000 € a krycí příspěvek 40 %. Jaký obrat je bodem zvratu?",
+        "reponse": "75 000 €",
+        "fausses": ["42 000 €", "12 000 €"],
+        "precision": "30 000 ÷ 0,40. Nad touto hranicí firma vydělává."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment calcule-t-on le fonds de roulement net global ?",
+        "reponse": "Ressources stables − emplois stables",
+        "fausses": ["Stocks + créances − dettes", "Produits − charges"],
+        "precision": "La deuxième formule est celle du BFR."
+      },
+      "en": {
+        "question": "How is net working capital (FRNG) calculated in France?",
+        "reponse": "Long-term funding − long-term assets",
+        "fausses": ["Stock + receivables − payables", "Income − expenses"],
+        "precision": "Stock + receivables − payables gives the working capital requirement."
+      },
+      "cs": {
+        "question": "Jak se ve Francii počítá čistý pracovní kapitál (FRNG)?",
+        "reponse": "Dlouhodobé zdroje − dlouhodobý majetek",
+        "fausses": ["Zásoby + pohledávky − závazky", "Výnosy − náklady"],
+        "precision": "Zásoby + pohledávky − závazky je potřeba pracovního kapitálu."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Que fait un effet de levier financier positif ?",
+        "reponse": "L’emprunt augmente la rentabilité des fonds propres",
+        "fausses": ["L’emprunt supprime le risque", "L’impôt disparaît"],
+        "precision": "Il faut que l’investissement rapporte plus que le coût du crédit. C’est l’idée de l’achat locatif à crédit."
+      },
+      "en": {
+        "question": "What does positive financial leverage do?",
+        "reponse": "Borrowing raises the return on equity",
+        "fausses": ["Borrowing removes risk", "Tax disappears"],
+        "precision": "The investment must earn more than the loan costs."
+      },
+      "cs": {
+        "question": "Co způsobuje kladný efekt finanční páky?",
+        "reponse": "Úvěr zvyšuje výnosnost vlastního kapitálu",
+        "fausses": ["Úvěr odstraňuje riziko", "Zmizí daň"],
+        "precision": "Investice musí vynášet víc, než stojí úvěr."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelles sont les trois conditions de validité d’un contrat (article 1128 du Code civil) ?",
+        "reponse": "Consentement, capacité, contenu licite et certain",
+        "fausses": ["Écrit, signature, tampon", "Offre, prix, témoin"],
+        "precision": "Il en manque une ? Le contrat peut être annulé."
+      },
+      "en": {
+        "question": "What are the three conditions for a valid contract in French law?",
+        "reponse": "Consent, capacity, lawful and certain content",
+        "fausses": ["Writing, signature, stamp", "Offer, price, witness"],
+        "precision": "If one is missing, the contract can be void."
+      },
+      "cs": {
+        "question": "Jaké jsou tři podmínky platnosti smlouvy ve francouzském právu?",
+        "reponse": "Souhlas, způsobilost, dovolený a určitý obsah",
+        "fausses": ["Písemná forma, podpis, razítko", "Nabídka, cena, svědek"],
+        "precision": "Chybí-li některá, může být smlouva neplatná."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Lequel de ces cas est un vice du consentement ?",
+        "reponse": "Le dol",
+        "fausses": ["Le retard de paiement", "La hausse des prix"],
+        "precision": "Erreur, dol, violence. Cacher un grave défaut du logement peut être un dol."
+      },
+      "en": {
+        "question": "Which of these is a defect of consent in contract law?",
+        "reponse": "Fraudulent deception",
+        "fausses": ["Late payment", "A price rise"],
+        "precision": "With error and duress. Hiding a serious defect can qualify."
+      },
+      "cs": {
+        "question": "Co z toho je vadou souhlasu ve smluvním právu?",
+        "reponse": "Podvod",
+        "fausses": ["Opožděná platba", "Růst cen"],
+        "precision": "Spolu s omylem a donucením. Může jím být zatajení vážné vady bytu."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "À partir de combien de salariés une entreprise doit-elle mettre en place un CSE ?",
+        "reponse": "11",
+        "fausses": ["50", "250"],
+        "precision": "Si cet effectif est atteint pendant 12 mois consécutifs. Ses missions s’élargissent à 50 salariés."
+      },
+      "en": {
+        "question": "From how many employees must a French company set up a staff committee (CSE)?",
+        "reponse": "11",
+        "fausses": ["50", "250"],
+        "precision": "If reached for 12 months in a row; it gains powers at 50."
+      },
+      "cs": {
+        "question": "Od kolika zaměstnanců musí mít francouzská firma podnikový výbor (CSE)?",
+        "reponse": "11",
+        "fausses": ["50", "250"],
+        "precision": "Při dosažení po 12 měsíců v řadě; od 50 má více pravomocí."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de temps dure la protection d’une marque déposée à l’INPI ?",
+        "reponse": "10 ans, renouvelables",
+        "fausses": ["20 ans, non renouvelables", "Toute la vie du créateur"],
+        "precision": "Un brevet, lui, protège au maximum 20 ans."
+      },
+      "en": {
+        "question": "How long does a trademark registered with INPI last in France?",
+        "reponse": "10 years, renewable",
+        "fausses": ["20 years, not renewable", "The creator’s lifetime"],
+        "precision": "A patent lasts up to 20 years."
+      },
+      "cs": {
+        "question": "Jak dlouho platí ochranná známka zapsaná u francouzského INPI?",
+        "reponse": "10 let, lze obnovit",
+        "fausses": ["20 let, nelze obnovit", "Po celý život tvůrce"],
+        "precision": "Patent platí nejvýše 20 let."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel taux normal d’impôt sur les sociétés s’applique en France en 2026 ?",
+        "reponse": "25 %",
+        "fausses": ["20 %", "33 %"],
+        "precision": "Les PME peuvent avoir 15 % sur une première tranche de bénéfice."
+      },
+      "en": {
+        "question": "What is the standard corporation tax rate in France in 2026?",
+        "reponse": "25%",
+        "fausses": ["20%", "33%"],
+        "precision": "Small firms may pay 15% on a first slice of profit."
+      },
+      "cs": {
+        "question": "Jaká je v roce 2026 běžná sazba daně z příjmů firem ve Francii?",
+        "reponse": "25 %",
+        "fausses": ["20 %", "33 %"],
+        "precision": "Malé firmy mohou platit 15 % z první části zisku."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle est la cible d’inflation de la Banque centrale européenne à moyen terme ?",
+        "reponse": "2 %",
+        "fausses": ["0 %", "5 %"],
+        "precision": "Pour freiner l’inflation, elle peut relever ses taux."
+      },
+      "en": {
+        "question": "What is the European Central Bank’s medium-term inflation target?",
+        "reponse": "2%",
+        "fausses": ["0%", "5%"],
+        "precision": "To curb inflation it can raise rates."
+      },
+      "cs": {
+        "question": "Jaký je střednědobý inflační cíl Evropské centrální banky?",
+        "reponse": "2 %",
+        "fausses": ["0 %", "5 %"],
+        "precision": "Ke zkrocení inflace může zvýšit sazby."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle décision de copropriété se vote à la majorité des voix de tous les copropriétaires, absents compris ?",
+        "reponse": "La désignation du syndic (article 25)",
+        "fausses": ["L’approbation des comptes (article 24)", "Le choix de la date de réunion"],
+        "precision": "L’article 24 ne compte que les voix exprimées."
+      },
+      "en": {
+        "question": "In a French co-owned building, which decision needs a majority of all owners, absent ones included?",
+        "reponse": "Appointing the managing agent (article 25)",
+        "fausses": ["Approving the accounts (article 24)", "Choosing the meeting date"],
+        "precision": "Article 24 counts only votes cast."
+      },
+      "cs": {
+        "question": "O čem se ve francouzském domě hlasuje většinou všech vlastníků včetně nepřítomných?",
+        "reponse": "O volbě správce (článek 25)",
+        "fausses": ["O schválení účtů (článek 24)", "O datu schůze"],
+        "precision": "Článek 24 počítá jen odevzdané hlasy."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle est la durée maximale du mandat d’un syndic ?",
+        "reponse": "3 ans",
+        "fausses": ["1 an", "10 ans"],
+        "precision": "Il est renouvelable par un vote en assemblée générale."
+      },
+      "en": {
+        "question": "What is the maximum term of a French syndic’s mandate?",
+        "reponse": "3 years",
+        "fausses": ["1 year", "10 years"],
+        "precision": "It can be renewed by a vote of the owners."
+      },
+      "cs": {
+        "question": "Jaké je nejdelší funkční období francouzského správce domu?",
+        "reponse": "3 roky",
+        "fausses": ["1 rok", "10 let"],
+        "precision": "Shromáždění vlastníků ho může prodloužit."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle est la durée maximale habituelle d’un crédit immobilier selon le HCSF en 2026 ?",
+        "reponse": "25 ans",
+        "fausses": ["15 ans", "35 ans"],
+        "precision": "Elle peut atteindre 27 ans dans certains cas, comme le neuf."
+      },
+      "en": {
+        "question": "What is the usual maximum length of a French home loan under HCSF rules in 2026?",
+        "reponse": "25 years",
+        "fausses": ["15 years", "35 years"],
+        "precision": "Up to 27 years in some cases, such as new builds."
+      },
+      "cs": {
+        "question": "Jaká je v roce 2026 obvyklá nejdelší doba hypotéky podle francouzského HCSF?",
+        "reponse": "25 let",
+        "fausses": ["15 let", "35 let"],
+        "precision": "V některých případech, například u novostaveb, až 27 let."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a le droit d’utiliser un bien et d’en toucher les loyers sans en être pleinement propriétaire ?",
+        "reponse": "L’usufruitier",
+        "fausses": ["Le nu-propriétaire", "Le créancier"],
+        "precision": "Usufruit + nue-propriété = pleine propriété. Très courant dans les successions."
+      },
+      "en": {
+        "question": "Who may use a property and collect its rent without owning it outright?",
+        "reponse": "The usufructuary",
+        "fausses": ["The bare owner", "The creditor"],
+        "precision": "Usufruct + bare ownership = full ownership. Common in inheritance."
+      },
+      "cs": {
+        "question": "Kdo smí nemovitost užívat a pobírat nájem, aniž je plným vlastníkem?",
+        "reponse": "Uživatel (usufruktuář)",
+        "fausses": ["Holý vlastník", "Věřitel"],
+        "precision": "Užívání + holé vlastnictví = plné vlastnictví. Časté v dědictví."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Pourquoi crée-t-on souvent une SCI ?",
+        "reponse": "Pour posséder et gérer un bien immobilier à plusieurs",
+        "fausses": ["Pour vendre des meubles", "Pour devenir notaire"],
+        "precision": "Société civile immobilière. Chaque associé détient des parts."
+      },
+      "en": {
+        "question": "Why do people often set up a French SCI?",
+        "reponse": "To own and manage property together",
+        "fausses": ["To sell furniture", "To become a notaire"],
+        "precision": "It is a property-holding company; each partner owns shares."
+      },
+      "cs": {
+        "question": "Proč se ve Francii často zakládá SCI?",
+        "reponse": "Ke společnému vlastnictví a správě nemovitosti",
+        "fausses": ["K prodeji nábytku", "Aby se člověk stal notářem"],
+        "precision": "Je to realitní společnost; každý společník má podíl."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel diagnostic concerne les logements construits avant 1949 ?",
+        "reponse": "Le plomb",
+        "fausses": ["L’amiante", "La fibre optique"],
+        "precision": "L’amiante concerne les permis de construire d’avant juillet 1997."
+      },
+      "en": {
+        "question": "Which survey is required for French homes built before 1949?",
+        "reponse": "Lead",
+        "fausses": ["Asbestos", "Fibre broadband"],
+        "precision": "Asbestos applies to building permits before July 1997."
+      },
+      "cs": {
+        "question": "Která kontrola se ve Francii týká bytů postavených před rokem 1949?",
+        "reponse": "Olovo",
+        "fausses": ["Azbest", "Optické vlákno"],
+        "precision": "Azbest se týká stavebních povolení před červencem 1997."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle garantie permet à la banque de faire vendre le logement si le prêt n’est pas remboursé ?",
+        "reponse": "L’hypothèque",
+        "fausses": ["La garantie décennale", "Le mandat"],
+        "precision": "La décennale, elle, couvre les gros défauts de construction pendant 10 ans."
+      },
+      "en": {
+        "question": "Which security lets a bank have the home sold if the loan is not repaid?",
+        "reponse": "The mortgage charge",
+        "fausses": ["The ten-year building warranty", "The mandate"],
+        "precision": "The ten-year warranty covers major building defects."
+      },
+      "cs": {
+        "question": "Která záruka umožňuje bance prodat byt, když se úvěr nesplácí?",
+        "reponse": "Zástavní právo",
+        "fausses": ["Desetiletá záruka na stavbu", "Pověření"],
+        "precision": "Desetiletá záruka kryje vážné stavební vady."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment appelle-t-on un style de direction où le manager décide avec son équipe ?",
+        "reponse": "Participatif",
+        "fausses": ["Autoritaire", "Paternaliste"],
+        "precision": "C’est l’un des quatre styles de Rensis Likert."
+      },
+      "en": {
+        "question": "What is a management style where the manager decides with the team called?",
+        "reponse": "Participative",
+        "fausses": ["Authoritarian", "Paternalistic"],
+        "precision": "One of Rensis Likert’s four styles."
+      },
+      "cs": {
+        "question": "Jak se říká stylu řízení, kdy manažer rozhoduje společně s týmem?",
+        "reponse": "Participativní",
+        "fausses": ["Autoritářský", "Paternalistický"],
+        "precision": "Jeden ze čtyř stylů podle Rensise Likerta."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Au bac STMG, quel est le coefficient de l’épreuve écrite de droit et économie ?",
+        "reponse": "16",
+        "fausses": ["8", "4"],
+        "precision": "L’écrit dure 4 heures. Management, sciences de gestion et numérique : même coefficient."
+      },
+      "en": {
+        "question": "What weighting does the written law and economics exam carry in the French STMG bac?",
+        "reponse": "16",
+        "fausses": ["8", "4"],
+        "precision": "It lasts 4 hours. The management exam has the same weighting."
+      },
+      "cs": {
+        "question": "Jaký koeficient má písemná zkouška z práva a ekonomie u francouzské maturity STMG?",
+        "reponse": "16",
+        "fausses": ["8", "4"],
+        "precision": "Trvá 4 hodiny. Zkouška z managementu má stejný koeficient."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Une agence réalise 20 des 200 ventes de sa ville. Quelle est sa part de marché ?",
+        "reponse": "10 %",
+        "fausses": ["20 %", "5 %"],
+        "precision": "20 ÷ 200 = 0,10."
+      },
+      "en": {
+        "question": "An agency makes 20 of the 200 sales in its town. What is its market share?",
+        "reponse": "10%",
+        "fausses": ["20%", "5%"],
+        "precision": "20 ÷ 200 = 0.10."
+      },
+      "cs": {
+        "question": "Agentura uskuteční 20 z 200 prodejů ve městě. Jaký má podíl na trhu?",
+        "reponse": "10 %",
+        "fausses": ["20 %", "5 %"],
+        "precision": "20 ÷ 200 = 0,10."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Découper un marché en groupes de clients aux besoins proches, c’est…",
+        "reponse": "La segmentation",
+        "fausses": ["La fidélisation", "La normalisation"],
+        "precision": "Exemple : étudiants, primo-accédants, investisseurs."
+      },
+      "en": {
+        "question": "Splitting a market into groups of customers with similar needs is called…",
+        "reponse": "Segmentation",
+        "fausses": ["Loyalty building", "Standardisation"],
+        "precision": "For instance: students, first-time buyers, investors."
+      },
+      "cs": {
+        "question": "Rozdělení trhu na skupiny zákazníků s podobnými potřebami se nazývá…",
+        "reponse": "Segmentace",
+        "fausses": ["Budování věrnosti", "Standardizace"],
+        "precision": "Například studenti, kupující prvního bytu, investoři."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Un bien acheté 180 000 € est revendu 225 000 €. Quel est le taux de plus-value brute ?",
+        "reponse": "25 %",
+        "fausses": ["20 %", "45 %"],
+        "precision": "45 000 ÷ 180 000. On divise toujours par la valeur de départ."
+      },
+      "en": {
+        "question": "A home bought for €180,000 is sold for €225,000. What is the gross gain in percent?",
+        "reponse": "25%",
+        "fausses": ["20%", "45%"],
+        "precision": "45,000 ÷ 180,000. Always divide by the starting value."
+      },
+      "cs": {
+        "question": "Byt koupený za 180 000 € se prodá za 225 000 €. Jaký je hrubý zisk v procentech?",
+        "reponse": "25 %",
+        "fausses": ["20 %", "45 %"],
+        "precision": "45 000 ÷ 180 000. Vždy se dělí výchozí hodnotou."
+      }
+    }
+  ]
+}
