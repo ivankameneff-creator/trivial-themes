@@ -22,7 +22,9 @@ for (const id of ids) {
   const theme = lire(`data/themes/${id}.json`);
   for (const l of langues) if (!theme.nom?.[l]) erreurs.push(`${id} : nom manquant en ${l}`);
   if (!/^#[0-9a-f]{6}$/i.test(theme.couleur)) erreurs.push(`${id} : couleur invalide`);
-  if (!existsSync(new URL(theme.image, racine))) erreurs.push(`${id} : image introuvable (${theme.image})`);
+  for (const champ of ['image', 'icone']) {
+    if (!theme[champ] || !existsSync(new URL(theme[champ], racine))) erreurs.push(`${id} : ${champ} introuvable (${theme[champ]})`);
+  }
   theme.questions.forEach((q, i) => {
     const ou = `${id}, question ${i + 1}`;
     if (![1, 2, 3].includes(q.niveau)) erreurs.push(`${ou} : le niveau doit être 1, 2 ou 3`);

@@ -1,32 +1,100 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8">
+<html lang="fr">
+<head>
+<meta charset="utf-8">
 <title>Questions à piocher</title>
-<meta name="claude:search" content="Jeu de questions de culture générale en français, anglais ou tchèque (French, English, Czech / česky), à jouer en équipes ou avec un plateau de type Trivial Pursuit. On choisit un thème (campagne, films, République tchèque, Noël, LFI), on pioche une carte illustrée, on révèle la réponse et on attribue le point. Niveaux, propositions, scores et ajout de questions. Quiz, trivia, jeu de soirée.">
+<meta name="claude:search" content="Jeu de questions de culture générale en français, anglais ou tchèque (French, English, Czech / česky), en équipes ou avec un plateau de type Trivial Pursuit. Un grand camembert coloré : on choisit un thème pour chaque part, on lance l'aiguille ou on touche une part, puis on répond. Chaque équipe remplit son mini-camembert. Quiz, trivia, roue, jeu de soirée.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header><h1 data-i="h1">Questions à piocher</h1>
-<label><span data-i="lvl">Niveau</span> <select id="lv"><option value="0" data-i="l0">Tous</option><option value="1" data-i="l1">Facile</option><option value="2" data-i="l2">Moyen</option><option value="3" data-i="l3">Difficile</option></select></label>
-<div id="lg" role="group" aria-label="Langue / Language / Jazyk"></div></header>
+<header>
+  <h1 data-i="h1">Questions à piocher</h1>
+  <div class="reglages">
+    <label><span data-i="lvl">Niveau</span>
+      <select id="lv">
+        <option value="0" data-i="l0">Tous</option>
+        <option value="1" data-i="l1">Facile</option>
+        <option value="2" data-i="l2">Moyen</option>
+        <option value="3" data-i="l3">Difficile</option>
+      </select>
+    </label>
+    <div id="lg" role="group" aria-label="Langue / Language / Jazyk"></div>
+  </div>
+</header>
+
 <main>
-<div id="th" role="group" aria-label="Thème"></div>
-<div class="play">
-<section class="card" aria-live="polite"><img id="art" alt=""><div class="in">
-<div id="meta"></div><p class="q" id="q"></p><ul id="opt" hidden></ul><div id="ans" hidden></div>
-<div id="ask" class="row"><button class="main" id="show" data-i="show">Voir la réponse</button><button class="sec" id="hint" data-i="hint">3 propositions</button><button class="sec" id="skip" data-i="skip">Passer</button></div>
-<div id="who" hidden><p data-i="who">Qui a trouvé ?</p><div class="row" id="wb"></div></div>
-</div></section>
-<aside class="sc"><h2 data-i="sc">Scores</h2><p data-i="goal">Pour gagner : 3 bonnes réponses dans chaque thème.</p>
-<div id="win" role="status" hidden></div><div id="tms"></div>
-<div class="row"><button id="add" data-i="add">Ajouter une équipe</button><button id="undo" data-i="undo">Annuler le point</button><button id="reset" data-i="reset">Nouvelle partie</button></div></aside>
-</div>
-<section class="own"><h2 data-i="own">Ajoutez vos questions</h2><p data-i="ownp">Reprenez un thème existant ou écrivez-en un nouveau : il apparaîtra en haut avec les autres. Elles s’affichent telles que vous les écrivez, dans toutes les langues. Tout reste enregistré dans ce navigateur.</p>
-<form id="f"><label><span data-i="fth">Thème</span><input id="ft" list="dl" required maxlength="30" autocomplete="off"></label><datalist id="dl"></datalist>
-<label><span data-i="fan">Réponse</span><input id="fa" required maxlength="120" autocomplete="off"></label>
-<label class="wide"><span data-i="fqu">Question</span><input id="fq" required maxlength="240" autocomplete="off"></label><button data-i="fgo">Ajouter la question</button></form><ul id="mine"></ul></section>
+  <section id="scene">
+    <div id="roue">
+      <svg viewBox="0 0 360 374" role="group" aria-labelledby="aide">
+        <circle cx="180" cy="192" r="178" fill="#cfae6e"/>
+        <circle cx="180" cy="180" r="178" fill="#f7e8c4"/>
+        <circle cx="180" cy="180" r="171" fill="none" stroke="#e6cf9c" stroke-width="3" stroke-dasharray="26 11 7 15"/>
+        <g id="parts"></g>
+        <g id="aiguille"><path d="M180 98l13 68a13 13 0 0 1-26 0z" fill="#fff"/><path d="M180 98l13 68a13 13 0 0 1-13 13z" fill="#d9d9de"/></g>
+        <circle id="moyeu" cx="180" cy="180" r="25" fill="#15161a" stroke="#fff" stroke-width="5"/>
+      </svg>
+      <button id="lancer" class="principal" data-i="spin">Lancer l’aiguille</button>
+      <p id="aide" data-i="spinHelp">Ou touchez une part pour choisir son thème.</p>
+    </div>
+
+    <article id="carte" tabindex="-1" aria-live="polite" hidden>
+      <img id="art" alt="">
+      <div class="corps">
+        <div id="meta"></div>
+        <h2 id="q"></h2>
+        <ul id="opt" hidden></ul>
+        <div id="ans" hidden></div>
+        <div id="ask" class="rangee">
+          <button id="show" class="principal" data-i="show">Voir la réponse</button>
+          <button id="hint" data-i="hint">3 propositions</button>
+          <button id="skip" data-i="skip">Passer</button>
+        </div>
+        <div id="who" hidden>
+          <p data-i="who">Qui a trouvé ?</p>
+          <div class="rangee" id="wb"></div>
+        </div>
+        <button id="retour" data-i="back">Retour au camembert</button>
+      </div>
+    </article>
+  </section>
+
+  <aside>
+    <section class="panneau">
+      <h2 data-i="sc">Scores</h2>
+      <p data-i="goal">Pour gagner, remplissez votre camembert : 3 bonnes réponses par thème.</p>
+      <div id="win" role="status" hidden></div>
+      <div id="tms"></div>
+      <div class="rangee">
+        <button id="add" data-i="add">Ajouter une équipe</button>
+        <button id="undo" data-i="undo">Annuler le point</button>
+        <button id="reset" data-i="reset">Nouvelle partie</button>
+      </div>
+    </section>
+
+    <section class="panneau" id="composer">
+      <h2 data-i="compose">Composez le camembert</h2>
+      <p data-i="composeHelp">Choisissez un thème pour chaque part.</p>
+      <div id="choix"></div>
+      <button id="plus" data-i="addPart">Ajouter une part</button>
+    </section>
+  </aside>
+
+  <section class="panneau perso">
+    <h2 data-i="own">Ajoutez vos questions</h2>
+    <p data-i="ownp"></p>
+    <form id="f">
+      <label><span data-i="fth">Thème</span><input id="ft" list="dl" required maxlength="30" autocomplete="off"></label>
+      <datalist id="dl"></datalist>
+      <label><span data-i="fan">Réponse</span><input id="fa" required maxlength="120" autocomplete="off"></label>
+      <label class="large"><span data-i="fqu">Question</span><input id="fq" required maxlength="240" autocomplete="off"></label>
+      <button class="principal" data-i="fgo">Ajouter la question</button>
+    </form>
+    <ul id="mine"></ul>
+  </section>
 </main>
+<div id="confettis" aria-hidden="true"></div>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>

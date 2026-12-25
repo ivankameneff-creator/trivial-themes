@@ -4,8 +4,9 @@
     "en": "Czech Republic",
     "cs": "Česko"
   },
-  "couleur": "#17509a",
+  "couleur": "#1d5fd0",
   "image": "images/republique-tcheque.svg",
+  "icone": "images/icones/republique-tcheque.svg",
   "questions": [
     {
       "niveau": 1,

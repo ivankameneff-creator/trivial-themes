@@ -4,8 +4,9 @@
     "en": "Christmas",
     "cs": "Vánoce"
   },
-  "couleur": "#8f5310",
+  "couleur": "#b45309",
   "image": "images/noel.svg",
+  "icone": "images/icones/noel.svg",
   "questions": [
     {
       "niveau": 1,

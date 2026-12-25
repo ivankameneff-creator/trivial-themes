@@ -4,8 +4,9 @@
     "en": "LFI",
     "cs": "LFI"
   },
-  "couleur": "#6b3fa0",
+  "couleur": "#7a3fd0",
   "image": "images/lfi.svg",
+  "icone": "images/icones/lfi.svg",
   "questions": [
     {
       "niveau": 1,

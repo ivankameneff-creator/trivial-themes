@@ -1,74 +1,137 @@
 /* --t : couleur du thème affiché, changée par js/app.js */
-:root{color-scheme:light dark;--t:#2c7a3f;--card:light-dark(#fff,#1b1d22);--ink:light-dark(#17191d,#f4f2ec);--soft:light-dark(#eef0ea,#2b2e35);--mut:light-dark(#565b63,#b9bcc4);--or:#ffd23f}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--t);color:#fff;font:500 16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;transition:background .3s}
-main,header,footer{max-width:1080px;margin:auto;padding:0 16px}
-h1,h2,.q{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
-button,input,select{font:inherit;min-height:44px;border-radius:12px;border:0;padding:8px 14px}
-button{font-weight:800;cursor:pointer}
-:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root {
+  color-scheme: light dark;
+  --t: #1a7f45;
+  --fond: light-dark(#fff, #121317);
+  --texte: light-dark(#15161a, #f5f5f7);
+  --discret: light-dark(#5a5d66, #b4b7c0);
+  --panneau: light-dark(#f3f3f0, #1e2026);
+  --bouton: light-dark(#e4e4df, #31343d);
+  --champ: light-dark(#fff, #2a2d35);
+  --rebond: cubic-bezier(.3, 1.6, .5, 1);
+}
+:root[data-theme=light] { color-scheme: light }
+:root[data-theme=dark] { color-scheme: dark }
 
-/* En-tête, langue et thèmes */
-header{padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
-h1{font-size:clamp(28px,5vw,42px)}
-#lv{background:#0004;color:#fff}
-#lv option{color:#111;background:#fff}
-#lg{display:flex;background:#0004;border-radius:12px}
-#lg button{background:none;color:#fff}
-#lg button[aria-pressed=true]{background:#fff;color:#17191d}
-#th{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px}
-#th button{background:#0004;color:#fff}
-#th button[aria-pressed=true]{background:#fff;color:#17191d}
+* { box-sizing: border-box; min-width: 0 }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 500 16px/1.5 Figtree, system-ui, sans-serif;
+  overflow-x: clip;
+  transition: background-color .45s;
+}
+/* Quand une question est affichée, toute la page prend la couleur du thème. */
+body.question { background: var(--t) }
+body.question header { color: #fff }
+body.question .panneau { background: light-dark(#fff, #1e2026) }
+
+header, main { max-width: 1140px; margin: auto; padding-inline: 16px }
+h1, h2 { font-weight: 900; line-height: 1.1; letter-spacing: -.02em; margin: 0; text-wrap: balance }
+h2 { font-size: 23px }
+p { margin: 0 }
+button, input, select { font: inherit; min-height: 44px; border: 0; border-radius: 14px; padding: 8px 16px; color: inherit }
+button { font-weight: 700; cursor: pointer; background: var(--bouton); transition: transform .15s }
+button:active { transform: scale(.96) }
+.principal { background: var(--texte); color: var(--fond) }
+:focus-visible { outline: 3px solid #ffb800; outline-offset: 2px }
+.rangee { display: flex; flex-wrap: wrap; gap: 8px }
+.rangee button { flex: 1 1 auto }
+
+/* En-tête */
+header { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; padding-block: 18px }
+h1 { font-size: clamp(30px, 5vw, 44px) }
+.reglages { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center }
+.reglages select, #lg { background: var(--panneau); color: var(--texte); border-radius: 14px }
+#lg { display: flex }
+#lg button { background: none; padding-inline: 13px }
+#lg button[aria-pressed=true] { background: var(--texte); color: var(--fond) }
+
+/* Mise en page */
+main { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; padding-bottom: 40px }
+aside { display: grid; gap: 20px }
+.panneau { background: var(--panneau); border-radius: 26px; padding: 20px; transition: background-color .45s }
+.panneau > p { color: var(--discret); margin: 4px 0 14px }
+.perso { grid-column: 1 / -1 }
+@media (max-width: 760px) {
+  main { grid-template-columns: minmax(0, 1fr) }
+  aside { grid-row: auto }
+}
+
+/* Camembert */
+#roue { text-align: center }
+#roue svg { display: block; width: min(100%, 540px); margin: 0 auto 16px; overflow: visible }
+.part { cursor: pointer; outline: none; transition: transform .35s var(--rebond) }
+.part path { stroke: #f7e8c4; stroke-width: 5; stroke-linejoin: round }
+.part text { fill: #fff; font: 700 14px/1 Figtree, system-ui, sans-serif; text-anchor: middle; pointer-events: none }
+.part image { pointer-events: none }
+.part:hover, .part:focus-visible, .part.vive { transform: translate(var(--dx), var(--dy)) }
+.part:focus-visible path { stroke: #ffb800 }
+.entree .part { animation: part .5s var(--rebond) both; animation-delay: calc(var(--n) * 60ms); transform-origin: 180px 180px }
+#aiguille { transform-origin: 180px 180px; pointer-events: none; filter: drop-shadow(0 2px 2px #0005) }
+#moyeu { cursor: pointer }
+#lancer { font-size: 19px; min-height: 56px; padding-inline: 34px; border-radius: 28px }
+#lancer:disabled { opacity: .55; cursor: default }
+#aide { color: var(--discret); margin-top: 8px }
+@keyframes part { from { transform: scale(0) } }
 
 /* Carte de question */
-.play{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
-@media(max-width:760px){.play{grid-template-columns:minmax(0,1fr)}}
-.card{background:var(--card);color:var(--ink);border-radius:22px;overflow:hidden;box-shadow:0 10px 0 #0003}
-#art{display:block;width:100%;object-fit:cover;object-position:bottom;height:clamp(130px,24vw,230px)}
-.in{padding:18px 20px 22px}
-#meta{color:var(--mut);font-weight:700;font-size:14px}
-.q{font-size:clamp(23px,3.4vw,33px);line-height:1.18;margin:6px 0 16px}
-#opt{display:grid;gap:8px;list-style:none;padding:0;margin:0 0 14px}
-#opt li{background:var(--soft);border-radius:12px;padding:9px 14px;font-weight:700}
-#opt li.ok{background:var(--or);color:#17191d}
-#ans{background:var(--or);color:#17191d;border-radius:14px;padding:12px 16px;margin-bottom:14px}
-#ans b{font:400 26px/1.15 "Lilita One",Nunito,sans-serif;display:block}
-.row{display:flex;flex-wrap:wrap;gap:8px}
-.row button{flex:1 1 auto}
-.main{background:var(--t);color:#fff}
-.sec{background:var(--soft);color:var(--ink)}
-#who p{margin:0 0 8px;font-weight:800}
-[hidden]{display:none!important}
+#carte { background: light-dark(#fff, #1e2026); border-radius: 26px; overflow: hidden; outline: none }
+#carte.arrive { animation: carte .5s cubic-bezier(.2, .9, .3, 1) both }
+#art { display: block; width: 100%; height: clamp(130px, 22vw, 240px); object-fit: cover; object-position: bottom }
+.corps { padding: 20px }
+#meta { color: var(--discret); font-weight: 700; font-size: 15px }
+#q { font-size: clamp(25px, 3.4vw, 36px); margin: 6px 0 18px }
+#opt { display: grid; gap: 8px; list-style: none; padding: 0; margin: 0 0 14px }
+#opt li { background: var(--panneau); border-radius: 14px; padding: 10px 16px; font-weight: 700; transition: background-color .25s }
+#opt.arrive li { animation: monte .35s both; animation-delay: calc(var(--n) * 70ms) }
+#opt li.juste { background: var(--t); color: #fff }
+#ans { background: var(--t); color: #fff; border-radius: 18px; padding: 14px 18px; margin-bottom: 16px }
+#ans.arrive { animation: surgit .4s var(--rebond) both }
+#ans b { display: block; font-size: 28px; font-weight: 900; line-height: 1.15 }
+#who p { font-weight: 700; margin-bottom: 8px }
+#retour { background: none; color: var(--discret); margin-top: 10px; padding-inline: 0 }
+@keyframes carte { from { transform: translateY(40px) scale(.94); opacity: 0 } }
+@keyframes monte { from { transform: translateY(12px); opacity: 0 } }
+@keyframes surgit { from { transform: scale(.85); opacity: 0 } }
 
 /* Scores */
-.sc{background:#0003;border-radius:22px;padding:16px}
-.sc h2{font-size:24px}
-.sc p{margin:4px 0 12px;font-size:15px}
-.tm{background:var(--card);color:var(--ink);border-radius:14px;padding:10px 12px;margin-bottom:10px}
-.tm>div:first-child{display:flex;gap:6px;align-items:center}
-.tm input{flex:1;width:100%;background:none;color:inherit;font-weight:800;padding:0 4px;border-radius:8px}
-.tm strong{font:400 28px/1 "Lilita One",sans-serif}
-.tm .x{background:none;color:var(--mut);padding:0;width:44px}
-.pips{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;font-weight:700;color:var(--mut)}
-.pips span{display:flex;gap:3px;align-items:center}
-.pips i{width:13px;height:13px;border-radius:50%;border:2px solid var(--c)}
-.pips i.on{background:var(--c)}
-.sc .row button{background:#0004;color:#fff;font-size:15px}
-#win{background:var(--or);color:#17191d;border-radius:14px;padding:12px 16px;font-weight:800;margin-bottom:10px}
+.equipe { display: flex; gap: 12px; align-items: center; margin-bottom: 10px }
+.equipe svg { flex: none; width: 74px; height: 74px }
+.equipe .plein { transform-origin: 50px 50px; transform: scale(var(--a)) }
+.equipe .gagne { animation: remplit .8s .25s var(--rebond) both }
+.equipe input { flex: 1; width: 100%; background: var(--champ); font-weight: 700 }
+.equipe strong { font-size: 30px; font-weight: 900; min-width: 1.2em; text-align: center }
+.equipe button { background: none; color: var(--discret); padding: 0; width: 36px }
+#win { background: #ffd43b; color: #15161a; border-radius: 16px; padding: 12px 16px; font-weight: 700; margin-bottom: 14px }
+@keyframes remplit { from { transform: scale(var(--de)) } }
+
+/* Choix des thèmes, part par part */
+#choix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px }
+.ligne { display: flex; background: var(--c); color: #fff; border-radius: 14px; transition: background-color .3s }
+.ligne select { flex: 1; width: 100%; background: none; font-size: 15px; font-weight: 700; padding-inline: 10px 0; text-overflow: ellipsis }
+@media (max-width: 1000px) { #choix { grid-template-columns: minmax(0, 1fr) } .ligne select { font-size: 16px } }
+.ligne option { background: #fff; color: #15161a }
+.ligne button { background: none; padding: 0; width: 36px; flex: none }
 
 /* Questions du joueur */
-.own{padding-block:36px 48px}
-.own h2{font-size:28px}
-.own>p{margin:6px 0 14px;max-width:60ch}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-form label{font-weight:700;display:grid;gap:4px}
-form input{width:100%;background:var(--card);color:var(--ink)}
-form button{background:var(--or);color:#17191d;justify-self:start}
-.wide{grid-column:1/-1}
-@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
-#mine{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
-#mine li{background:#0003;border-radius:12px;padding:6px 6px 6px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between}
-#mine button{background:#0004;color:#fff}
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
+form label { display: grid; gap: 4px; font-weight: 700 }
+form input { width: 100%; background: var(--champ); font-weight: 500 }
+form button { justify-self: start }
+.large { grid-column: 1 / -1 }
+@media (max-width: 560px) { form { grid-template-columns: minmax(0, 1fr) } }
+#mine { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px }
+#mine li { display: flex; gap: 10px; align-items: center; justify-content: space-between }
+
+/* Confettis de victoire */
+#confettis { position: fixed; inset: 0; pointer-events: none; overflow: hidden }
+#confettis svg { position: absolute; top: -40px; width: 30px; animation: tombe var(--duree) linear both }
+@keyframes tombe { to { transform: translateY(110vh) rotate(var(--tour)) } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important }
+  #confettis { display: none }
+}

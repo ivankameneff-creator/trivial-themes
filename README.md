@@ -3,6 +3,9 @@
 Jeu de questions de culture générale à jouer en équipes, seul ou avec un plateau.
 Il existe en français, en anglais et en tchèque.
 
+On choisit un thème pour chaque part d'un camembert (de 2 à 8 parts), on lance l'aiguille ou on touche une part, puis on répond.
+Chaque équipe remplit son camembert : 3 bonnes réponses par thème.
+
 ## Organisation
 
 | Chemin | Contenu |
@@ -10,12 +13,14 @@ Il existe en français, en anglais et en tchèque.
 | `index.html` | la page |
 | `css/style.css` | l'apparence |
 | `js/app.js` | le jeu : pioche, scores, affichage |
+| `js/camembert.js` | le dessin des camemberts, l'aiguille et les confettis |
 | `js/donnees.js` | le chargement des fichiers de `data/` |
 | `js/etat.js` | la partie enregistrée dans le navigateur |
 | `data/themes.json` | la liste des thèmes, dans l'ordre d'affichage |
 | `data/themes/*.json` | les questions, un fichier par thème |
 | `data/interface.json` | les textes des boutons, par langue |
 | `images/*.svg` | l'illustration de chaque thème |
+| `images/icones/*.svg` | l'icône blanche de chaque part |
 | `scripts/verifier.mjs` | le contrôle des fichiers de questions |
 
 ## Lancer le site sur son ordinateur
@@ -57,9 +62,12 @@ node scripts/verifier.mjs
 
 ## Ajouter un thème
 
-1. Créez `data/themes/mon-theme.json` sur le modèle d'un thème existant, avec `nom`, `couleur`, `image` et `questions`.
+1. Créez `data/themes/mon-theme.json` sur le modèle d'un thème existant, avec `nom`, `couleur`, `image`, `icone` et `questions`.
 2. Ajoutez `"mon-theme"` dans `data/themes.json`.
 3. Mettez une illustration de 700 × 240 dans `images/`, ou utilisez `images/autre.svg`.
+4. Mettez une icône blanche de 48 × 48 dans `images/icones/`, ou utilisez `images/icones/autre.svg`.
+
+Prenez une couleur assez foncée : le texte des parts est blanc.
 
 Évitez de changer le nom français d'un thème : il sert à retrouver les points des parties déjà enregistrées.
 

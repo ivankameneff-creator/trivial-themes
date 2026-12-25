@@ -4,8 +4,9 @@
     "en": "Films",
     "cs": "Filmy"
   },
-  "couleur": "#b3202c",
+  "couleur": "#d62839",
   "image": "images/films.svg",
+  "icone": "images/icones/films.svg",
   "questions": [
     {
       "niveau": 1,

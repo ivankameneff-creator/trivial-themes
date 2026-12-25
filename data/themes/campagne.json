@@ -4,8 +4,9 @@
     "en": "Countryside",
     "cs": "Venkov"
   },
-  "couleur": "#2c7a3f",
+  "couleur": "#1a7f45",
   "image": "images/campagne.svg",
+  "icone": "images/icones/campagne.svg",
   "questions": [
     {
       "niveau": 1,

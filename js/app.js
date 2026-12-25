@@ -1,8 +1,11 @@
 import { chargerDonnees } from './donnees.js';
 import { etat, restaurer, enregistrer } from './etat.js';
+import { grandCamembert, petitCamembert, lancerAiguille, lancerConfettis, pause } from './camembert.js';
 
 const POINTS_PAR_THEME = 3;
 const EQUIPES_MAX = 6;
+const PARTS_MIN = 2;
+const PARTS_MAX = 8;
 const NIVEAUX = ['', 'l1', 'l2', 'l3'];
 const COULEURS_PERSO = ['#56621f', '#44505e', '#0d6f73', '#8a2560']; // thèmes créés par le joueur
 const CHAMPS = ['ft', 'fa', 'fq'];
@@ -11,6 +14,8 @@ const $ = (id) => document.getElementById(id);
 const echapper = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt()};`);
 
 let donnees;
+let aiguilleTourne = false;
+let dernierGain = null; // { equipe, theme } : point à animer au prochain affichage
 
 // --- Langue -------------------------------------------------------------
 
@@ -36,15 +41,29 @@ function changerLangue(langue) {
 // --- Thèmes et questions ------------------------------------------------
 
 function listeThemes() {
-  const liste = donnees.themes.map((t) => ({ id: t.nom.fr, couleur: t.couleur, image: t.image }));
+  const liste = donnees.themes.map((t) => ({ id: t.nom.fr, couleur: t.couleur, image: t.image, icone: t.icone }));
   let i = 0;
   for (const { t } of etat.own) {
     if (!liste.some((x) => x.id === t)) {
-      liste.push({ id: t, couleur: COULEURS_PERSO[i++ % COULEURS_PERSO.length], image: 'images/autre.svg' });
+      liste.push({
+        id: t,
+        couleur: COULEURS_PERSO[i++ % COULEURS_PERSO.length],
+        image: 'images/autre.svg',
+        icone: 'images/icones/autre.svg',
+      });
     }
   }
   return liste;
 }
+
+// Thème de chaque part du camembert, dans l'ordre.
+function lesParts() {
+  const themes = listeThemes();
+  const choisies = (etat.parts ?? []).map((id) => themes.find((t) => t.id === id)).filter(Boolean);
+  return choisies.length >= PARTS_MIN ? choisies : themes.slice(0, PARTS_MAX);
+}
+
+const idsDesParts = () => lesParts().map((t) => t.id);
 
 function toutesLesQuestions() {
   const perso = etat.own.map((o) => ({ theme: o.t, id: o.q, reponse: o.a }));
@@ -59,8 +78,8 @@ const traduire = (q) => q.textes?.[etat.lang] ?? { question: q.id, reponse: q.re
 
 const auHasard = (liste) => liste[Math.floor(Math.random() * liste.length)];
 
-function piocher() {
-  let pioche = toutesLesQuestions().filter((q) => !etat.sel || q.theme === etat.sel);
+function piocher(theme) {
+  let pioche = toutesLesQuestions().filter((q) => q.theme === theme);
   const duNiveau = pioche.filter((q) => !etat.lv || !q.niveau || q.niveau === etat.lv);
   if (duNiveau.length) pioche = duNiveau;
 
@@ -71,17 +90,21 @@ function piocher() {
     restantes = pioche.filter((q) => q.id !== etat.cur?.q);
     if (!restantes.length) restantes = pioche;
   }
-  if (!etat.sel) {
-    // Tous les thèmes ont la même chance de sortir, quel que soit leur nombre de questions.
-    const theme = auHasard([...new Set(restantes.map((q) => q.theme))]);
-    restantes = restantes.filter((q) => q.theme === theme);
-  }
   const q = auHasard(restantes);
   etat.cur = { t: q.theme, q: q.id };
   etat.used.push(q.id);
   etat.open = false;
   etat.opts = null;
   afficher();
+  animer('carte');
+  $('carte').focus({ preventScroll: true });
+  if ($('scene').getBoundingClientRect().top < 0) $('scene').scrollIntoView();
+}
+
+function revenirAuCamembert() {
+  etat.cur = null;
+  afficher();
+  if ($('scene').getBoundingClientRect().top < 0) $('scene').scrollIntoView();
 }
 
 function melanger(liste) {
@@ -94,14 +117,24 @@ function melanger(liste) {
 
 // --- Affichage ----------------------------------------------------------
 
+// Relance l'animation d'entrée d'un élément.
+function animer(id) {
+  $(id).classList.remove('arrive');
+  void $(id).offsetWidth;
+  $(id).classList.add('arrive');
+}
+
 function afficher() {
   const question = questionActuelle();
-  if (!question) return piocher(); // question supprimée ou modifiée depuis
+  if (!question) etat.cur = null; // aucune, ou supprimée depuis
   const themes = listeThemes();
   afficherTextes();
-  afficherThemes(themes);
-  afficherCarte(question, themes.find((t) => t.id === question.theme));
-  afficherScores(themes);
+  afficherCamembert(themes);
+  document.body.classList.toggle('question', Boolean(question));
+  $('roue').hidden = Boolean(question);
+  $('carte').hidden = !question;
+  if (question) afficherCarte(question, themes.find((t) => t.id === question.theme));
+  afficherScores();
   afficherQuestionsPerso(themes);
   enregistrer();
 }
@@ -110,14 +143,21 @@ function afficherTextes() {
   document.documentElement.lang = etat.lang;
   document.querySelectorAll('[data-i]').forEach((e) => { e.textContent = texte(e.dataset.i); });
   $('lg').innerHTML = Object.entries(donnees.textes).map(([code, t]) =>
-    `<button data-l="${code}" lang="${code}" aria-pressed="${code === etat.lang}">${echapper(t.langue)}</button>`
+    `<button data-l="${code}" lang="${code}" aria-label="${echapper(t.langue)}" aria-pressed="${code === etat.lang}">${code.toUpperCase()}</button>`
   ).join('');
 }
 
-function afficherThemes(themes) {
-  $('th').innerHTML = [{ id: '' }, ...themes].map(({ id }) =>
-    `<button data-t="${echapper(id)}" aria-pressed="${etat.sel === id}">${echapper(id ? nomTheme(id) : texte('allThemes'))}</button>`
-  ).join('');
+function afficherCamembert(themes) {
+  const parts = lesParts();
+  $('parts').innerHTML = grandCamembert(parts.map((t) => ({ ...t, nom: nomTheme(t.id) })), echapper);
+  $('choix').innerHTML = parts.map(({ id, couleur }, i) => {
+    const options = themes.map((t) =>
+      `<option value="${echapper(t.id)}"${t.id === id ? ' selected' : ''}>${echapper(nomTheme(t.id))}</option>`).join('');
+    const retirer = parts.length > PARTS_MIN
+      ? `<button data-r="${i}" aria-label="${echapper(texte('removePart'))} ${i + 1}">✕</button>` : '';
+    return `<div class="ligne" style="--c:${couleur}"><select id="part${i}" data-c="${i}" aria-label="${echapper(texte('part'))} ${i + 1}">${options}</select>${retirer}</div>`;
+  }).join('');
+  $('plus').hidden = parts.length >= PARTS_MAX;
 }
 
 function afficherCarte(question, theme) {
@@ -131,8 +171,8 @@ function afficherCarte(question, theme) {
 
   const propositions = [t.reponse, ...(t.fausses ?? [])];
   $('opt').hidden = !etat.opts;
-  $('opt').innerHTML = (etat.opts ?? []).map((n) =>
-    `<li class="${etat.open && n === 0 ? 'ok' : ''}">${echapper(propositions[n])}</li>`
+  $('opt').innerHTML = (etat.opts ?? []).map((n, place) =>
+    `<li class="${etat.open && n === 0 ? 'juste' : ''}" style="--n:${place}">${echapper(propositions[n])}</li>`
   ).join('');
   $('hint').hidden = Boolean(etat.opts) || !t.fausses;
 
@@ -140,32 +180,35 @@ function afficherCarte(question, theme) {
   $('ans').innerHTML = `<b>${echapper(t.reponse)}</b>${echapper(t.precision ?? '')}`;
   $('ask').hidden = etat.open;
   $('who').hidden = !etat.open;
-  $('wb').innerHTML = etat.teams.map((e, i) => `<button class="main" data-w="${i}">${echapper(e.n)}</button>`).join('')
-    + `<button class="sec" data-w="-1">${echapper(texte('nobody'))}</button>`;
+  $('wb').innerHTML = etat.teams.map((e, i) => `<button class="principal" data-w="${i}">${echapper(e.n)}</button>`).join('')
+    + `<button data-w="-1">${echapper(texte('nobody'))}</button>`;
 }
 
-function afficherScores(themes) {
+function afficherScores() {
+  const parts = lesParts();
+  const rempli = (points) => Math.min(points, POINTS_PAR_THEME) / POINTS_PAR_THEME;
   $('tms').innerHTML = etat.teams.map((equipe, i) => {
     const total = Object.values(equipe.p).reduce((a, b) => a + b, 0);
     const retirer = etat.teams.length > 1
-      ? `<button class="x" data-x="${i}" aria-label="${echapper(`${texte('remove')} ${equipe.n}`)}">✕</button>` : '';
-    const pastilles = themes.map(({ id, couleur }) => {
-      const ronds = Array.from({ length: POINTS_PAR_THEME }, (_, n) =>
-        `<i class="${(equipe.p[id] ?? 0) > n ? 'on' : ''}"></i>`).join('');
-      return `<span style="--c:${couleur}">${ronds} ${echapper(nomTheme(id))}</span>`;
-    }).join('');
-    return `<div class="tm">
-      <div><input id="n${i}" data-n="${i}" value="${echapper(equipe.n)}" maxlength="24" aria-label="${echapper(texte('teamName'))} ${i + 1}"><strong>${total}</strong>${retirer}</div>
-      <div class="pips">${pastilles}</div>
+      ? `<button data-x="${i}" aria-label="${echapper(`${texte('remove')} ${equipe.n}`)}">✕</button>` : '';
+    const dessin = petitCamembert(parts.map(({ id, couleur }) => {
+      const points = equipe.p[id] ?? 0;
+      const nouveau = dernierGain?.equipe === i && dernierGain.theme === id;
+      return { couleur, avant: rempli(nouveau ? points - 1 : points), apres: rempli(points) };
+    }));
+    return `<div class="equipe">${dessin}
+      <input id="n${i}" data-n="${i}" value="${echapper(equipe.n)}" maxlength="24" aria-label="${echapper(texte('teamName'))} ${i + 1}"><strong>${total}</strong>${retirer}
     </div>`;
   }).join('');
 
-  const gagnants = etat.teams.filter((e) => themes.every(({ id }) => (e.p[id] ?? 0) >= POINTS_PAR_THEME));
+  const gagnants = etat.teams.filter(aGagne);
   $('win').hidden = !gagnants.length;
   $('win').textContent = gagnants.map((e) => e.n).join(texte('and')) + texte(gagnants.length > 1 ? 'winN' : 'win1');
   $('add').hidden = etat.teams.length >= EQUIPES_MAX;
   $('undo').hidden = !etat.hist.length;
 }
+
+const aGagne = (equipe) => idsDesParts().every((id) => (equipe.p[id] ?? 0) >= POINTS_PAR_THEME);
 
 function afficherQuestionsPerso(themes) {
   $('dl').innerHTML = themes.map(({ id }) => `<option value="${echapper(nomTheme(id))}">`).join('');
@@ -184,23 +227,83 @@ function auClic(zone, nom, action) {
   });
 }
 
+async function lancer() {
+  if (aiguilleTourne) return;
+  aiguilleTourne = true;
+  $('lancer').disabled = true;
+  const theme = idsDesParts();
+  const i = await lancerAiguille($('aiguille'), theme.length);
+  $('parts').children[i]?.classList.add('vive');
+  await pause(550);
+  aiguilleTourne = false;
+  $('lancer').disabled = false;
+  piocher(theme[i]);
+}
+
+function marquer(i, theme) {
+  const equipe = etat.teams[i];
+  const avait = aGagne(equipe);
+  equipe.p[theme] = (equipe.p[theme] ?? 0) + 1;
+  etat.hist.push([i, theme]);
+  dernierGain = { equipe: i, theme };
+  if (!avait && aGagne(equipe)) lancerConfettis($('confettis'), lesParts().map((t) => t.couleur));
+}
+
+// Panneau « Composez le camembert »
+function brancherChoix() {
+  const modifier = (action) => {
+    if (aiguilleTourne) return afficher(); // on ne change rien pendant le tirage
+    const parts = idsDesParts();
+    action(parts);
+    etat.parts = parts;
+    afficher();
+  };
+  $('choix').addEventListener('change', (e) => {
+    const i = Number(e.target.dataset.c);
+    const theme = e.target.value;
+    modifier((parts) => { parts[i] = theme; });
+    $(`part${i}`).focus();
+    $('parts').children[i].classList.add('vive');
+  });
+  // La part correspondante se détache quand on touche sa liste.
+  $('choix').addEventListener('focusin', (e) => $('parts').children[e.target.dataset.c]?.classList.add('vive'));
+  $('choix').addEventListener('focusout', (e) => $('parts').children[e.target.dataset.c]?.classList.remove('vive'));
+  auClic('choix', 'r', (i) => modifier((parts) => { parts.splice(Number(i), 1); }));
+  $('plus').addEventListener('click', () => modifier((parts) => {
+    const absent = listeThemes().find((t) => !parts.includes(t.id));
+    parts.push(absent ? absent.id : parts[0]);
+  }));
+}
+
 function brancher() {
   auClic('lg', 'l', changerLangue);
-  auClic('th', 't', (theme) => { etat.sel = theme; piocher(); });
-  $('lv').addEventListener('change', (e) => { etat.lv = Number(e.target.value); piocher(); });
+  $('lv').addEventListener('change', (e) => {
+    etat.lv = Number(e.target.value);
+    if (etat.cur) piocher(etat.cur.t);
+    else enregistrer();
+  });
 
-  $('show').addEventListener('click', () => { etat.open = true; afficher(); });
-  $('hint').addEventListener('click', () => { etat.opts = melanger([0, 1, 2]); afficher(); });
-  $('skip').addEventListener('click', piocher);
+  $('lancer').addEventListener('click', lancer);
+  $('moyeu').addEventListener('click', lancer);
+  const choisirPart = (i) => { if (!aiguilleTourne) piocher(idsDesParts()[Number(i)]); };
+  auClic('parts', 'p', choisirPart);
+  $('parts').addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    e.preventDefault();
+    choisirPart(e.target.dataset.p);
+  });
+  brancherChoix();
+
+  $('show').addEventListener('click', () => { etat.open = true; afficher(); animer('ans'); });
+  $('hint').addEventListener('click', () => { etat.opts = melanger([0, 1, 2]); afficher(); animer('opt'); });
+  $('skip').addEventListener('click', () => piocher(etat.cur.t));
+  $('retour').addEventListener('click', revenirAuCamembert);
 
   auClic('wb', 'w', (numero) => {
     const i = Number(numero);
-    if (i >= 0) {
-      const points = etat.teams[i].p;
-      points[etat.cur.t] = (points[etat.cur.t] ?? 0) + 1;
-      etat.hist.push([i, etat.cur.t]);
-    }
-    piocher();
+    if (i >= 0) marquer(i, etat.cur.t);
+    revenirAuCamembert();
+    dernierGain = null;
   });
 
   $('tms').addEventListener('input', (e) => {
@@ -239,7 +342,7 @@ function brancher() {
     annuler();
     etat.teams.forEach((equipe) => { equipe.p = {}; });
     etat.hist = [];
-    piocher();
+    revenirAuCamembert();
   });
 
   $('f').addEventListener('submit', (e) => {
@@ -248,14 +351,16 @@ function brancher() {
     if (!theme || !a || !q) return;
     const connu = listeThemes().find(({ id }) =>
       Object.keys(donnees.textes).some((l) => nomTheme(id, l).toLowerCase() === theme.toLowerCase()));
+    const parts = idsDesParts();
     etat.own.push({ t: connu ? connu.id : theme, a, q });
+    // Un nouveau thème reçoit sa part, s'il reste de la place.
+    if (!connu && parts.length < PARTS_MAX) etat.parts = [...parts, theme];
     $('fa').value = $('fq').value = '';
     afficher();
     $('fq').focus();
   });
   auClic('mine', 'd', (i) => {
     etat.own.splice(Number(i), 1);
-    if (etat.sel && !listeThemes().some((t) => t.id === etat.sel)) etat.sel = '';
     afficher();
   });
 }
@@ -268,7 +373,9 @@ function demarrer(copie) {
   copie?.f?.forEach((valeur, i) => { $(CHAMPS[i]).value = valeur; });
   $('lv').value = etat.lv;
   brancher();
+  $('parts').classList.add('entree');
   afficher();
+  setTimeout(() => $('parts').classList.remove('entree'), 1200);
 }
 
 try {
@@ -280,5 +387,5 @@ try {
   else demarrer(hot?.data);
 } catch (erreur) {
   console.error(erreur);
-  $('q').textContent = 'Les questions n’ont pas pu être chargées. Rechargez la page.';
+  $('aide').textContent = 'Les questions n’ont pas pu être chargées. Rechargez la page.';
 }
