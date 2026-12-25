@@ -3,7 +3,7 @@
 Jeu de questions de culture générale à jouer en équipes, seul ou avec un plateau.
 Il existe en français, en anglais et en tchèque.
 
-On choisit un thème pour chaque part d'un camembert (de 2 à 8 parts), on lance l'aiguille ou on touche une part, puis on répond.
+On choisit un thème pour chaque part d'un camembert (de 2 à 9 parts), on lance l'aiguille ou on touche une part, puis on répond.
 Chaque équipe remplit son camembert : 3 bonnes réponses par thème.
 
 ## Organisation

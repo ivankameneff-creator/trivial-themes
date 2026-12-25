@@ -1,0 +1,1476 @@
+{
+  "nom": {
+    "fr": "Comptoir",
+    "en": "Pub talk",
+    "cs": "Hospoda"
+  },
+  "couleur": "#8b1e4b",
+  "image": "images/comptoir.svg",
+  "icone": "images/icones/comptoir.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel alcool trouve-t-on dans un mojito ?",
+        "reponse": "Le rhum",
+        "fausses": ["La vodka", "Le gin"]
+      },
+      "en": {
+        "question": "Which spirit is in a mojito?",
+        "reponse": "Rum",
+        "fausses": ["Vodka", "Gin"]
+      },
+      "cs": {
+        "question": "Který alkohol je v mojitu?",
+        "reponse": "Rum",
+        "fausses": ["Vodka", "Gin"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel alcool sert de base à la margarita ?",
+        "reponse": "La tequila",
+        "fausses": ["Le whisky", "Le cognac"]
+      },
+      "en": {
+        "question": "Which spirit is a margarita made with?",
+        "reponse": "Tequila",
+        "fausses": ["Whisky", "Cognac"]
+      },
+      "cs": {
+        "question": "Který alkohol je základem margarity?",
+        "reponse": "Tequila",
+        "fausses": ["Whisky", "Koňak"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quel pays vient la Guinness ?",
+        "reponse": "L’Irlande",
+        "fausses": ["L’Écosse", "La Belgique"]
+      },
+      "en": {
+        "question": "Which country does Guinness come from?",
+        "reponse": "Ireland",
+        "fausses": ["Scotland", "Belgium"]
+      },
+      "cs": {
+        "question": "Ze které země pochází pivo Guinness?",
+        "reponse": "Z Irska",
+        "fausses": ["Ze Skotska", "Z Belgie"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel est le goût dominant du pastis ?",
+        "reponse": "L’anis",
+        "fausses": ["La menthe", "L’orange amère"]
+      },
+      "en": {
+        "question": "What is the main flavour of pastis?",
+        "reponse": "Aniseed",
+        "fausses": ["Mint", "Bitter orange"]
+      },
+      "cs": {
+        "question": "Jaká je hlavní chuť pastisu?",
+        "reponse": "Anýz",
+        "fausses": ["Máta", "Hořký pomeranč"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel jus trouve-t-on dans un Bloody Mary ?",
+        "reponse": "Le jus de tomate",
+        "fausses": ["Le jus de cranberry", "Le jus de betterave"]
+      },
+      "en": {
+        "question": "Which juice is in a Bloody Mary?",
+        "reponse": "Tomato juice",
+        "fausses": ["Cranberry juice", "Beetroot juice"]
+      },
+      "cs": {
+        "question": "Jaký džus je v Bloody Mary?",
+        "reponse": "Rajčatový",
+        "fausses": ["Brusinkový", "Z červené řepy"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que mélange-t-on au vin blanc pour faire un kir ?",
+        "reponse": "De la crème de cassis",
+        "fausses": ["Du sirop de menthe", "Du Campari"]
+      },
+      "en": {
+        "question": "What is mixed with white wine to make a kir?",
+        "reponse": "Blackcurrant liqueur",
+        "fausses": ["Mint syrup", "Campari"]
+      },
+      "cs": {
+        "question": "Co se přidává k bílému vínu do koktejlu kir?",
+        "reponse": "Likér z černého rybízu",
+        "fausses": ["Mátový sirup", "Campari"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que contient un Cuba libre, avec le rhum ?",
+        "reponse": "Du cola",
+        "fausses": ["De la bière", "Du lait"]
+      },
+      "en": {
+        "question": "What goes with rum in a Cuba libre?",
+        "reponse": "Cola",
+        "fausses": ["Beer", "Milk"]
+      },
+      "cs": {
+        "question": "Co se míchá s rumem v Cuba libre?",
+        "reponse": "Kola",
+        "fausses": ["Pivo", "Mléko"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel fruit donne son goût à la piña colada, avec l’ananas ?",
+        "reponse": "La noix de coco",
+        "fausses": ["La mangue", "La banane"]
+      },
+      "en": {
+        "question": "Which fruit flavours a piña colada, along with pineapple?",
+        "reponse": "Coconut",
+        "fausses": ["Mango", "Banana"]
+      },
+      "cs": {
+        "question": "Které ovoce dává spolu s ananasem chuť piña coladě?",
+        "reponse": "Kokos",
+        "fausses": ["Mango", "Banán"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Avec quel alcool prépare-t-on un irish coffee ?",
+        "reponse": "Le whiskey",
+        "fausses": ["Le rhum", "La vodka"]
+      },
+      "en": {
+        "question": "Which spirit goes into an Irish coffee?",
+        "reponse": "Whiskey",
+        "fausses": ["Rum", "Vodka"]
+      },
+      "cs": {
+        "question": "Který alkohol patří do irské kávy?",
+        "reponse": "Whiskey",
+        "fausses": ["Rum", "Vodka"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quel pays vient la sangria ?",
+        "reponse": "L’Espagne",
+        "fausses": ["La Grèce", "Le Mexique"]
+      },
+      "en": {
+        "question": "Which country is best known for sangria?",
+        "reponse": "Spain",
+        "fausses": ["Greece", "Mexico"]
+      },
+      "cs": {
+        "question": "Která země je známá sangrií?",
+        "reponse": "Španělsko",
+        "fausses": ["Řecko", "Mexiko"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À partir de quoi fabrique-t-on le saké ?",
+        "reponse": "Le riz",
+        "fausses": ["Le blé", "La prune"]
+      },
+      "en": {
+        "question": "What is sake made from?",
+        "reponse": "Rice",
+        "fausses": ["Wheat", "Plums"]
+      },
+      "cs": {
+        "question": "Z čeho se vyrábí saké?",
+        "reponse": "Z rýže",
+        "fausses": ["Z pšenice", "Ze švestek"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quel fruit vient le calvados ?",
+        "reponse": "La pomme",
+        "fausses": ["La cerise", "La figue"]
+      },
+      "en": {
+        "question": "Which fruit is Calvados made from?",
+        "reponse": "Apples",
+        "fausses": ["Cherries", "Figs"]
+      },
+      "cs": {
+        "question": "Z jakého ovoce se vyrábí calvados?",
+        "reponse": "Z jablek",
+        "fausses": ["Z třešní", "Z fíků"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Combien de centilitres contient un « demi » dans un bar français ?",
+        "reponse": "25",
+        "fausses": ["50", "33"]
+      },
+      "en": {
+        "question": "How many centilitres are there in a “demi” in a French bar?",
+        "reponse": "25",
+        "fausses": ["50", "33"]
+      },
+      "cs": {
+        "question": "Kolik centilitrů má „demi“ ve francouzském baru?",
+        "reponse": "25",
+        "fausses": ["50", "33"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment James Bond commande-t-il sa vodka-martini ?",
+        "reponse": "Au shaker, pas à la cuillère",
+        "fausses": ["Avec des glaçons, sans olive", "Bien tiède, sans citron"]
+      },
+      "en": {
+        "question": "How does James Bond order his vodka martini?",
+        "reponse": "Shaken, not stirred",
+        "fausses": ["On the rocks, no olive", "Warm, no lemon"]
+      },
+      "cs": {
+        "question": "Jak si James Bond objednává martini s vodkou?",
+        "reponse": "Protřepat, nemíchat",
+        "fausses": ["S ledem, bez olivy", "Vlažné, bez citronu"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle bière Homer Simpson boit-il ?",
+        "reponse": "Duff",
+        "fausses": ["Bud", "Buzz"]
+      },
+      "en": {
+        "question": "Which beer does Homer Simpson drink?",
+        "reponse": "Duff",
+        "fausses": ["Bud", "Buzz"]
+      },
+      "cs": {
+        "question": "Které pivo pije Homer Simpson?",
+        "reponse": "Duff",
+        "fausses": ["Bud", "Buzz"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment s’appelle le patron du bar dans « Les Simpson » ?",
+        "reponse": "Moe",
+        "fausses": ["Barney", "Lenny"]
+      },
+      "en": {
+        "question": "What is the bar owner in “The Simpsons” called?",
+        "reponse": "Moe",
+        "fausses": ["Barney", "Lenny"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje hospodský v „Simpsonových“?",
+        "reponse": "Vočko",
+        "fausses": ["Barney", "Lenny"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que désigne le « cochonnet » à la pétanque ?",
+        "reponse": "La petite boule à viser",
+        "fausses": ["Le perdant", "Le cercle de lancer"]
+      },
+      "en": {
+        "question": "What is the “cochonnet” in the game of pétanque?",
+        "reponse": "The small target ball",
+        "fausses": ["The loser", "The throwing circle"]
+      },
+      "cs": {
+        "question": "Co je „košonek“ v pétanque?",
+        "reponse": "Malá cílová koule",
+        "fausses": ["Poražený hráč", "Kruh pro házení"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle bille faut-il rentrer en dernier au billard américain (8-ball) ?",
+        "reponse": "La noire",
+        "fausses": ["La blanche", "La rouge"]
+      },
+      "en": {
+        "question": "Which ball must you pot last in eight-ball pool?",
+        "reponse": "The black",
+        "fausses": ["The white", "The red"]
+      },
+      "cs": {
+        "question": "Kterou kouli je třeba zahrát jako poslední v osmičce?",
+        "reponse": "Černou",
+        "fausses": ["Bílou", "Červenou"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel nombre se trouve tout en haut d’une cible de fléchettes ?",
+        "reponse": "20",
+        "fausses": ["1", "12"]
+      },
+      "en": {
+        "question": "Which number is at the very top of a dartboard?",
+        "reponse": "20",
+        "fausses": ["1", "12"]
+      },
+      "cs": {
+        "question": "Které číslo je úplně nahoře na šipkovém terči?",
+        "reponse": "20",
+        "fausses": ["1", "12"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle est la meilleure main au poker ?",
+        "reponse": "La quinte flush royale",
+        "fausses": ["Le carré d’as", "Le full"]
+      },
+      "en": {
+        "question": "What is the best hand in poker?",
+        "reponse": "The royal flush",
+        "fausses": ["Four aces", "The full house"]
+      },
+      "cs": {
+        "question": "Která kombinace je v pokeru nejvyšší?",
+        "reponse": "Královská postupka",
+        "fausses": ["Čtyři esa", "Full house"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel joueur a marqué avec la « main de Dieu » en 1986 ?",
+        "reponse": "Diego Maradona",
+        "fausses": ["Michel Platini", "Gary Lineker"]
+      },
+      "en": {
+        "question": "Which player scored with the “Hand of God” in 1986?",
+        "reponse": "Diego Maradona",
+        "fausses": ["Michel Platini", "Gary Lineker"]
+      },
+      "cs": {
+        "question": "Který hráč dal v roce 1986 gól „boží rukou“?",
+        "reponse": "Diego Maradona",
+        "fausses": ["Michel Platini", "Gary Lineker"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle est la capitale de l’Australie, piège classique du comptoir ?",
+        "reponse": "Canberra",
+        "fausses": ["Sydney", "Melbourne"]
+      },
+      "en": {
+        "question": "What is the capital of Australia, the classic pub quiz trap?",
+        "reponse": "Canberra",
+        "fausses": ["Sydney", "Melbourne"]
+      },
+      "cs": {
+        "question": "Jaké je hlavní město Austrálie, oblíbený hospodský chyták?",
+        "reponse": "Canberra",
+        "fausses": ["Sydney", "Melbourne"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel est le plus petit pays du monde ?",
+        "reponse": "Le Vatican",
+        "fausses": ["Monaco", "Saint-Marin"]
+      },
+      "en": {
+        "question": "What is the smallest country in the world?",
+        "reponse": "Vatican City",
+        "fausses": ["Monaco", "San Marino"]
+      },
+      "cs": {
+        "question": "Která země je nejmenší na světě?",
+        "reponse": "Vatikán",
+        "fausses": ["Monako", "San Marino"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À quelle distance du but se tire un penalty au football ?",
+        "reponse": "11 mètres",
+        "fausses": ["9 mètres", "16 mètres"]
+      },
+      "en": {
+        "question": "How far from goal is a football penalty taken?",
+        "reponse": "11 metres (12 yards)",
+        "fausses": ["9 metres (10 yards)", "16 metres (18 yards)"]
+      },
+      "cs": {
+        "question": "Z jaké vzdálenosti se kope penalta ve fotbale?",
+        "reponse": "11 metrů",
+        "fausses": ["9 metrů", "16 metrů"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qu’est-ce qui fait vraiment dessoûler ?",
+        "reponse": "Le temps, et rien d’autre",
+        "fausses": ["Un café très fort", "Une douche froide"]
+      },
+      "en": {
+        "question": "What actually sobers you up?",
+        "reponse": "Time, and nothing else",
+        "fausses": ["Very strong coffee", "A cold shower"]
+      },
+      "cs": {
+        "question": "Co člověka opravdu vystřízliví?",
+        "reponse": "Jen čas",
+        "fausses": ["Silná káva", "Studená sprcha"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Pour un botaniste, qu’est-ce qu’une tomate ?",
+        "reponse": "Un fruit",
+        "fausses": ["Une racine", "Une feuille"]
+      },
+      "en": {
+        "question": "What is a tomato to a botanist?",
+        "reponse": "A fruit",
+        "fausses": ["A root", "A leaf"]
+      },
+      "cs": {
+        "question": "Co je rajče z pohledu botanika?",
+        "reponse": "Plod",
+        "fausses": ["Kořen", "List"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle distance court-on dans un marathon ?",
+        "reponse": "42,195 km",
+        "fausses": ["40 km", "50 km"]
+      },
+      "en": {
+        "question": "How long is a marathon?",
+        "reponse": "42.195 km",
+        "fausses": ["40 km", "50 km"]
+      },
+      "cs": {
+        "question": "Jak dlouhý je maraton?",
+        "reponse": "42,195 km",
+        "fausses": ["40 km", "50 km"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel score maximal peut-on faire avec trois fléchettes ?",
+        "reponse": "180",
+        "fausses": ["150", "300"],
+        "precision": "Trois fois le triple 20."
+      },
+      "en": {
+        "question": "What is the highest score with three darts?",
+        "reponse": "180",
+        "fausses": ["150", "300"],
+        "precision": "Three treble 20s."
+      },
+      "cs": {
+        "question": "Jaké je nejvyšší skóre třemi šipkami?",
+        "reponse": "180",
+        "fausses": ["150", "300"],
+        "precision": "Třikrát trojitá dvacítka."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien vaut le centre de la cible aux fléchettes ?",
+        "reponse": "50",
+        "fausses": ["25", "100"]
+      },
+      "en": {
+        "question": "How much is the bullseye worth in darts?",
+        "reponse": "50",
+        "fausses": ["25", "100"]
+      },
+      "cs": {
+        "question": "Kolik bodů má střed šipkového terče?",
+        "reponse": "50",
+        "fausses": ["25", "100"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Avec combien de cartes joue-t-on à la belote ?",
+        "reponse": "32",
+        "fausses": ["52", "78"]
+      },
+      "en": {
+        "question": "How many cards are used in the French game belote?",
+        "reponse": "32",
+        "fausses": ["52", "78"]
+      },
+      "cs": {
+        "question": "S kolika kartami se hraje francouzská hra belote?",
+        "reponse": "32",
+        "fausses": ["52", "78"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de cartes compte un jeu de tarot français ?",
+        "reponse": "78",
+        "fausses": ["54", "64"]
+      },
+      "en": {
+        "question": "How many cards are there in a French tarot deck?",
+        "reponse": "78",
+        "fausses": ["54", "64"]
+      },
+      "cs": {
+        "question": "Kolik karet má francouzský tarot?",
+        "reponse": "78",
+        "fausses": ["54", "64"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Avec combien de dés joue-t-on au 421 ?",
+        "reponse": "Trois",
+        "fausses": ["Deux", "Cinq"]
+      },
+      "en": {
+        "question": "How many dice are used in the French bar game 421?",
+        "reponse": "Three",
+        "fausses": ["Two", "Five"]
+      },
+      "cs": {
+        "question": "S kolika kostkami se hraje francouzská barová hra 421?",
+        "reponse": "Se třemi",
+        "fausses": ["Se dvěma", "S pěti"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de points vaut la bille noire au snooker ?",
+        "reponse": "7",
+        "fausses": ["5", "10"]
+      },
+      "en": {
+        "question": "How many points is the black ball worth in snooker?",
+        "reponse": "7",
+        "fausses": ["5", "10"]
+      },
+      "cs": {
+        "question": "Kolik bodů má černá koule ve snookeru?",
+        "reponse": "7",
+        "fausses": ["5", "10"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de joueurs miniatures une équipe a-t-elle au baby-foot classique ?",
+        "reponse": "11",
+        "fausses": ["9", "13"]
+      },
+      "en": {
+        "question": "How many miniature players does a team have in standard table football?",
+        "reponse": "11",
+        "fausses": ["9", "13"]
+      },
+      "cs": {
+        "question": "Kolik figurek má jeden tým v klasickém stolním fotbálku?",
+        "reponse": "11",
+        "fausses": ["9", "13"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de centilitres contient environ une pinte britannique ?",
+        "reponse": "57",
+        "fausses": ["50", "47"]
+      },
+      "en": {
+        "question": "About how many centilitres are there in a British pint?",
+        "reponse": "57",
+        "fausses": ["50", "47"]
+      },
+      "cs": {
+        "question": "Kolik centilitrů má přibližně britská pinta?",
+        "reponse": "57",
+        "fausses": ["50", "47"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel est le surnom de l’absinthe ?",
+        "reponse": "La fée verte",
+        "fausses": ["Le diable bleu", "La dame blanche"]
+      },
+      "en": {
+        "question": "What is absinthe’s nickname?",
+        "reponse": "The green fairy",
+        "fausses": ["The blue devil", "The white lady"]
+      },
+      "cs": {
+        "question": "Jak se přezdívá absintu?",
+        "reponse": "Zelená víla",
+        "fausses": ["Modrý ďábel", "Bílá paní"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel composant amer du tonic servait contre le paludisme ?",
+        "reponse": "La quinine",
+        "fausses": ["La caféine", "La gentiane"]
+      },
+      "en": {
+        "question": "Which bitter ingredient in tonic water was used against malaria?",
+        "reponse": "Quinine",
+        "fausses": ["Caffeine", "Gentian"]
+      },
+      "cs": {
+        "question": "Která hořká složka toniku se používala proti malárii?",
+        "reponse": "Chinin",
+        "fausses": ["Kofein", "Hořec"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle céréale domine dans le bourbon ?",
+        "reponse": "Le maïs",
+        "fausses": ["L’avoine", "Le riz"]
+      },
+      "en": {
+        "question": "Which cereal is the main ingredient of bourbon?",
+        "reponse": "Maize",
+        "fausses": ["Oats", "Rice"]
+      },
+      "cs": {
+        "question": "Která obilovina převládá v bourbonu?",
+        "reponse": "Kukuřice",
+        "fausses": ["Oves", "Rýže"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que devient la « part des anges » dans un chai ?",
+        "reponse": "Elle s’évapore",
+        "fausses": ["Elle est offerte", "Elle est jetée"]
+      },
+      "en": {
+        "question": "What happens to the “angels’ share” in a distillery?",
+        "reponse": "It evaporates",
+        "fausses": ["It is given away", "It is thrown away"]
+      },
+      "cs": {
+        "question": "Co se děje s „andělským podílem“ v palírně?",
+        "reponse": "Odpaří se",
+        "fausses": ["Rozdá se", "Vylije se"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que contient une bouteille appelée magnum ?",
+        "reponse": "1,5 litre",
+        "fausses": ["1 litre", "3 litres"]
+      },
+      "en": {
+        "question": "How much does a magnum bottle hold?",
+        "reponse": "1.5 litres",
+        "fausses": ["1 litre", "3 litres"]
+      },
+      "cs": {
+        "question": "Kolik se vejde do lahve magnum?",
+        "reponse": "1,5 litru",
+        "fausses": ["1 litr", "3 litry"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel était le métier de Dom Pérignon ?",
+        "reponse": "Moine",
+        "fausses": ["Tonnelier", "Banquier"]
+      },
+      "en": {
+        "question": "What was Dom Pérignon?",
+        "reponse": "A monk",
+        "fausses": ["A cooper", "A banker"]
+      },
+      "cs": {
+        "question": "Kdo byl Dom Pérignon?",
+        "reponse": "Mnich",
+        "fausses": ["Bednář", "Bankéř"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui brasse les bières trappistes ?",
+        "reponse": "Des moines",
+        "fausses": ["Des trappeurs", "Des étudiants"]
+      },
+      "en": {
+        "question": "Who brews Trappist beers?",
+        "reponse": "Monks",
+        "fausses": ["Trappers", "Students"]
+      },
+      "cs": {
+        "question": "Kdo vaří trapistická piva?",
+        "reponse": "Mniši",
+        "fausses": ["Lovci kožešin", "Studenti"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "À partir de quoi distille-t-on le cognac ?",
+        "reponse": "Le vin blanc",
+        "fausses": ["Le cidre", "La bière"]
+      },
+      "en": {
+        "question": "What is Cognac distilled from?",
+        "reponse": "White wine",
+        "fausses": ["Cider", "Beer"]
+      },
+      "cs": {
+        "question": "Z čeho se destiluje koňak?",
+        "reponse": "Z bílého vína",
+        "fausses": ["Z cideru", "Z piva"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "À partir de quoi distille-t-on la grappa ?",
+        "reponse": "Le marc de raisin",
+        "fausses": ["La pomme de terre", "La figue"]
+      },
+      "en": {
+        "question": "What is grappa distilled from?",
+        "reponse": "Grape pomace",
+        "fausses": ["Potatoes", "Figs"]
+      },
+      "cs": {
+        "question": "Z čeho se destiluje grappa?",
+        "reponse": "Z vinných matolin",
+        "fausses": ["Z brambor", "Z fíků"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel cocktail le héros de « The Big Lebowski » boit-il sans arrêt ?",
+        "reponse": "Le White Russian",
+        "fausses": ["Le Manhattan", "Le Bloody Mary"]
+      },
+      "en": {
+        "question": "Which cocktail does the hero of “The Big Lebowski” drink constantly?",
+        "reponse": "Le White Russian",
+        "fausses": ["Le Manhattan", "Le Bloody Mary"]
+      },
+      "cs": {
+        "question": "Který koktejl pořád pije hrdina filmu „Big Lebowski“?",
+        "reponse": "Le White Russian",
+        "fausses": ["Le Manhattan", "Le Bloody Mary"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle ville se trouve le bar de la série « Cheers » ?",
+        "reponse": "Boston",
+        "fausses": ["Chicago", "New York"]
+      },
+      "en": {
+        "question": "In which city is the bar in the TV series “Cheers”?",
+        "reponse": "Boston",
+        "fausses": ["Chicago", "New York"]
+      },
+      "cs": {
+        "question": "Ve kterém městě je bar ze seriálu „Cheers“ (Na zdraví)?",
+        "reponse": "V Bostonu",
+        "fausses": ["V Chicagu", "V New Yorku"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a peint « Un bar aux Folies Bergère » ?",
+        "reponse": "Édouard Manet",
+        "fausses": ["Edgar Degas", "Henri de Toulouse-Lautrec"]
+      },
+      "en": {
+        "question": "Who painted “A Bar at the Folies-Bergère”?",
+        "reponse": "Édouard Manet",
+        "fausses": ["Edgar Degas", "Henri de Toulouse-Lautrec"]
+      },
+      "cs": {
+        "question": "Kdo namaloval „Bar ve Folies-Bergère“?",
+        "reponse": "Édouard Manet",
+        "fausses": ["Edgar Degas", "Henri de Toulouse-Lautrec"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel peintre américain a représenté un bar de nuit dans « Nighthawks » ?",
+        "reponse": "Edward Hopper",
+        "fausses": ["Andy Warhol", "Norman Rockwell"]
+      },
+      "en": {
+        "question": "Which American artist painted the late-night diner “Nighthawks”?",
+        "reponse": "Edward Hopper",
+        "fausses": ["Andy Warhol", "Norman Rockwell"]
+      },
+      "cs": {
+        "question": "Který americký malíř zachytil noční bar na obraze „Noční ptáci“ (Nighthawks)?",
+        "reponse": "Edward Hopper",
+        "fausses": ["Andy Warhol", "Norman Rockwell"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel roman de Zola tire son titre du nom d’un débit de boissons ?",
+        "reponse": "L’Assommoir",
+        "fausses": ["Germinal", "Nana"]
+      },
+      "en": {
+        "question": "Which Zola novel is named after a drinking den?",
+        "reponse": "L’Assommoir",
+        "fausses": ["Germinal", "Nana"]
+      },
+      "cs": {
+        "question": "Který Zolův román se jmenuje podle výčepu?",
+        "reponse": "Zabiják",
+        "fausses": ["Germinal", "Nana"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel chanteur raconte les clients d’un bar dans « Piano Man » ?",
+        "reponse": "Billy Joel",
+        "fausses": ["Elton John", "Tom Waits"]
+      },
+      "en": {
+        "question": "Which singer describes a bar’s regulars in “Piano Man”?",
+        "reponse": "Billy Joel",
+        "fausses": ["Elton John", "Tom Waits"]
+      },
+      "cs": {
+        "question": "Který zpěvák vypráví o hostech baru v písni „Piano Man“?",
+        "reponse": "Billy Joel",
+        "fausses": ["Elton John", "Tom Waits"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel auteur a recueilli les « Brèves de comptoir » ?",
+        "reponse": "Jean-Marie Gourio",
+        "fausses": ["Frédéric Dard", "Pierre Desproges"]
+      },
+      "en": {
+        "question": "Which French author collected overheard bar talk in “Brèves de comptoir”?",
+        "reponse": "Jean-Marie Gourio",
+        "fausses": ["Frédéric Dard", "Pierre Desproges"]
+      },
+      "cs": {
+        "question": "Který francouzský autor sbíral hospodské hlášky v knize „Brèves de comptoir“?",
+        "reponse": "Jean-Marie Gourio",
+        "fausses": ["Frédéric Dard", "Pierre Desproges"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quelle langue le mot « bistrot » viendrait-il, selon une légende tenace ?",
+        "reponse": "Le russe",
+        "fausses": ["L’italien", "Le breton"],
+        "precision": "Il voudrait dire « vite ». Les linguistes en doutent."
+      },
+      "en": {
+        "question": "According to a stubborn legend, which language does the word “bistro” come from?",
+        "reponse": "Russian",
+        "fausses": ["Italian", "Breton"],
+        "precision": "It supposedly means “quickly”. Linguists doubt it."
+      },
+      "cs": {
+        "question": "Ze kterého jazyka podle oblíbené legendy pochází slovo „bistro“?",
+        "reponse": "Z ruštiny",
+        "fausses": ["Z italštiny", "Z bretonštiny"],
+        "precision": "Prý znamená „rychle“. Jazykovědci o tom pochybují."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle part de notre cerveau utilisons-nous vraiment ?",
+        "reponse": "La totalité",
+        "fausses": ["10 %", "La moitié"],
+        "precision": "Les 10 % sont une idée reçue."
+      },
+      "en": {
+        "question": "How much of our brain do we really use?",
+        "reponse": "All of it",
+        "fausses": ["10%", "Half"],
+        "precision": "The 10% claim is a myth."
+      },
+      "cs": {
+        "question": "Jakou část mozku skutečně využíváme?",
+        "reponse": "Celý",
+        "fausses": ["10 %", "Polovinu"],
+        "precision": "Těch 10 % je mýtus."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de temps un poisson rouge peut-il garder un souvenir ?",
+        "reponse": "Des mois",
+        "fausses": ["3 secondes", "Une minute"]
+      },
+      "en": {
+        "question": "How long can a goldfish remember something?",
+        "reponse": "Months",
+        "fausses": ["3 seconds", "A minute"]
+      },
+      "cs": {
+        "question": "Jak dlouho si zlatá rybka něco pamatuje?",
+        "reponse": "Měsíce",
+        "fausses": ["3 sekundy", "Minutu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qu’est-ce qui excite le taureau dans l’arène ?",
+        "reponse": "Le mouvement de la cape",
+        "fausses": ["La couleur rouge", "La musique"],
+        "precision": "Le taureau distingue mal le rouge."
+      },
+      "en": {
+        "question": "What provokes the bull in a bullring?",
+        "reponse": "The movement of the cape",
+        "fausses": ["The colour red", "The music"],
+        "precision": "Bulls can barely see red."
+      },
+      "cs": {
+        "question": "Co dráždí býka v aréně?",
+        "reponse": "Pohyb pláště",
+        "fausses": ["Červená barva", "Hudba"],
+        "precision": "Býk červenou barvu téměř nerozlišuje."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle taille Napoléon faisait-il environ ?",
+        "reponse": "1,69 m",
+        "fausses": ["1,52 m", "1,83 m"],
+        "precision": "Dans la moyenne de son époque, ou un peu plus."
+      },
+      "en": {
+        "question": "About how tall was Napoleon?",
+        "reponse": "1.69 m",
+        "fausses": ["1.52 m", "1.83 m"],
+        "precision": "About average or slightly above for his time."
+      },
+      "cs": {
+        "question": "Kolik přibližně měřil Napoleon?",
+        "reponse": "1,69 m",
+        "fausses": ["1,52 m", "1,83 m"],
+        "precision": "Na svou dobu průměr, nebo o něco víc."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que ne trouvait-on pas sur les casques vikings ?",
+        "reponse": "Des cornes",
+        "fausses": ["Du métal", "Une protection du nez"]
+      },
+      "en": {
+        "question": "What did Viking helmets not have?",
+        "reponse": "Horns",
+        "fausses": ["Metal", "A nose guard"]
+      },
+      "cs": {
+        "question": "Co na vikinských helmách nebylo?",
+        "reponse": "Rohy",
+        "fausses": ["Kov", "Chránič nosu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel effet l’alcool a-t-il sur la température du corps par grand froid ?",
+        "reponse": "Il la fait baisser",
+        "fausses": ["Il la fait monter", "Il ne change rien"]
+      },
+      "en": {
+        "question": "What does alcohol do to body temperature in the cold?",
+        "reponse": "It lowers it",
+        "fausses": ["It raises it", "It makes no difference"]
+      },
+      "cs": {
+        "question": "Co dělá alkohol s tělesnou teplotou v mrazu?",
+        "reponse": "Snižuje ji",
+        "fausses": ["Zvyšuje ji", "Nemění ji"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que devient un chewing-gum avalé ?",
+        "reponse": "Il ressort en quelques jours",
+        "fausses": ["Il reste sept ans", "Il bouche l’estomac"]
+      },
+      "en": {
+        "question": "What happens to swallowed chewing gum?",
+        "reponse": "It passes through in a few days",
+        "fausses": ["It stays for seven years", "It blocks the stomach"]
+      },
+      "cs": {
+        "question": "Co se stane se spolknutou žvýkačkou?",
+        "reponse": "Za pár dní odejde",
+        "fausses": ["Zůstane sedm let", "Ucpe žaludek"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel cycliste adoré des Français n’a jamais porté le maillot jaune du Tour ?",
+        "reponse": "Raymond Poulidor",
+        "fausses": ["Jacques Anquetil", "Bernard Hinault"]
+      },
+      "en": {
+        "question": "Which French cycling favourite never wore the Tour’s yellow jersey?",
+        "reponse": "Raymond Poulidor",
+        "fausses": ["Jacques Anquetil", "Bernard Hinault"]
+      },
+      "cs": {
+        "question": "Který oblíbený francouzský cyklista nikdy nevezl žlutý trikot Tour?",
+        "reponse": "Raymond Poulidor",
+        "fausses": ["Jacques Anquetil", "Bernard Hinault"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel joueur Zidane a-t-il frappé d’un coup de tête en finale en 2006 ?",
+        "reponse": "Marco Materazzi",
+        "fausses": ["Fabio Cannavaro", "Gennaro Gattuso"]
+      },
+      "en": {
+        "question": "Which player did Zidane headbutt in the 2006 final?",
+        "reponse": "Marco Materazzi",
+        "fausses": ["Fabio Cannavaro", "Gennaro Gattuso"]
+      },
+      "cs": {
+        "question": "Kterého hráče udeřil Zidane hlavou ve finále 2006?",
+        "reponse": "Marca Materazziho",
+        "fausses": ["Fabia Cannavara", "Gennara Gattusa"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de Coupes du monde Pelé a-t-il gagnées comme joueur ?",
+        "reponse": "Trois",
+        "fausses": ["Deux", "Quatre"],
+        "precision": "1958, 1962 et 1970."
+      },
+      "en": {
+        "question": "How many World Cups did Pelé win as a player?",
+        "reponse": "Three",
+        "fausses": ["Two", "Four"],
+        "precision": "1958, 1962 and 1970."
+      },
+      "cs": {
+        "question": "Kolik mistrovství světa vyhrál Pelé jako hráč?",
+        "reponse": "Tři",
+        "fausses": ["Dvě", "Čtyři"],
+        "precision": "1958, 1962 a 1970."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel livre est né en 1955 pour régler les disputes de pub ?",
+        "reponse": "Le Livre Guinness des records",
+        "fausses": ["Le Guide Michelin", "Le Bottin mondain"]
+      },
+      "en": {
+        "question": "Which book was created in 1955 to settle pub arguments?",
+        "reponse": "The Guinness Book of Records",
+        "fausses": ["The Michelin Guide", "Who’s Who"]
+      },
+      "cs": {
+        "question": "Která kniha vznikla v roce 1955, aby rozhodovala hospodské hádky?",
+        "reponse": "Guinnessova kniha rekordů",
+        "fausses": ["Průvodce Michelin", "Who’s Who"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel maire de Dijon a donné son nom au kir ?",
+        "reponse": "Félix Kir",
+        "fausses": ["Gaston Kir", "Robert Kir"],
+        "precision": "Il était aussi chanoine."
+      },
+      "en": {
+        "question": "Which mayor of Dijon gave his name to the kir?",
+        "reponse": "Félix Kir",
+        "fausses": ["Gaston Kir", "Robert Kir"],
+        "precision": "He was also a canon of the Church."
+      },
+      "cs": {
+        "question": "Který starosta Dijonu dal jméno koktejlu kir?",
+        "reponse": "Félix Kir",
+        "fausses": ["Gaston Kir", "Robert Kir"],
+        "precision": "Byl také kanovníkem."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quels ingrédients composent un Negroni ?",
+        "reponse": "Gin, vermouth rouge et Campari",
+        "fausses": ["Vodka, Aperol et prosecco", "Rhum, Cointreau et citron"]
+      },
+      "en": {
+        "question": "What goes into a Negroni?",
+        "reponse": "Gin, red vermouth and Campari",
+        "fausses": ["Vodka, Aperol and prosecco", "Rum, Cointreau and lemon"]
+      },
+      "cs": {
+        "question": "Z čeho se skládá Negroni?",
+        "reponse": "Gin, červený vermut a Campari",
+        "fausses": ["Vodka, Aperol a prosecco", "Rum, Cointreau a citron"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "En quelle année la loi bavaroise sur la pureté de la bière a-t-elle été adoptée ?",
+        "reponse": "1516",
+        "fausses": ["1648", "1810"]
+      },
+      "en": {
+        "question": "In which year was the Bavarian beer purity law passed?",
+        "reponse": "1516",
+        "fausses": ["1648", "1810"]
+      },
+      "cs": {
+        "question": "Ve kterém roce byl přijat bavorský zákon o čistotě piva?",
+        "reponse": "1516",
+        "fausses": ["1648", "1810"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien contient une bouteille de champagne appelée jéroboam ?",
+        "reponse": "3 litres",
+        "fausses": ["6 litres", "9 litres"]
+      },
+      "en": {
+        "question": "How much does a jeroboam of champagne hold?",
+        "reponse": "3 litres",
+        "fausses": ["6 litres", "9 litres"]
+      },
+      "cs": {
+        "question": "Kolik se vejde do lahve šampaňského zvané jeroboam?",
+        "reponse": "3 litry",
+        "fausses": ["6 litrů", "9 litrů"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel savant a publié des « Études sur la bière » en 1876 ?",
+        "reponse": "Louis Pasteur",
+        "fausses": ["Claude Bernard", "Robert Koch"]
+      },
+      "en": {
+        "question": "Which scientist published “Studies on Beer” in 1876?",
+        "reponse": "Louis Pasteur",
+        "fausses": ["Claude Bernard", "Robert Koch"]
+      },
+      "cs": {
+        "question": "Který vědec vydal v roce 1876 „Studie o pivu“?",
+        "reponse": "Louis Pasteur",
+        "fausses": ["Claude Bernard", "Robert Koch"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel café parisien a ouvert en 1686 ?",
+        "reponse": "Le Procope",
+        "fausses": ["Le Café de Flore", "Les Deux Magots"]
+      },
+      "en": {
+        "question": "Which Paris café opened in 1686?",
+        "reponse": "Le Procope",
+        "fausses": ["Café de Flore", "Les Deux Magots"]
+      },
+      "cs": {
+        "question": "Která pařížská kavárna byla otevřena v roce 1686?",
+        "reponse": "Le Procope",
+        "fausses": ["Café de Flore", "Les Deux Magots"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quelle ville est né le croissant moderne, sous le nom de Kipferl ?",
+        "reponse": "Vienne",
+        "fausses": ["Budapest", "Munich"]
+      },
+      "en": {
+        "question": "From which city’s “kipferl” does the croissant descend?",
+        "reponse": "Vienna",
+        "fausses": ["Budapest", "Munich"]
+      },
+      "cs": {
+        "question": "Ze kterého města pochází předchůdce croissantu zvaný Kipferl?",
+        "reponse": "Z Vídně",
+        "fausses": ["Z Budapešti", "Z Mnichova"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de temps a duré le match Isner-Mahut à Wimbledon en 2010 ?",
+        "reponse": "11 h 05",
+        "fausses": ["6 h 33", "8 h 20"]
+      },
+      "en": {
+        "question": "How long did the Isner–Mahut match last at Wimbledon in 2010?",
+        "reponse": "11 h 5 min",
+        "fausses": ["6 h 33 min", "8 h 20 min"]
+      },
+      "cs": {
+        "question": "Jak dlouho trval zápas Isner–Mahut ve Wimbledonu v roce 2010?",
+        "reponse": "11 h 5 min",
+        "fausses": ["6 h 33 min", "8 h 20 min"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est le record du monde du 100 mètres d’Usain Bolt ?",
+        "reponse": "9,58 s",
+        "fausses": ["9,69 s", "9,81 s"]
+      },
+      "en": {
+        "question": "What is Usain Bolt’s 100 metres world record?",
+        "reponse": "9.58 s",
+        "fausses": ["9.69 s", "9.81 s"]
+      },
+      "cs": {
+        "question": "Jaký je světový rekord Usaina Bolta na 100 metrů?",
+        "reponse": "9,58 s",
+        "fausses": ["9,69 s", "9,81 s"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Pour un botaniste, qu’est-ce qu’un bananier ?",
+        "reponse": "Une herbe géante",
+        "fausses": ["Un arbre", "Un cactus"]
+      },
+      "en": {
+        "question": "What is a banana plant to a botanist?",
+        "reponse": "A giant herb",
+        "fausses": ["A tree", "A cactus"]
+      },
+      "cs": {
+        "question": "Co je banánovník z pohledu botanika?",
+        "reponse": "Obří bylina",
+        "fausses": ["Strom", "Kaktus"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "À quelle température environ l’eau bout-elle au sommet de l’Everest ?",
+        "reponse": "70 °C",
+        "fausses": ["100 °C", "120 °C"]
+      },
+      "en": {
+        "question": "At about what temperature does water boil on top of Everest?",
+        "reponse": "70 °C",
+        "fausses": ["100 °C", "120 °C"]
+      },
+      "cs": {
+        "question": "Při jaké teplotě přibližně vře voda na vrcholu Everestu?",
+        "reponse": "70 °C",
+        "fausses": ["100 °C", "120 °C"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de combinaisons existe-t-il au Loto français (5 numéros sur 49 et 1 sur 10) ?",
+        "reponse": "Environ 19 millions",
+        "fausses": ["Environ 2 millions", "Environ 140 millions"]
+      },
+      "en": {
+        "question": "How many combinations are there in the French Loto (5 numbers from 49 and 1 from 10)?",
+        "reponse": "About 19 million",
+        "fausses": ["About 2 million", "About 140 million"]
+      },
+      "cs": {
+        "question": "Kolik kombinací má francouzské Loto (5 čísel ze 49 a 1 z 10)?",
+        "reponse": "Asi 19 milionů",
+        "fausses": ["Asi 2 miliony", "Asi 140 milionů"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel animal Éric Cantona a-t-il cité dans sa célèbre phrase sur un chalutier ?",
+        "reponse": "Les mouettes",
+        "fausses": ["Les pélicans", "Les cormorans"]
+      },
+      "en": {
+        "question": "Which birds did Éric Cantona mention in his famous line about a trawler?",
+        "reponse": "Seagulls",
+        "fausses": ["Pelicans", "Cormorants"]
+      },
+      "cs": {
+        "question": "Které ptáky zmínil Éric Cantona ve slavné větě o rybářské lodi?",
+        "reponse": "Racky",
+        "fausses": ["Pelikány", "Kormorány"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est le taux d’alcool autorisé au volant en République tchèque ?",
+        "reponse": "Zéro",
+        "fausses": ["0,5 g/l", "0,8 g/l"],
+        "precision": "En France, la limite générale est de 0,5 g/l."
+      },
+      "en": {
+        "question": "What is the drink-drive limit in the Czech Republic?",
+        "reponse": "Zero",
+        "fausses": ["0.5 g/l", "0.8 g/l"],
+        "precision": "In France, the general limit is 0.5 g/l."
+      },
+      "cs": {
+        "question": "Kolik alkoholu smí mít v krvi řidič v Česku?",
+        "reponse": "Nulu",
+        "fausses": ["0,5 promile", "0,8 promile"],
+        "precision": "Ve Francii je obecný limit 0,5 promile."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quelle bière la mousse descend-elle le long du verre, grâce à l’azote ?",
+        "reponse": "La Guinness",
+        "fausses": ["La Leffe", "La Corona"]
+      },
+      "en": {
+        "question": "In which beer do nitrogen bubbles seem to sink down the glass?",
+        "reponse": "Guinness",
+        "fausses": ["Leffe", "Corona"]
+      },
+      "cs": {
+        "question": "Ve kterém pivu bublinky dusíku zdánlivě klesají ke dnu?",
+        "reponse": "V Guinnessu",
+        "fausses": ["V Leffe", "V Coroně"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est le nom scientifique de la levure de bière ?",
+        "reponse": "Saccharomyces cerevisiae",
+        "fausses": ["Penicillium roqueforti", "Lactobacillus bulgaricus"]
+      },
+      "en": {
+        "question": "What is brewer’s yeast called in Latin?",
+        "reponse": "Saccharomyces cerevisiae",
+        "fausses": ["Penicillium roqueforti", "Lactobacillus bulgaricus"]
+      },
+      "cs": {
+        "question": "Jak se latinsky nazývají pivní kvasinky?",
+        "reponse": "Saccharomyces cerevisiae",
+        "fausses": ["Penicillium roqueforti", "Lactobacillus bulgaricus"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle série les amis se retrouvent-ils au bar MacLaren’s ?",
+        "reponse": "How I Met Your Mother",
+        "fausses": ["Friends", "The Big Bang Theory"]
+      },
+      "en": {
+        "question": "In which TV series do the friends meet at MacLaren’s pub?",
+        "reponse": "How I Met Your Mother",
+        "fausses": ["Friends", "The Big Bang Theory"]
+      },
+      "cs": {
+        "question": "Ve kterém seriálu se přátelé scházejí v baru MacLaren’s?",
+        "reponse": "Jak jsem poznal vaši matku",
+        "fausses": ["Přátelé", "Teorie velkého třesku"]
+      }
+    }
+  ]
+}

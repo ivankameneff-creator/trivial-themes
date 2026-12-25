@@ -31,17 +31,22 @@ function enLignes(nom) {
 // parts : [{ nom, couleur, icone }]
 export function grandCamembert(parts, echapper) {
   const angle = 360 / parts.length;
+  // Parts étroites : textes plus petits et plus près du bord.
+  const etroit = parts.length > 7;
+  const rayonTexte = etroit ? 120 : 110;
+  const tailleIcone = etroit ? 28 : 34;
+  const interligne = etroit ? 14 : 16;
   return parts.map(({ nom, couleur, icone }, i) => {
     const milieu = (i + 0.5) * angle;
-    const [x, y] = point(180, 110, milieu).map(Number);
+    const [x, y] = point(180, rayonTexte, milieu).map(Number);
     const [dx, dy] = point(0, 9, milieu);
     const lignes = enLignes(nom);
-    const haut = y - (36 + lignes.length * 16) / 2;
-    const texte = lignes.map((l, n) => `<tspan x="${x}" y="${haut + 50 + n * 16}">${echapper(l)}</tspan>`).join('');
+    const haut = y - (tailleIcone + 2 + lignes.length * interligne) / 2;
+    const texte = lignes.map((l, n) => `<tspan x="${x}" y="${haut + tailleIcone + interligne + n * interligne}">${echapper(l)}</tspan>`).join('');
     return `<g class="part" data-p="${i}" role="button" tabindex="0" aria-label="${echapper(nom)}" style="--n:${i};--dx:${dx}px;--dy:${dy}px">
       <path d="${secteur(180, 164, i * angle, (i + 1) * angle)}" fill="${couleur}"/>
-      <image href="${icone}" x="${x - 17}" y="${haut}" width="34" height="34"/>
-      <text>${texte}</text>
+      <image href="${icone}" x="${x - tailleIcone / 2}" y="${haut}" width="${tailleIcone}" height="${tailleIcone}"/>
+      <text${etroit ? ' class="etroit"' : ''}>${texte}</text>
     </g>`;
   }).join('');
 }

@@ -66,6 +66,7 @@ aside { display: grid; gap: 20px }
 .part { cursor: pointer; outline: none; transition: transform .35s var(--rebond) }
 .part path { stroke: #f7e8c4; stroke-width: 5; stroke-linejoin: round }
 .part text { fill: #fff; font: 700 14px/1 Figtree, system-ui, sans-serif; text-anchor: middle; pointer-events: none }
+.part text.etroit { font-size: 13px }
 .part image { pointer-events: none }
 .part:hover, .part:focus-visible, .part.vive { transform: translate(var(--dx), var(--dy)) }
 .part:focus-visible path { stroke: #ffb800 }
