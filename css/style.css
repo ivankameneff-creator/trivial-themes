@@ -1,0 +1,74 @@
+/* --t : couleur du thème affiché, changée par js/app.js */
+:root{color-scheme:light dark;--t:#2c7a3f;--card:light-dark(#fff,#1b1d22);--ink:light-dark(#17191d,#f4f2ec);--soft:light-dark(#eef0ea,#2b2e35);--mut:light-dark(#565b63,#b9bcc4);--or:#ffd23f}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--t);color:#fff;font:500 16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;transition:background .3s}
+main,header,footer{max-width:1080px;margin:auto;padding:0 16px}
+h1,h2,.q{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+button,input,select{font:inherit;min-height:44px;border-radius:12px;border:0;padding:8px 14px}
+button{font-weight:800;cursor:pointer}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* En-tête, langue et thèmes */
+header{padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(28px,5vw,42px)}
+#lv{background:#0004;color:#fff}
+#lv option{color:#111;background:#fff}
+#lg{display:flex;background:#0004;border-radius:12px}
+#lg button{background:none;color:#fff}
+#lg button[aria-pressed=true]{background:#fff;color:#17191d}
+#th{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px}
+#th button{background:#0004;color:#fff}
+#th button[aria-pressed=true]{background:#fff;color:#17191d}
+
+/* Carte de question */
+.play{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:760px){.play{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);color:var(--ink);border-radius:22px;overflow:hidden;box-shadow:0 10px 0 #0003}
+#art{display:block;width:100%;object-fit:cover;object-position:bottom;height:clamp(130px,24vw,230px)}
+.in{padding:18px 20px 22px}
+#meta{color:var(--mut);font-weight:700;font-size:14px}
+.q{font-size:clamp(23px,3.4vw,33px);line-height:1.18;margin:6px 0 16px}
+#opt{display:grid;gap:8px;list-style:none;padding:0;margin:0 0 14px}
+#opt li{background:var(--soft);border-radius:12px;padding:9px 14px;font-weight:700}
+#opt li.ok{background:var(--or);color:#17191d}
+#ans{background:var(--or);color:#17191d;border-radius:14px;padding:12px 16px;margin-bottom:14px}
+#ans b{font:400 26px/1.15 "Lilita One",Nunito,sans-serif;display:block}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.row button{flex:1 1 auto}
+.main{background:var(--t);color:#fff}
+.sec{background:var(--soft);color:var(--ink)}
+#who p{margin:0 0 8px;font-weight:800}
+[hidden]{display:none!important}
+
+/* Scores */
+.sc{background:#0003;border-radius:22px;padding:16px}
+.sc h2{font-size:24px}
+.sc p{margin:4px 0 12px;font-size:15px}
+.tm{background:var(--card);color:var(--ink);border-radius:14px;padding:10px 12px;margin-bottom:10px}
+.tm>div:first-child{display:flex;gap:6px;align-items:center}
+.tm input{flex:1;width:100%;background:none;color:inherit;font-weight:800;padding:0 4px;border-radius:8px}
+.tm strong{font:400 28px/1 "Lilita One",sans-serif}
+.tm .x{background:none;color:var(--mut);padding:0;width:44px}
+.pips{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;font-weight:700;color:var(--mut)}
+.pips span{display:flex;gap:3px;align-items:center}
+.pips i{width:13px;height:13px;border-radius:50%;border:2px solid var(--c)}
+.pips i.on{background:var(--c)}
+.sc .row button{background:#0004;color:#fff;font-size:15px}
+#win{background:var(--or);color:#17191d;border-radius:14px;padding:12px 16px;font-weight:800;margin-bottom:10px}
+
+/* Questions du joueur */
+.own{padding-block:36px 48px}
+.own h2{font-size:28px}
+.own>p{margin:6px 0 14px;max-width:60ch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+form label{font-weight:700;display:grid;gap:4px}
+form input{width:100%;background:var(--card);color:var(--ink)}
+form button{background:var(--or);color:#17191d;justify-self:start}
+.wide{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+#mine{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+#mine li{background:#0003;border-radius:12px;padding:6px 6px 6px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+#mine button{background:#0004;color:#fff}

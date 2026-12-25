@@ -1,0 +1,592 @@
+{
+  "nom": {
+    "fr": "République tchèque",
+    "en": "Czech Republic",
+    "cs": "Česko"
+  },
+  "couleur": "#17509a",
+  "image": "images/republique-tcheque.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle est la capitale de la République tchèque ?",
+        "reponse": "Prague",
+        "fausses": ["Brno", "Bratislava"]
+      },
+      "en": {
+        "question": "What is the capital of the Czech Republic?",
+        "reponse": "Prague",
+        "fausses": ["Brno", "Bratislava"]
+      },
+      "cs": {
+        "question": "Které město je hlavním městem České republiky?",
+        "reponse": "Praha",
+        "fausses": ["Brno", "Bratislava"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle monnaie utilise-t-on en République tchèque ?",
+        "reponse": "La couronne",
+        "fausses": ["L’euro", "Le zloty"]
+      },
+      "en": {
+        "question": "Which currency is used in the Czech Republic?",
+        "reponse": "The koruna",
+        "fausses": ["The euro", "The zloty"],
+        "precision": "It is also called the Czech crown."
+      },
+      "cs": {
+        "question": "Jakou měnou se platí v České republice?",
+        "reponse": "Korunou",
+        "fausses": ["Eurem", "Zlotým"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel pont orné de statues est le plus célèbre de Prague ?",
+        "reponse": "Le pont Charles",
+        "fausses": ["Le pont des Chaînes", "Le pont Venceslas"]
+      },
+      "en": {
+        "question": "Which statue-lined bridge is Prague’s most famous?",
+        "reponse": "Charles Bridge",
+        "fausses": ["Chain Bridge", "Wenceslas Bridge"]
+      },
+      "cs": {
+        "question": "Který pražský most zdobený sochami je nejslavnější?",
+        "reponse": "Karlův most",
+        "fausses": ["Most Legií", "Mánesův most"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle marque automobile tchèque appartient au groupe Volkswagen ?",
+        "reponse": "Škoda",
+        "fausses": ["Seat", "Dacia"]
+      },
+      "en": {
+        "question": "Which Czech car brand belongs to the Volkswagen Group?",
+        "reponse": "Škoda",
+        "fausses": ["Seat", "Dacia"]
+      },
+      "cs": {
+        "question": "Která česká automobilka patří do koncernu Volkswagen?",
+        "reponse": "Škoda",
+        "fausses": ["Tatra", "Praga"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel écrivain né à Prague a écrit « La Métamorphose » ?",
+        "reponse": "Franz Kafka",
+        "fausses": ["Stefan Zweig", "Milan Kundera"],
+        "precision": "Il écrivait en allemand."
+      },
+      "en": {
+        "question": "Which writer born in Prague wrote “The Metamorphosis”?",
+        "reponse": "Franz Kafka",
+        "fausses": ["Stefan Zweig", "Milan Kundera"],
+        "precision": "He wrote in German."
+      },
+      "cs": {
+        "question": "Který pražský rodák napsal „Proměnu“?",
+        "reponse": "Franz Kafka",
+        "fausses": ["Stefan Zweig", "Milan Kundera"],
+        "precision": "Psal německy."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle ville a donné son nom à la bière pils ?",
+        "reponse": "Plzeň",
+        "fausses": ["Olomouc", "Ostrava"],
+        "precision": "Pilsen, en français. La première date de 1842."
+      },
+      "en": {
+        "question": "Which city gave its name to pilsner beer?",
+        "reponse": "Plzeň",
+        "fausses": ["Olomouc", "Ostrava"],
+        "precision": "Pilsen, in English. The first one dates from 1842."
+      },
+      "cs": {
+        "question": "Ve kterém městě se vaří pivo Pilsner Urquell?",
+        "reponse": "V Plzni",
+        "fausses": ["V Olomouci", "V Ostravě"],
+        "precision": "První várka je z roku 1842."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel petit animal est le héros du dessin animé tchèque « Krtek » ?",
+        "reponse": "Une taupe",
+        "fausses": ["Un hérisson", "Une souris"],
+        "precision": "Créée par Zdeněk Miler."
+      },
+      "en": {
+        "question": "Which small animal is the hero of the Czech cartoon “Krtek”?",
+        "reponse": "A mole",
+        "fausses": ["A hedgehog", "A mouse"],
+        "precision": "Created by Zdeněk Miler."
+      },
+      "cs": {
+        "question": "Kdo vytvořil animovanou postavičku Krtka?",
+        "reponse": "Zdeněk Miler",
+        "fausses": ["Jiří Trnka", "Josef Lada"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Avec quel pays la République tchèque formait-elle un seul État jusqu’à fin 1992 ?",
+        "reponse": "La Slovaquie",
+        "fausses": ["La Pologne", "La Hongrie"]
+      },
+      "en": {
+        "question": "With which country did the Czech Republic form a single state until the end of 1992?",
+        "reponse": "Slovakia",
+        "fausses": ["Poland", "Hungary"]
+      },
+      "cs": {
+        "question": "Se kterou zemí tvořila Česká republika do konce roku 1992 jeden stát?",
+        "reponse": "Se Slovenskem",
+        "fausses": ["S Polskem", "S Maďarskem"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que signifie « ahoj » en tchèque ?",
+        "reponse": "Salut",
+        "fausses": ["Merci", "Santé"],
+        "precision": "Le mot sert à l’arrivée comme au départ."
+      },
+      "en": {
+        "question": "What does “ahoj” mean in Czech?",
+        "reponse": "Hi",
+        "fausses": ["Thank you", "Cheers"],
+        "precision": "It is used both for hello and goodbye."
+      },
+      "cs": {
+        "question": "Kterým pozdravem se v Česku tradičně zdraví vodáci?",
+        "reponse": "Ahoj",
+        "fausses": ["Servus", "Dobrý den"],
+        "precision": "Slovo pochází z řeči námořníků."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel poisson mange-t-on traditionnellement à Noël en République tchèque ?",
+        "reponse": "La carpe",
+        "fausses": ["Le saumon", "Le hareng"],
+        "precision": "Souvent panée, avec une salade de pommes de terre."
+      },
+      "en": {
+        "question": "Which fish is traditionally eaten at Christmas in the Czech Republic?",
+        "reponse": "Carp",
+        "fausses": ["Salmon", "Herring"],
+        "precision": "Often breaded, with potato salad."
+      },
+      "cs": {
+        "question": "Která ryba se v Česku tradičně jí na Štědrý den?",
+        "reponse": "Kapr",
+        "fausses": ["Losos", "Sleď"],
+        "precision": "Obvykle smažený, s bramborovým salátem."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle rivière traverse Prague ?",
+        "reponse": "La Vltava",
+        "fausses": ["Le Danube", "L’Oder"],
+        "precision": "La Moldau, en allemand."
+      },
+      "en": {
+        "question": "Which river runs through Prague?",
+        "reponse": "The Vltava",
+        "fausses": ["The Danube", "The Oder"],
+        "precision": "Also known as the Moldau, its German name."
+      },
+      "cs": {
+        "question": "Která řeka protéká Prahou?",
+        "reponse": "Vltava",
+        "fausses": ["Dunaj", "Odra"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui fut le premier président de la République tchèque ?",
+        "reponse": "Václav Havel",
+        "fausses": ["Václav Klaus", "Alexander Dubček"],
+        "precision": "Dramaturge et ancien dissident."
+      },
+      "en": {
+        "question": "Who was the first president of the Czech Republic?",
+        "reponse": "Václav Havel",
+        "fausses": ["Václav Klaus", "Alexander Dubček"],
+        "precision": "A playwright and former dissident."
+      },
+      "cs": {
+        "question": "Kdo byl prvním prezidentem České republiky?",
+        "reponse": "Václav Havel",
+        "fausses": ["Václav Klaus", "Alexander Dubček"],
+        "precision": "Dramatik a bývalý disident."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle est la deuxième ville du pays ?",
+        "reponse": "Brno",
+        "fausses": ["Ostrava", "Plzeň"]
+      },
+      "en": {
+        "question": "What is the country’s second-largest city?",
+        "reponse": "Brno",
+        "fausses": ["Ostrava", "Plzeň"]
+      },
+      "cs": {
+        "question": "Které město je v Česku druhé největší?",
+        "reponse": "Brno",
+        "fausses": ["Ostrava", "Plzeň"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de pays ont une frontière avec la République tchèque ?",
+        "reponse": "Quatre",
+        "fausses": ["Trois", "Cinq"],
+        "precision": "Allemagne, Pologne, Slovaquie et Autriche."
+      },
+      "en": {
+        "question": "How many countries border the Czech Republic?",
+        "reponse": "Four",
+        "fausses": ["Three", "Five"],
+        "precision": "Germany, Poland, Slovakia and Austria."
+      },
+      "cs": {
+        "question": "S kolika státy sousedí Česká republika?",
+        "reponse": "Se čtyřmi",
+        "fausses": ["Se třemi", "S pěti"],
+        "precision": "S Německem, Polskem, Slovenskem a Rakouskem."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel romancier a écrit « L’Insoutenable Légèreté de l’être » ?",
+        "reponse": "Milan Kundera",
+        "fausses": ["Bohumil Hrabal", "Jaroslav Hašek"]
+      },
+      "en": {
+        "question": "Which novelist wrote “The Unbearable Lightness of Being”?",
+        "reponse": "Milan Kundera",
+        "fausses": ["Bohumil Hrabal", "Jaroslav Hašek"]
+      },
+      "cs": {
+        "question": "Kdo napsal román „Nesnesitelná lehkost bytí“?",
+        "reponse": "Milan Kundera",
+        "fausses": ["Bohumil Hrabal", "Jaroslav Hašek"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel artiste tchèque a dessiné les affiches Art nouveau de Sarah Bernhardt ?",
+        "reponse": "Alfons Mucha",
+        "fausses": ["Gustav Klimt", "František Kupka"]
+      },
+      "en": {
+        "question": "Which Czech artist designed Sarah Bernhardt’s Art Nouveau posters?",
+        "reponse": "Alfons Mucha",
+        "fausses": ["Gustav Klimt", "František Kupka"]
+      },
+      "cs": {
+        "question": "Který český umělec navrhl secesní plakáty pro Sarah Bernhardtovou?",
+        "reponse": "Alfons Mucha",
+        "fausses": ["Gustav Klimt", "František Kupka"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel compositeur a écrit la « Symphonie du Nouveau Monde » ?",
+        "reponse": "Antonín Dvořák",
+        "fausses": ["Bedřich Smetana", "Leoš Janáček"]
+      },
+      "en": {
+        "question": "Which composer wrote the “New World Symphony”?",
+        "reponse": "Antonín Dvořák",
+        "fausses": ["Bedřich Smetana", "Leoš Janáček"]
+      },
+      "cs": {
+        "question": "Který skladatel napsal „Novosvětskou“ symfonii?",
+        "reponse": "Antonín Dvořák",
+        "fausses": ["Bedřich Smetana", "Leoš Janáček"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel nom porte la révolution pacifique de novembre 1989 ?",
+        "reponse": "La révolution de Velours",
+        "fausses": ["La révolution des Œillets", "La révolution orange"]
+      },
+      "en": {
+        "question": "What is the peaceful revolution of November 1989 called?",
+        "reponse": "The Velvet Revolution",
+        "fausses": ["The Carnation Revolution", "The Orange Revolution"]
+      },
+      "cs": {
+        "question": "Jak se říká pokojné revoluci z listopadu 1989?",
+        "reponse": "Sametová revoluce",
+        "fausses": ["Karafiátová revoluce", "Oranžová revoluce"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "En quelle année les chars du pacte de Varsovie ont-ils mis fin au Printemps de Prague ?",
+        "reponse": "1968",
+        "fausses": ["1956", "1981"]
+      },
+      "en": {
+        "question": "In which year did Warsaw Pact tanks end the Prague Spring?",
+        "reponse": "1968",
+        "fausses": ["1956", "1981"]
+      },
+      "cs": {
+        "question": "Ve kterém roce ukončily tanky Varšavské smlouvy pražské jaro?",
+        "reponse": "1968",
+        "fausses": ["1956", "1981"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "En quelle année le pays est-il entré dans l’Union européenne ?",
+        "reponse": "2004",
+        "fausses": ["1995", "2007"]
+      },
+      "en": {
+        "question": "In which year did the country join the European Union?",
+        "reponse": "2004",
+        "fausses": ["1995", "2007"]
+      },
+      "cs": {
+        "question": "Ve kterém roce vstoupilo Česko do Evropské unie?",
+        "reponse": "2004",
+        "fausses": ["1995", "2007"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle célèbre bataille de Napoléon s’est déroulée près de Brno ?",
+        "reponse": "Austerlitz",
+        "fausses": ["Iéna", "Wagram"],
+        "precision": "La ville s’appelle aujourd’hui Slavkov."
+      },
+      "en": {
+        "question": "Which famous Napoleonic battle took place near Brno?",
+        "reponse": "Austerlitz",
+        "fausses": ["Jena", "Wagram"],
+        "precision": "The town is now called Slavkov."
+      },
+      "cs": {
+        "question": "Která slavná Napoleonova bitva se odehrála nedaleko Brna?",
+        "reponse": "Bitva u Slavkova",
+        "fausses": ["Bitva u Jeny", "Bitva u Wagramu"],
+        "precision": "Ve světě ji znají pod německým jménem Austerlitz."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel réalisateur né en Tchécoslovaquie a signé « Amadeus » ?",
+        "reponse": "Miloš Forman",
+        "fausses": ["Roman Polanski", "Jiří Menzel"],
+        "precision": "Il l’a en grande partie tourné à Prague."
+      },
+      "en": {
+        "question": "Which director born in Czechoslovakia made “Amadeus”?",
+        "reponse": "Miloš Forman",
+        "fausses": ["Roman Polanski", "Jiří Menzel"],
+        "precision": "He shot much of it in Prague."
+      },
+      "cs": {
+        "question": "Který režisér narozený v Československu natočil film „Amadeus“?",
+        "reponse": "Miloš Forman",
+        "fausses": ["Roman Polański", "Jiří Menzel"],
+        "precision": "Z velké části ho točil v Praze."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel mot universel vient d’une pièce de Karel Čapek ?",
+        "reponse": "Robot",
+        "fausses": ["Laser", "Bunker"],
+        "precision": "Dans « R.U.R. », pièce de 1920. L’idée du mot vient de son frère Josef."
+      },
+      "en": {
+        "question": "Which universal word comes from a play by Karel Čapek?",
+        "reponse": "Robot",
+        "fausses": ["Laser", "Bunker"],
+        "precision": "From “R.U.R.”, a 1920 play. His brother Josef suggested the word."
+      },
+      "cs": {
+        "question": "Které světově rozšířené slovo pochází z hry Karla Čapka?",
+        "reponse": "Robot",
+        "fausses": ["Laser", "Bunkr"],
+        "precision": "Z „R.U.R.“, hry z roku 1920. Slovo mu poradil bratr Josef."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel réformateur tchèque a été brûlé à Constance en 1415 ?",
+        "reponse": "Jan Hus",
+        "fausses": ["Jan Žižka", "Comenius"]
+      },
+      "en": {
+        "question": "Which Czech reformer was burned at the stake in Constance in 1415?",
+        "reponse": "Jan Hus",
+        "fausses": ["Jan Žižka", "Comenius"]
+      },
+      "cs": {
+        "question": "Který český reformátor byl v roce 1415 upálen v Kostnici?",
+        "reponse": "Jan Hus",
+        "fausses": ["Jan Žižka", "Jan Amos Komenský"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle guerre a suivi la défenestration de Prague de 1618 ?",
+        "reponse": "La guerre de Trente Ans",
+        "fausses": ["La guerre de Sept Ans", "La guerre de Cent Ans"]
+      },
+      "en": {
+        "question": "Which war followed the 1618 Defenestration of Prague?",
+        "reponse": "The Thirty Years’ War",
+        "fausses": ["The Seven Years’ War", "The Hundred Years’ War"]
+      },
+      "cs": {
+        "question": "Která válka následovala po pražské defenestraci v roce 1618?",
+        "reponse": "Třicetiletá válka",
+        "fausses": ["Sedmiletá válka", "Stoletá válka"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est le plus haut sommet du pays ?",
+        "reponse": "La Sněžka",
+        "fausses": ["Le Praděd", "Le Říp"],
+        "precision": "1 603 mètres, à la frontière polonaise."
+      },
+      "en": {
+        "question": "What is the country’s highest mountain?",
+        "reponse": "Sněžka",
+        "fausses": ["Praděd", "Říp"],
+        "precision": "1,603 metres, on the Polish border."
+      },
+      "cs": {
+        "question": "Která hora je v Česku nejvyšší?",
+        "reponse": "Sněžka",
+        "fausses": ["Praděd", "Říp"],
+        "precision": "1 603 metrů, na hranici s Polskem."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel coureur a gagné trois médailles d’or aux Jeux d’Helsinki en 1952 ?",
+        "reponse": "Emil Zátopek",
+        "fausses": ["Paavo Nurmi", "Alain Mimoun"],
+        "precision": "5 000 m, 10 000 m et marathon."
+      },
+      "en": {
+        "question": "Which runner won three gold medals at the 1952 Helsinki Olympics?",
+        "reponse": "Emil Zátopek",
+        "fausses": ["Paavo Nurmi", "Alain Mimoun"],
+        "precision": "5,000 m, 10,000 m and marathon."
+      },
+      "cs": {
+        "question": "Který běžec získal tři zlaté medaile na olympiádě v Helsinkách v roce 1952?",
+        "reponse": "Emil Zátopek",
+        "fausses": ["Paavo Nurmi", "Alain Mimoun"],
+        "precision": "Na 5 000 m, 10 000 m a v maratonu."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel moine de Brno a découvert les lois de l’hérédité grâce à des pois ?",
+        "reponse": "Gregor Mendel",
+        "fausses": ["Otto Wichterle", "Ernst Mach"]
+      },
+      "en": {
+        "question": "Which Brno friar discovered the laws of heredity using peas?",
+        "reponse": "Gregor Mendel",
+        "fausses": ["Otto Wichterle", "Ernst Mach"]
+      },
+      "cs": {
+        "question": "Který brněnský mnich objevil díky hrachu zákony dědičnosti?",
+        "reponse": "Gregor Mendel",
+        "fausses": ["Otto Wichterle", "Ernst Mach"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle ville possède un ossuaire décoré de dizaines de milliers d’os humains ?",
+        "reponse": "Kutná Hora",
+        "fausses": ["Český Krumlov", "Karlovy Vary"],
+        "precision": "Dans le quartier de Sedlec."
+      },
+      "en": {
+        "question": "Which town has an ossuary decorated with tens of thousands of human bones?",
+        "reponse": "Kutná Hora",
+        "fausses": ["Český Krumlov", "Karlovy Vary"],
+        "precision": "In the Sedlec district."
+      },
+      "cs": {
+        "question": "Ve kterém městě je kostnice vyzdobená kostmi desítek tisíc lidí?",
+        "reponse": "V Kutné Hoře",
+        "fausses": ["V Českém Krumlově", "V Karlových Varech"],
+        "precision": "Ve čtvrti Sedlec."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel footballeur tchèque a reçu le Ballon d’or 2003 ?",
+        "reponse": "Pavel Nedvěd",
+        "fausses": ["Petr Čech", "Karel Poborský"]
+      },
+      "en": {
+        "question": "Which Czech footballer won the 2003 Ballon d’Or?",
+        "reponse": "Pavel Nedvěd",
+        "fausses": ["Petr Čech", "Karel Poborský"]
+      },
+      "cs": {
+        "question": "Který český fotbalista získal Zlatý míč za rok 2003?",
+        "reponse": "Pavel Nedvěd",
+        "fausses": ["Petr Čech", "Karel Poborský"]
+      }
+    }
+  ]
+}

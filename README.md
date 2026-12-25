@@ -1,20 +1,69 @@
 # trivial-themes
 
 Jeu de questions de culture générale à jouer en équipes, seul ou avec un plateau.
+Il existe en français, en anglais et en tchèque.
 
-- **5 thèmes, 150 questions :** Campagne, Films, République tchèque, Noël, LFI
-- **3 langues :** français, anglais, tchèque
-- **3 niveaux**, propositions à choix multiple, scores par équipe
-- Ajout de vos propres questions, enregistrées dans le navigateur
+## Organisation
 
-## Utilisation
+| Chemin | Contenu |
+| --- | --- |
+| `index.html` | la page |
+| `css/style.css` | l'apparence |
+| `js/app.js` | le jeu : pioche, scores, affichage |
+| `js/donnees.js` | le chargement des fichiers de `data/` |
+| `js/etat.js` | la partie enregistrée dans le navigateur |
+| `data/themes.json` | la liste des thèmes, dans l'ordre d'affichage |
+| `data/themes/*.json` | les questions, un fichier par thème |
+| `data/interface.json` | les textes des boutons, par langue |
+| `images/*.svg` | l'illustration de chaque thème |
+| `scripts/verifier.mjs` | le contrôle des fichiers de questions |
 
-Ouvrez `index.html` dans un navigateur. Il n'y a rien à installer.
+## Lancer le site sur son ordinateur
 
-## Modifier les questions
+Le site lit ses questions dans des fichiers séparés : ouvrir `index.html` d'un double-clic ne suffit pas.
+Lancez un petit serveur dans le dossier, puis ouvrez <http://localhost:8000> :
 
-Les questions sont dans `index.html` : `RAW` (français), `EN` (anglais) et `CS` (tchèque).
-Une question par ligne, dans le même ordre pour les trois langues :
+```sh
+python3 -m http.server
+```
 
-- français : `niveau|question|réponse|fausse 1|fausse 2|précision`
-- anglais et tchèque : `question|réponse|fausse 1|fausse 2|précision`
+Il n'y a rien à installer ni à compiler. GitHub Pages peut servir le dépôt tel quel.
+
+## Ajouter ou corriger une question
+
+Ouvrez le fichier du thème dans `data/themes/`. Chaque question a cette forme :
+
+```json
+{
+  "niveau": 1,
+  "fr": {
+    "question": "Quel arbre produit des glands ?",
+    "reponse": "Le chêne",
+    "fausses": ["Le hêtre", "Le frêne"],
+    "precision": "Le hêtre, lui, donne des faînes."
+  },
+  "en": { "question": "…", "reponse": "…", "fausses": ["…", "…"] },
+  "cs": { "question": "…", "reponse": "…", "fausses": ["…", "…"] }
+}
+```
+
+`niveau` vaut 1 (facile), 2 (moyen) ou 3 (difficile). `precision` est facultatif.
+
+Avant d'envoyer vos changements, vérifiez les fichiers (avec [Node.js](https://nodejs.org)) :
+
+```sh
+node scripts/verifier.mjs
+```
+
+## Ajouter un thème
+
+1. Créez `data/themes/mon-theme.json` sur le modèle d'un thème existant, avec `nom`, `couleur`, `image` et `questions`.
+2. Ajoutez `"mon-theme"` dans `data/themes.json`.
+3. Mettez une illustration de 700 × 240 dans `images/`, ou utilisez `images/autre.svg`.
+
+Évitez de changer le nom français d'un thème : il sert à retrouver les points des parties déjà enregistrées.
+
+## Ajouter une langue
+
+1. Ajoutez un bloc dans `data/interface.json` : son bouton apparaîtra tout seul.
+2. Ajoutez la même langue dans `nom` et dans chaque question de `data/themes/`.

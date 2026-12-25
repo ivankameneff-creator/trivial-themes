@@ -1,0 +1,597 @@
+{
+  "nom": {
+    "fr": "Noël",
+    "en": "Christmas",
+    "cs": "Vánoce"
+  },
+  "couleur": "#8f5310",
+  "image": "images/noel.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Combien de rennes tirent le traîneau du père Noël, sans compter Rudolphe ?",
+        "reponse": "Huit",
+        "fausses": ["Six", "Dix"]
+      },
+      "en": {
+        "question": "How many reindeer pull Santa’s sleigh, not counting Rudolph?",
+        "reponse": "Eight",
+        "fausses": ["Six", "Ten"]
+      },
+      "cs": {
+        "question": "Kolik sobů táhne Santovy saně, když nepočítáme Rudolfa?",
+        "reponse": "Osm",
+        "fausses": ["Šest", "Deset"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quelle couleur est le nez du renne Rudolphe ?",
+        "reponse": "Rouge",
+        "fausses": ["Noir", "Bleu"]
+      },
+      "en": {
+        "question": "What colour is Rudolph the reindeer’s nose?",
+        "reponse": "Red",
+        "fausses": ["Black", "Blue"]
+      },
+      "cs": {
+        "question": "Jakou barvu má nos soba Rudolfa?",
+        "reponse": "Červenou",
+        "fausses": ["Černou", "Modrou"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel gâteau roulé termine souvent le repas de Noël en France ?",
+        "reponse": "La bûche",
+        "fausses": ["La galette", "Le kouglof"]
+      },
+      "en": {
+        "question": "Which rolled cake often ends Christmas dinner in France?",
+        "reponse": "The Yule log",
+        "fausses": ["The king cake", "The kouglof"]
+      },
+      "cs": {
+        "question": "Která rolovaná sladkost často uzavírá vánoční večeři ve Francii?",
+        "reponse": "Vánoční poleno",
+        "fausses": ["Tříkrálový koláč", "Bábovka"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quelle ville naît Jésus, selon les Évangiles ?",
+        "reponse": "Bethléem",
+        "fausses": ["Nazareth", "Jérusalem"]
+      },
+      "en": {
+        "question": "In which town was Jesus born, according to the Gospels?",
+        "reponse": "Bethlehem",
+        "fausses": ["Nazareth", "Jerusalem"]
+      },
+      "cs": {
+        "question": "Ve kterém městě se podle evangelií narodil Ježíš?",
+        "reponse": "V Betlémě",
+        "fausses": ["V Nazaretu", "V Jeruzalémě"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Sous quelle plante s’embrasse-t-on pour porter bonheur ?",
+        "reponse": "Le gui",
+        "fausses": ["Le houx", "Le lierre"]
+      },
+      "en": {
+        "question": "Under which plant do people kiss for good luck?",
+        "reponse": "Mistletoe",
+        "fausses": ["Holly", "Ivy"]
+      },
+      "cs": {
+        "question": "Pod kterou rostlinou se lidé líbají pro štěstí?",
+        "reponse": "Pod jmelím",
+        "fausses": ["Pod cesmínou", "Pod břečťanem"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel calendrier compte les jours du 1er au 24 décembre ?",
+        "reponse": "Le calendrier de l’avent",
+        "fausses": ["Le calendrier lunaire", "Le calendrier julien"]
+      },
+      "en": {
+        "question": "Which calendar counts the days from 1 to 24 December?",
+        "reponse": "The Advent calendar",
+        "fausses": ["The lunar calendar", "The Julian calendar"]
+      },
+      "cs": {
+        "question": "Který kalendář odpočítává dny od 1. do 24. prosince?",
+        "reponse": "Adventní kalendář",
+        "fausses": ["Lunární kalendář", "Juliánský kalendář"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quels animaux entourent traditionnellement l’Enfant Jésus dans la crèche ?",
+        "reponse": "Le bœuf et l’âne",
+        "fausses": ["Le cheval et le chien", "La chèvre et le coq"]
+      },
+      "en": {
+        "question": "Which animals traditionally surround baby Jesus in the manger?",
+        "reponse": "The ox and the donkey",
+        "fausses": ["The horse and the dog", "The goat and the rooster"]
+      },
+      "cs": {
+        "question": "Která zvířata tradičně stojí v betlému u Ježíška?",
+        "reponse": "Vůl a osel",
+        "fausses": ["Kůň a pes", "Koza a kohout"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment s’appelle le personnage vert qui veut voler Noël ?",
+        "reponse": "Le Grinch",
+        "fausses": ["Scrooge", "Krampus"],
+        "precision": "Il est né dans un livre du Dr. Seuss."
+      },
+      "en": {
+        "question": "What is the name of the green character who wants to steal Christmas?",
+        "reponse": "The Grinch",
+        "fausses": ["Scrooge", "Krampus"],
+        "precision": "He first appeared in a Dr. Seuss book."
+      },
+      "cs": {
+        "question": "Jak se jmenuje zelená postava, která chce ukrást Vánoce?",
+        "reponse": "Grinch",
+        "fausses": ["Scrooge", "Krampus"],
+        "precision": "Poprvé se objevil v knize Dr. Seusse."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment dit-on « Joyeux Noël » en espagnol ?",
+        "reponse": "Feliz Navidad",
+        "fausses": ["Buon Natale", "Frohe Weihnachten"]
+      },
+      "en": {
+        "question": "How do you say “Merry Christmas” in Spanish?",
+        "reponse": "Feliz Navidad",
+        "fausses": ["Buon Natale", "Frohe Weihnachten"]
+      },
+      "cs": {
+        "question": "Jak se španělsky řekne „Veselé Vánoce“?",
+        "reponse": "Feliz Navidad",
+        "fausses": ["Buon Natale", "Frohe Weihnachten"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel jour fête-t-on la Saint-Nicolas ?",
+        "reponse": "Le 6 décembre",
+        "fausses": ["Le 13 décembre", "Le 26 décembre"]
+      },
+      "en": {
+        "question": "On which day is St Nicholas’ Day celebrated?",
+        "reponse": "6 December",
+        "fausses": ["13 December", "26 December"]
+      },
+      "cs": {
+        "question": "Kdy má svátek svatý Mikuláš?",
+        "reponse": "6. prosince",
+        "fausses": ["13. prosince", "26. prosince"],
+        "precision": "V Česku chodí Mikuláš už večer 5. prosince."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment appelle-t-on les petits personnages en argile des crèches de Provence ?",
+        "reponse": "Les santons",
+        "fausses": ["Les lutins", "Les marottes"],
+        "precision": "Le mot vient du provençal « santoun », petit saint."
+      },
+      "en": {
+        "question": "What are the small clay figures in Provençal nativity scenes called?",
+        "reponse": "Santons",
+        "fausses": ["Elves", "Puppets"],
+        "precision": "From the Provençal “santoun”, meaning little saint."
+      },
+      "cs": {
+        "question": "Jak se říká hliněným figurkám v provensálských betlémech?",
+        "reponse": "Santony",
+        "fausses": ["Skřítci", "Marionety"],
+        "precision": "Z provensálského „santoun“, malý svatý."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de desserts compte la tradition du Noël provençal ?",
+        "reponse": "13",
+        "fausses": ["7", "12"],
+        "precision": "Comme Jésus et les douze apôtres à la Cène."
+      },
+      "en": {
+        "question": "How many desserts are there in a traditional Provençal Christmas?",
+        "reponse": "13",
+        "fausses": ["7", "12"],
+        "precision": "Like Jesus and the twelve apostles at the Last Supper."
+      },
+      "cs": {
+        "question": "Kolik dezertů patří k tradičním Vánocům v Provence?",
+        "reponse": "13",
+        "fausses": ["7", "12"],
+        "precision": "Jako Ježíš a dvanáct apoštolů při poslední večeři."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quels présents les Rois mages apportent-ils ?",
+        "reponse": "L’or, l’encens et la myrrhe",
+        "fausses": ["L’or, l’argent et le bronze", "Le miel, le blé et l’huile"]
+      },
+      "en": {
+        "question": "Which gifts do the Three Wise Men bring?",
+        "reponse": "Gold, frankincense and myrrh",
+        "fausses": ["Gold, silver and bronze", "Honey, wheat and oil"]
+      },
+      "cs": {
+        "question": "Jaké dary přinášejí Tři králové?",
+        "reponse": "Zlato, kadidlo a myrhu",
+        "fausses": ["Zlato, stříbro a bronz", "Med, obilí a olej"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a écrit « Un chant de Noël » ?",
+        "reponse": "Charles Dickens",
+        "fausses": ["Oscar Wilde", "Lewis Carroll"],
+        "precision": "Publié en 1843."
+      },
+      "en": {
+        "question": "Who wrote “A Christmas Carol”?",
+        "reponse": "Charles Dickens",
+        "fausses": ["Oscar Wilde", "Lewis Carroll"],
+        "precision": "Published in 1843."
+      },
+      "cs": {
+        "question": "Kdo napsal „Vánoční koledu“?",
+        "reponse": "Charles Dickens",
+        "fausses": ["Oscar Wilde", "Lewis Carroll"],
+        "precision": "Vyšla v roce 1843."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment s’appelle le vieil avare de « Un chant de Noël » ?",
+        "reponse": "Ebenezer Scrooge",
+        "fausses": ["Oliver Twist", "Jacob Marley"],
+        "precision": "Marley est son ancien associé, devenu fantôme."
+      },
+      "en": {
+        "question": "What is the name of the old miser in “A Christmas Carol”?",
+        "reponse": "Ebenezer Scrooge",
+        "fausses": ["Oliver Twist", "Jacob Marley"],
+        "precision": "Marley is his former partner, now a ghost."
+      },
+      "cs": {
+        "question": "Jak se jmenuje starý lakomec z „Vánoční koledy“?",
+        "reponse": "Ebenezer Scrooge",
+        "fausses": ["Oliver Twist", "Jacob Marley"],
+        "precision": "Marley je jeho bývalý společník, teď už duch."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville française organise le « Christkindelsmärik » ?",
+        "reponse": "Strasbourg",
+        "fausses": ["Lille", "Annecy"],
+        "precision": "Son marché de Noël remonte à 1570."
+      },
+      "en": {
+        "question": "Which French city hosts the “Christkindelsmärik”?",
+        "reponse": "Strasbourg",
+        "fausses": ["Lille", "Annecy"],
+        "precision": "Its Christmas market dates back to 1570."
+      },
+      "cs": {
+        "question": "Ve kterém francouzském městě se koná trh „Christkindelsmärik“?",
+        "reponse": "Ve Štrasburku",
+        "fausses": ["V Lille", "V Annecy"],
+        "precision": "Vánoční trh tam má tradici od roku 1570."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "De quel pays vient le panettone ?",
+        "reponse": "L’Italie",
+        "fausses": ["L’Espagne", "Le Portugal"],
+        "precision": "C’est une spécialité de Milan."
+      },
+      "en": {
+        "question": "Which country does panettone come from?",
+        "reponse": "Italy",
+        "fausses": ["Spain", "Portugal"],
+        "precision": "It is a speciality of Milan."
+      },
+      "cs": {
+        "question": "Ze které země pochází panettone?",
+        "reponse": "Z Itálie",
+        "fausses": ["Ze Španělska", "Z Portugalska"],
+        "precision": "Je to milánská specialita."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a composé le ballet « Casse-Noisette » ?",
+        "reponse": "Tchaïkovski",
+        "fausses": ["Prokofiev", "Stravinsky"],
+        "precision": "Créé à Saint-Pétersbourg en 1892."
+      },
+      "en": {
+        "question": "Who composed the ballet “The Nutcracker”?",
+        "reponse": "Tchaikovsky",
+        "fausses": ["Prokofiev", "Stravinsky"],
+        "precision": "First performed in Saint Petersburg in 1892."
+      },
+      "cs": {
+        "question": "Kdo složil balet „Louskáček“?",
+        "reponse": "Čajkovskij",
+        "fausses": ["Prokofjev", "Stravinskij"],
+        "precision": "Premiéru měl v Petrohradě v roce 1892."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quel pays se trouve Rovaniemi, « ville officielle du père Noël » ?",
+        "reponse": "La Finlande",
+        "fausses": ["La Norvège", "L’Islande"],
+        "precision": "En Laponie, près du cercle polaire."
+      },
+      "en": {
+        "question": "In which country is Rovaniemi, the “official hometown of Santa Claus”?",
+        "reponse": "Finland",
+        "fausses": ["Norway", "Iceland"],
+        "precision": "In Lapland, near the Arctic Circle."
+      },
+      "cs": {
+        "question": "Ve které zemi leží Rovaniemi, „oficiální město Santa Clause“?",
+        "reponse": "Ve Finsku",
+        "fausses": ["V Norsku", "Na Islandu"],
+        "precision": "V Laponsku, poblíž polárního kruhu."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle langue a été écrit à l’origine le chant « Douce nuit, sainte nuit » ?",
+        "reponse": "L’allemand",
+        "fausses": ["L’anglais", "Le latin"],
+        "precision": "« Stille Nacht », chanté pour la première fois en Autriche en 1818."
+      },
+      "en": {
+        "question": "In which language was the carol “Silent Night” originally written?",
+        "reponse": "German",
+        "fausses": ["English", "Latin"],
+        "precision": "“Stille Nacht” was first sung in Austria in 1818."
+      },
+      "cs": {
+        "question": "V jakém jazyce byla původně napsána koleda „Tichá noc“?",
+        "reponse": "V němčině",
+        "fausses": ["V angličtině", "V latině"],
+        "precision": "„Stille Nacht“ poprvé zazněla v Rakousku v roce 1818."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel pays offre chaque année un grand sapin à la ville de Londres ?",
+        "reponse": "La Norvège",
+        "fausses": ["Le Canada", "La Suède"],
+        "precision": "En remerciement de l’aide reçue pendant la Seconde Guerre mondiale."
+      },
+      "en": {
+        "question": "Which country gives London a large Christmas tree every year?",
+        "reponse": "Norway",
+        "fausses": ["Canada", "Sweden"],
+        "precision": "In thanks for help during the Second World War."
+      },
+      "cs": {
+        "question": "Která země každý rok daruje Londýnu velký vánoční strom?",
+        "reponse": "Norsko",
+        "fausses": ["Kanada", "Švédsko"],
+        "precision": "Jako poděkování za pomoc za druhé světové války."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment appelle-t-on le 26 décembre au Royaume-Uni ?",
+        "reponse": "Boxing Day",
+        "fausses": ["Bank Day", "Black Friday"]
+      },
+      "en": {
+        "question": "What is 26 December called in the United Kingdom?",
+        "reponse": "Boxing Day",
+        "fausses": ["Bank Day", "Black Friday"]
+      },
+      "cs": {
+        "question": "Jak se ve Spojeném království říká 26. prosinci?",
+        "reponse": "Boxing Day",
+        "fausses": ["Bank Day", "Black Friday"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle créature cornue accompagne saint Nicolas dans les Alpes autrichiennes ?",
+        "reponse": "Krampus",
+        "fausses": ["Le père Fouettard", "Belsnickel"]
+      },
+      "en": {
+        "question": "Which horned creature accompanies St Nicholas in the Austrian Alps?",
+        "reponse": "Krampus",
+        "fausses": ["Père Fouettard", "Belsnickel"]
+      },
+      "cs": {
+        "question": "Které rohaté stvoření doprovází svatého Mikuláše v rakouských Alpách?",
+        "reponse": "Krampus",
+        "fausses": ["Père Fouettard", "Belsnickel"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle vieille femme apporte des cadeaux aux enfants italiens à l’Épiphanie ?",
+        "reponse": "La Befana",
+        "fausses": ["La Strega", "La Colombina"]
+      },
+      "en": {
+        "question": "Which old woman brings gifts to Italian children at Epiphany?",
+        "reponse": "La Befana",
+        "fausses": ["La Strega", "La Colombina"]
+      },
+      "cs": {
+        "question": "Která stařena nosí italským dětem dárky na Tři krále?",
+        "reponse": "La Befana",
+        "fausses": ["La Strega", "La Colombina"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quelle ville saint Nicolas était-il évêque ?",
+        "reponse": "Myre",
+        "fausses": ["Antioche", "Éphèse"],
+        "precision": "Dans l’actuelle Turquie."
+      },
+      "en": {
+        "question": "Of which city was St Nicholas the bishop?",
+        "reponse": "Myra",
+        "fausses": ["Antioch", "Ephesus"],
+        "precision": "In present-day Turkey."
+      },
+      "cs": {
+        "question": "Ve kterém městě byl svatý Mikuláš biskupem?",
+        "reponse": "V Myře",
+        "fausses": ["V Antiochii", "V Efesu"],
+        "precision": "V dnešním Turecku."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle plante mexicaine est appelée « étoile de Noël » ?",
+        "reponse": "Le poinsettia",
+        "fausses": ["L’hellébore", "L’amaryllis"],
+        "precision": "L’hellébore, elle, est la « rose de Noël »."
+      },
+      "en": {
+        "question": "Which Mexican plant is known in French as the “Christmas star”?",
+        "reponse": "The poinsettia",
+        "fausses": ["The hellebore", "The amaryllis"],
+        "precision": "The hellebore is the “Christmas rose”."
+      },
+      "cs": {
+        "question": "Která rostlina původem z Mexika se nazývá „vánoční hvězda“?",
+        "reponse": "Pryšec nádherný",
+        "fausses": ["Čemeřice", "Hvězdník"],
+        "precision": "Říká se jí také poinsettie."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel jour la plupart des orthodoxes russes célèbrent-ils Noël ?",
+        "reponse": "Le 7 janvier",
+        "fausses": ["Le 6 janvier", "Le 14 janvier"],
+        "precision": "C’est le 25 décembre du calendrier julien."
+      },
+      "en": {
+        "question": "On which day do most Russian Orthodox Christians celebrate Christmas?",
+        "reponse": "7 January",
+        "fausses": ["6 January", "14 January"],
+        "precision": "It is 25 December in the Julian calendar."
+      },
+      "cs": {
+        "question": "Který den slaví Vánoce většina ruských pravoslavných věřících?",
+        "reponse": "7. ledna",
+        "fausses": ["6. ledna", "14. ledna"],
+        "precision": "Je to 25. prosinec podle juliánského kalendáře."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel océan abrite l’île Christmas, territoire australien ?",
+        "reponse": "L’océan Indien",
+        "fausses": ["L’océan Pacifique", "L’océan Atlantique"],
+        "precision": "Un navire anglais l’a nommée le jour de Noël 1643."
+      },
+      "en": {
+        "question": "In which ocean is Christmas Island, an Australian territory?",
+        "reponse": "The Indian Ocean",
+        "fausses": ["The Pacific Ocean", "The Atlantic Ocean"],
+        "precision": "An English ship named it on Christmas Day 1643."
+      },
+      "cs": {
+        "question": "Ve kterém oceánu leží Vánoční ostrov, australské území?",
+        "reponse": "V Indickém",
+        "fausses": ["V Tichém", "V Atlantském"],
+        "precision": "Anglická loď ho pojmenovala na Boží hod vánoční 1643."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel roi a été couronné empereur à Rome le jour de Noël de l’an 800 ?",
+        "reponse": "Charlemagne",
+        "fausses": ["Clovis", "Hugues Capet"]
+      },
+      "en": {
+        "question": "Which king was crowned emperor in Rome on Christmas Day in the year 800?",
+        "reponse": "Charlemagne",
+        "fausses": ["Clovis", "Hugh Capet"]
+      },
+      "cs": {
+        "question": "Který král byl na Boží hod vánoční roku 800 v Římě korunován císařem?",
+        "reponse": "Karel Veliký",
+        "fausses": ["Chlodvík", "Hugo Kapet"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel saint a organisé une célèbre crèche vivante à Greccio, en 1223 ?",
+        "reponse": "François d’Assise",
+        "fausses": ["Antoine de Padoue", "Benoît de Nursie"]
+      },
+      "en": {
+        "question": "Which saint organised a famous live nativity scene in Greccio in 1223?",
+        "reponse": "Francis of Assisi",
+        "fausses": ["Anthony of Padua", "Benedict of Nursia"]
+      },
+      "cs": {
+        "question": "Který světec uspořádal v roce 1223 slavný živý betlém v Grecciu?",
+        "reponse": "František z Assisi",
+        "fausses": ["Antonín z Padovy", "Benedikt z Nursie"]
+      }
+    }
+  ]
+}

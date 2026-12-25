@@ -1,0 +1,612 @@
+{
+  "nom": {
+    "fr": "LFI",
+    "en": "LFI",
+    "cs": "LFI"
+  },
+  "couleur": "#6b3fa0",
+  "image": "images/lfi.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que signifie le sigle LFI ?",
+        "reponse": "La France insoumise",
+        "fausses": ["La France indépendante", "La Force insoumise"]
+      },
+      "en": {
+        "question": "What does LFI stand for?",
+        "reponse": "La France insoumise",
+        "fausses": ["La France indépendante", "La Force insoumise"],
+        "precision": "It is often translated as “France Unbowed”."
+      },
+      "cs": {
+        "question": "Co znamená zkratka francouzské strany LFI?",
+        "reponse": "La France insoumise",
+        "fausses": ["La France indépendante", "La Force insoumise"],
+        "precision": "Česky Nepodrobená Francie."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a fondé La France insoumise ?",
+        "reponse": "Jean-Luc Mélenchon",
+        "fausses": ["Olivier Besancenot", "Benoît Hamon"]
+      },
+      "en": {
+        "question": "Who founded La France insoumise?",
+        "reponse": "Jean-Luc Mélenchon",
+        "fausses": ["Olivier Besancenot", "Benoît Hamon"]
+      },
+      "cs": {
+        "question": "Kdo založil hnutí La France insoumise?",
+        "reponse": "Jean-Luc Mélenchon",
+        "fausses": ["Olivier Besancenot", "Benoît Hamon"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "En quelle année le mouvement a-t-il été lancé ?",
+        "reponse": "2016",
+        "fausses": ["2012", "2019"],
+        "precision": "Le 10 février."
+      },
+      "en": {
+        "question": "In which year was the movement launched?",
+        "reponse": "2016",
+        "fausses": ["2012", "2019"],
+        "precision": "On 10 February."
+      },
+      "cs": {
+        "question": "Ve kterém roce hnutí vzniklo?",
+        "reponse": "2016",
+        "fausses": ["2012", "2019"],
+        "precision": "10. února."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle lettre grecque sert de symbole au mouvement ?",
+        "reponse": "Phi",
+        "fausses": ["Oméga", "Delta"],
+        "precision": "Phi se prononce comme les initiales « FI »."
+      },
+      "en": {
+        "question": "Which Greek letter is the movement’s symbol?",
+        "reponse": "Phi",
+        "fausses": ["Omega", "Delta"],
+        "precision": "Phi sounds like the initials “FI” in French."
+      },
+      "cs": {
+        "question": "Které řecké písmeno je symbolem hnutí?",
+        "reponse": "Fí",
+        "fausses": ["Omega", "Delta"],
+        "precision": "Zní stejně jako francouzské iniciály „FI“."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment s’appelle le programme de La France insoumise ?",
+        "reponse": "L’Avenir en commun",
+        "fausses": ["Le Changement, c’est maintenant", "La France en ordre"]
+      },
+      "en": {
+        "question": "What is the LFI manifesto called?",
+        "reponse": "L’Avenir en commun",
+        "fausses": ["Le Changement, c’est maintenant", "La France en ordre"],
+        "precision": "It means “A Shared Future”."
+      },
+      "cs": {
+        "question": "Jak se jmenuje program LFI?",
+        "reponse": "L’Avenir en commun",
+        "fausses": ["Le Changement, c’est maintenant", "La France en ordre"],
+        "precision": "Česky „Společná budoucnost“."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À quelle élection présidentielle Jean-Luc Mélenchon s’est-il présenté pour la première fois ?",
+        "reponse": "2012",
+        "fausses": ["2007", "2017"],
+        "precision": "C’était pour le Front de gauche, avant la création de LFI."
+      },
+      "en": {
+        "question": "In which presidential election did Jean-Luc Mélenchon first stand?",
+        "reponse": "2012",
+        "fausses": ["2007", "2017"],
+        "precision": "For the Left Front, before LFI was created."
+      },
+      "cs": {
+        "question": "Ve kterých prezidentských volbách kandidoval Jean-Luc Mélenchon poprvé?",
+        "reponse": "2012",
+        "fausses": ["2007", "2017"],
+        "precision": "Za Levou frontu, ještě před vznikem LFI."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment s’appelle l’alliance de gauche formée pour les législatives de 2024 ?",
+        "reponse": "Le Nouveau Front populaire",
+        "fausses": ["La Gauche plurielle", "Le Cartel des gauches"]
+      },
+      "en": {
+        "question": "What was the left-wing alliance formed for the 2024 French parliamentary elections called?",
+        "reponse": "The New Popular Front",
+        "fausses": ["The Plural Left", "The Left-wing Cartel"]
+      },
+      "cs": {
+        "question": "Jak se jmenovala levicová aliance pro francouzské parlamentní volby 2024?",
+        "reponse": "Nová lidová fronta",
+        "fausses": ["Pluralitní levice", "Kartel levice"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle technologie Jean-Luc Mélenchon a-t-il utilisée pour un double meeting en février 2017 ?",
+        "reponse": "L’hologramme",
+        "fausses": ["La réalité virtuelle", "Le drone"],
+        "precision": "Il était à Lyon, son image à Aubervilliers."
+      },
+      "en": {
+        "question": "Which technology did Jean-Luc Mélenchon use for a double rally in February 2017?",
+        "reponse": "A hologram",
+        "fausses": ["Virtual reality", "A drone"],
+        "precision": "He was in Lyon, his image in Aubervilliers."
+      },
+      "cs": {
+        "question": "Jakou technologii použil Jean-Luc Mélenchon v únoru 2017 pro dvojí mítink?",
+        "reponse": "Hologram",
+        "fausses": ["Virtuální realitu", "Dron"],
+        "precision": "On byl v Lyonu, jeho obraz v Aubervilliers."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle place Jean-Luc Mélenchon a-t-il obtenue au premier tour de la présidentielle de 2022 ?",
+        "reponse": "Troisième",
+        "fausses": ["Deuxième", "Quatrième"],
+        "precision": "Derrière Emmanuel Macron et Marine Le Pen."
+      },
+      "en": {
+        "question": "Where did Jean-Luc Mélenchon finish in the first round of the 2022 presidential election?",
+        "reponse": "Third",
+        "fausses": ["Second", "Fourth"],
+        "precision": "Behind Emmanuel Macron and Marine Le Pen."
+      },
+      "cs": {
+        "question": "Kolikátý skončil Jean-Luc Mélenchon v prvním kole prezidentských voleb 2022?",
+        "reponse": "Třetí",
+        "fausses": ["Druhý", "Čtvrtý"],
+        "precision": "Za Emmanuelem Macronem a Marine Le Penovou."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui conduisait la liste LFI aux européennes de 2019 et de 2024 ?",
+        "reponse": "Manon Aubry",
+        "fausses": ["Mathilde Panot", "Clémence Guetté"]
+      },
+      "en": {
+        "question": "Who led the LFI list in the 2019 and 2024 European elections?",
+        "reponse": "Manon Aubry",
+        "fausses": ["Mathilde Panot", "Clémence Guetté"]
+      },
+      "cs": {
+        "question": "Kdo vedl kandidátku LFI v evropských volbách 2019 a 2024?",
+        "reponse": "Manon Aubryová",
+        "fausses": ["Mathilde Panotová", "Clémence Guettéová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Que signifie le sigle NUPES ?",
+        "reponse": "Nouvelle Union populaire écologique et sociale",
+        "fausses": ["Nouvelle Union pour l’égalité sociale", "Nation unie pour l’Europe sociale"],
+        "precision": "L’alliance a été formée en mai 2022."
+      },
+      "en": {
+        "question": "What was the left-wing alliance formed in May 2022 called for short?",
+        "reponse": "NUPES",
+        "fausses": ["NFP", "PCF"],
+        "precision": "It stands for New Ecological and Social People’s Union, in French."
+      },
+      "cs": {
+        "question": "Jakou zkratku měla levicová aliance založená v květnu 2022?",
+        "reponse": "NUPES",
+        "fausses": ["NFP", "PCF"],
+        "precision": "Francouzsky Nová lidová ekologická a sociální unie."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel pourcentage Jean-Luc Mélenchon a-t-il obtenu au premier tour en 2022 ?",
+        "reponse": "21,95 %",
+        "fausses": ["19,58 %", "24,30 %"],
+        "precision": "19,58 % était son score de 2017."
+      },
+      "en": {
+        "question": "What share of the vote did Jean-Luc Mélenchon win in the first round in 2022?",
+        "reponse": "21.95%",
+        "fausses": ["19.58%", "24.30%"],
+        "precision": "19.58% was his 2017 score."
+      },
+      "cs": {
+        "question": "Kolik procent získal Jean-Luc Mélenchon v prvním kole v roce 2022?",
+        "reponse": "21,95 %",
+        "fausses": ["19,58 %", "24,30 %"],
+        "precision": "19,58 % získal v roce 2017."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de députés comptait le premier groupe LFI à l’Assemblée, en 2017 ?",
+        "reponse": "17",
+        "fausses": ["35", "75"]
+      },
+      "en": {
+        "question": "How many MPs were in the first LFI group in the National Assembly, in 2017?",
+        "reponse": "17",
+        "fausses": ["35", "75"]
+      },
+      "cs": {
+        "question": "Kolik poslanců měla první skupina LFI v Národním shromáždění v roce 2017?",
+        "reponse": "17",
+        "fausses": ["35", "75"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a succédé à Jean-Luc Mélenchon à la tête du groupe à l’Assemblée en octobre 2021 ?",
+        "reponse": "Mathilde Panot",
+        "fausses": ["Éric Coquerel", "Alexis Corbière"]
+      },
+      "en": {
+        "question": "Who took over from Jean-Luc Mélenchon as head of the National Assembly group in October 2021?",
+        "reponse": "Mathilde Panot",
+        "fausses": ["Éric Coquerel", "Alexis Corbière"]
+      },
+      "cs": {
+        "question": "Kdo v říjnu 2021 vystřídal Mélenchona v čele poslanecké skupiny?",
+        "reponse": "Mathilde Panotová",
+        "fausses": ["Éric Coquerel", "Alexis Corbière"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle commission de l’Assemblée Éric Coquerel préside-t-il à partir de juin 2022 ?",
+        "reponse": "Les finances",
+        "fausses": ["Les lois", "La défense"],
+        "precision": "Ce poste revient à un groupe d’opposition."
+      },
+      "en": {
+        "question": "Which National Assembly committee has Éric Coquerel chaired since June 2022?",
+        "reponse": "Finance",
+        "fausses": ["Law", "Defence"],
+        "precision": "The post goes to an opposition group."
+      },
+      "cs": {
+        "question": "Kterému výboru Národního shromáždění předsedá od června 2022 Éric Coquerel?",
+        "reponse": "Finančnímu",
+        "fausses": ["Právnímu", "Obrannému"],
+        "precision": "Tato funkce připadá opoziční skupině."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville de Seine-Saint-Denis LFI a-t-elle gagnée dès le premier tour des municipales de 2026 ?",
+        "reponse": "Saint-Denis",
+        "fausses": ["Montreuil", "Bobigny"],
+        "precision": "Avec Bally Bagayoko."
+      },
+      "en": {
+        "question": "Which town in Seine-Saint-Denis did LFI win in the first round of the 2026 local elections?",
+        "reponse": "Saint-Denis",
+        "fausses": ["Montreuil", "Bobigny"],
+        "precision": "With Bally Bagayoko."
+      },
+      "cs": {
+        "question": "Které město v departementu Seine-Saint-Denis vyhrála LFI už v prvním kole komunálních voleb 2026?",
+        "reponse": "Saint-Denis",
+        "fausses": ["Montreuil", "Bobigny"],
+        "precision": "S kandidátem Ballym Bagayokem."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville du Nord David Guiraud a-t-il remportée aux municipales de 2026 ?",
+        "reponse": "Roubaix",
+        "fausses": ["Lille", "Tourcoing"]
+      },
+      "en": {
+        "question": "Which northern French town did David Guiraud win in the 2026 local elections?",
+        "reponse": "Roubaix",
+        "fausses": ["Lille", "Tourcoing"]
+      },
+      "cs": {
+        "question": "Ve kterém městě na severu Francie vyhrál komunální volby 2026 David Guiraud?",
+        "reponse": "V Roubaix",
+        "fausses": ["V Lille", "V Tourcoingu"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien d’eurodéputés LFI ont été élus en 2024 ?",
+        "reponse": "9",
+        "fausses": ["6", "13"],
+        "precision": "Ils étaient 6 en 2019."
+      },
+      "en": {
+        "question": "How many LFI members were elected to the European Parliament in 2024?",
+        "reponse": "9",
+        "fausses": ["6", "13"],
+        "precision": "There were 6 in 2019."
+      },
+      "cs": {
+        "question": "Kolik europoslanců LFI bylo zvoleno v roce 2024?",
+        "reponse": "9",
+        "fausses": ["6", "13"],
+        "precision": "V roce 2019 jich bylo 6."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Sur quelle chaîne Jean-Luc Mélenchon a-t-il annoncé, en mai 2026, sa candidature pour 2027 ?",
+        "reponse": "TF1",
+        "fausses": ["France 2", "BFM TV"],
+        "precision": "C’est sa quatrième candidature."
+      },
+      "en": {
+        "question": "On which TV channel did Jean-Luc Mélenchon announce, in May 2026, that he would stand in 2027?",
+        "reponse": "TF1",
+        "fausses": ["France 2", "BFM TV"],
+        "precision": "It is his fourth bid."
+      },
+      "cs": {
+        "question": "Na které televizi oznámil Jean-Luc Mélenchon v květnu 2026 kandidaturu pro rok 2027?",
+        "reponse": "TF1",
+        "fausses": ["France 2", "BFM TV"],
+        "precision": "Je to jeho čtvrtá kandidatura."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment s’appellent les universités d’été de La France insoumise ?",
+        "reponse": "Les Amfis",
+        "fausses": ["Les Estivales", "Le Campus"],
+        "precision": "Un mot-valise tiré d’« amphis d’été » et de « LFI »."
+      },
+      "en": {
+        "question": "What are the LFI summer conferences called?",
+        "reponse": "Les Amfis",
+        "fausses": ["Les Estivales", "Le Campus"],
+        "precision": "A blend of the French for “summer lecture halls” and “LFI”."
+      },
+      "cs": {
+        "question": "Jak se jmenuje letní univerzita LFI?",
+        "reponse": "Les Amfis",
+        "fausses": ["Les Estivales", "Le Campus"],
+        "precision": "Spojení francouzských slov pro „letní posluchárny“ a „LFI“."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel auteur du XVIe siècle a donné son nom à l’institut de réflexion de LFI ?",
+        "reponse": "La Boétie",
+        "fausses": ["Montaigne", "Rabelais"],
+        "precision": "Il a écrit le « Discours de la servitude volontaire »."
+      },
+      "en": {
+        "question": "Which 16th-century author gave his name to the LFI think tank?",
+        "reponse": "La Boétie",
+        "fausses": ["Montaigne", "Rabelais"],
+        "precision": "He wrote the “Discourse on Voluntary Servitude”."
+      },
+      "cs": {
+        "question": "Který autor ze 16. století dal jméno institutu LFI?",
+        "reponse": "La Boétie",
+        "fausses": ["Montaigne", "Rabelais"],
+        "precision": "Napsal „Rozpravu o dobrovolném otroctví“."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle ville étrangère Jean-Luc Mélenchon est-il né en 1951 ?",
+        "reponse": "Tanger",
+        "fausses": ["Alger", "Tunis"]
+      },
+      "en": {
+        "question": "In which city outside France was Jean-Luc Mélenchon born in 1951?",
+        "reponse": "Tangier",
+        "fausses": ["Algiers", "Tunis"]
+      },
+      "cs": {
+        "question": "Ve kterém městě mimo Francii se Jean-Luc Mélenchon v roce 1951 narodil?",
+        "reponse": "V Tangeru",
+        "fausses": ["V Alžíru", "V Tunisu"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel parti Jean-Luc Mélenchon a-t-il quitté en 2008 ?",
+        "reponse": "Le Parti socialiste",
+        "fausses": ["Le Parti communiste", "Les Verts"],
+        "precision": "Il a ensuite cofondé le Parti de gauche."
+      },
+      "en": {
+        "question": "Which party did Jean-Luc Mélenchon leave in 2008?",
+        "reponse": "The Socialist Party",
+        "fausses": ["The Communist Party", "The Greens"],
+        "precision": "He then co-founded the Left Party."
+      },
+      "cs": {
+        "question": "Kterou stranu Jean-Luc Mélenchon v roce 2008 opustil?",
+        "reponse": "Socialistickou stranu",
+        "fausses": ["Komunistickou stranu", "Zelené"],
+        "precision": "Poté spoluzaložil Stranu levice."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel portefeuille Jean-Luc Mélenchon a-t-il eu dans le gouvernement Jospin, de 2000 à 2002 ?",
+        "reponse": "L’enseignement professionnel",
+        "fausses": ["La culture", "Le logement"],
+        "precision": "Il était ministre délégué."
+      },
+      "en": {
+        "question": "Which portfolio did Jean-Luc Mélenchon hold in the Jospin government, from 2000 to 2002?",
+        "reponse": "Vocational education",
+        "fausses": ["Culture", "Housing"],
+        "precision": "He was a junior minister."
+      },
+      "cs": {
+        "question": "Jakou oblast měl Jean-Luc Mélenchon na starosti v Jospinově vládě v letech 2000 až 2002?",
+        "reponse": "Odborné školství",
+        "fausses": ["Kulturu", "Bydlení"],
+        "precision": "Byl pověřeným ministrem."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a été coordinateur de LFI entre 2019 et 2022 ?",
+        "reponse": "Adrien Quatennens",
+        "fausses": ["Manuel Bompard", "Éric Coquerel"],
+        "precision": "Manuel Bompard l’a été avant et après lui."
+      },
+      "en": {
+        "question": "Who was LFI coordinator between 2019 and 2022?",
+        "reponse": "Adrien Quatennens",
+        "fausses": ["Manuel Bompard", "Éric Coquerel"],
+        "precision": "Manuel Bompard held the role before and after him."
+      },
+      "cs": {
+        "question": "Kdo byl koordinátorem LFI v letech 2019 až 2022?",
+        "reponse": "Adrien Quatennens",
+        "fausses": ["Manuel Bompard", "Éric Coquerel"],
+        "precision": "Manuel Bompard zastával funkci před ním i po něm."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans laquelle de ces grandes villes LFI, qui espérait gagner, a-t-elle échoué au second tour des municipales de 2026 ?",
+        "reponse": "Toulouse",
+        "fausses": ["Nantes", "Rennes"],
+        "precision": "Le mouvement a aussi échoué à Limoges."
+      },
+      "en": {
+        "question": "In which of these big cities did LFI, hoping to win, lose in the second round of the 2026 local elections?",
+        "reponse": "Toulouse",
+        "fausses": ["Nantes", "Rennes"],
+        "precision": "The movement also lost in Limoges."
+      },
+      "cs": {
+        "question": "Ve kterém z těchto velkých měst LFI doufala ve vítězství, ale prohrála ve druhém kole komunálních voleb 2026?",
+        "reponse": "V Toulouse",
+        "fausses": ["V Nantes", "V Rennes"],
+        "precision": "Hnutí neuspělo ani v Limoges."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans quel département se trouve Châteauneuf-sur-Isère, où se tient l’université d’été ?",
+        "reponse": "La Drôme",
+        "fausses": ["L’Isère", "L’Ardèche"]
+      },
+      "en": {
+        "question": "In which French department is Châteauneuf-sur-Isère, home of the summer conference?",
+        "reponse": "Drôme",
+        "fausses": ["Isère", "Ardèche"]
+      },
+      "cs": {
+        "question": "Ve kterém departementu leží Châteauneuf-sur-Isère, kde se koná letní univerzita?",
+        "reponse": "Drôme",
+        "fausses": ["Isère", "Ardèche"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel score LFI a-t-elle obtenu aux européennes de 2019 ?",
+        "reponse": "6,31 %",
+        "fausses": ["9,89 %", "13,48 %"],
+        "precision": "9,89 % est son score de 2024."
+      },
+      "en": {
+        "question": "What share of the vote did LFI win in the 2019 European elections?",
+        "reponse": "6.31%",
+        "fausses": ["9.89%", "13.48%"],
+        "precision": "9.89% is its 2024 score."
+      },
+      "cs": {
+        "question": "Kolik procent získala LFI v evropských volbách 2019?",
+        "reponse": "6,31 %",
+        "fausses": ["9,89 %", "13,48 %"],
+        "precision": "9,89 % získala v roce 2024."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel groupe Manon Aubry copréside-t-elle au Parlement européen à partir de 2019 ?",
+        "reponse": "La Gauche",
+        "fausses": ["Les Verts", "Les Socialistes et démocrates"]
+      },
+      "en": {
+        "question": "Which European Parliament group has Manon Aubry co-chaired since 2019?",
+        "reponse": "The Left",
+        "fausses": ["The Greens", "Socialists and Democrats"]
+      },
+      "cs": {
+        "question": "Které skupině v Evropském parlamentu spolupředsedá od roku 2019 Manon Aubryová?",
+        "reponse": "Levici",
+        "fausses": ["Zeleným", "Socialistům a demokratům"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Près de quelle ville s’est tenue la convention d’octobre 2016 qui a adopté le programme ?",
+        "reponse": "Lille",
+        "fausses": ["Marseille", "Toulouse"],
+        "precision": "À Saint-André-lez-Lille. Une partie des participants était tirée au sort."
+      },
+      "en": {
+        "question": "Near which city was the October 2016 convention that adopted the manifesto held?",
+        "reponse": "Lille",
+        "fausses": ["Marseille", "Toulouse"],
+        "precision": "In Saint-André-lez-Lille. Some of those attending were chosen by lot."
+      },
+      "cs": {
+        "question": "U kterého města se v říjnu 2016 konal sjezd, který přijal program?",
+        "reponse": "U Lille",
+        "fausses": ["U Marseille", "U Toulouse"],
+        "precision": "V Saint-André-lez-Lille. Část účastníků byla vylosována."
+      }
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "nom": {
+    "fr": "Films",
+    "en": "Films",
+    "cs": "Filmy"
+  },
+  "couleur": "#b3202c",
+  "image": "images/films.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a réalisé « Titanic » ?",
+        "reponse": "James Cameron",
+        "fausses": ["Steven Spielberg", "Ridley Scott"],
+        "precision": "Sorti en 1997."
+      },
+      "en": {
+        "question": "Who directed “Titanic”?",
+        "reponse": "James Cameron",
+        "fausses": ["Steven Spielberg", "Ridley Scott"],
+        "precision": "Released in 1997."
+      },
+      "cs": {
+        "question": "Kdo režíroval „Titanic“?",
+        "reponse": "James Cameron",
+        "fausses": ["Steven Spielberg", "Ridley Scott"],
+        "precision": "Do kin přišel v roce 1997."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle actrice incarne Amélie Poulain ?",
+        "reponse": "Audrey Tautou",
+        "fausses": ["Marion Cotillard", "Mélanie Laurent"]
+      },
+      "en": {
+        "question": "Which actress plays Amélie Poulain in “Amélie”?",
+        "reponse": "Audrey Tautou",
+        "fausses": ["Marion Cotillard", "Mélanie Laurent"]
+      },
+      "cs": {
+        "question": "Která herečka hraje hlavní roli ve filmu „Amélie z Montmartru“?",
+        "reponse": "Audrey Tautou",
+        "fausses": ["Marion Cotillard", "Mélanie Laurent"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle voiture sert de machine à voyager dans le temps dans « Retour vers le futur » ?",
+        "reponse": "Une DeLorean",
+        "fausses": ["Une Mustang", "Une Corvette"]
+      },
+      "en": {
+        "question": "Which car is the time machine in “Back to the Future”?",
+        "reponse": "A DeLorean",
+        "fausses": ["A Mustang", "A Corvette"]
+      },
+      "cs": {
+        "question": "Které auto slouží jako stroj času v „Návratu do budoucnosti“?",
+        "reponse": "DeLorean",
+        "fausses": ["Mustang", "Corvette"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel film de 2011 réunit François Cluzet et Omar Sy ?",
+        "reponse": "Intouchables",
+        "fausses": ["Samba", "Les Petits Mouchoirs"]
+      },
+      "en": {
+        "question": "Which 2011 French film stars François Cluzet and Omar Sy?",
+        "reponse": "The Intouchables",
+        "fausses": ["Samba", "Little White Lies"]
+      },
+      "cs": {
+        "question": "Ve kterém francouzském filmu z roku 2011 hrají François Cluzet a Omar Sy?",
+        "reponse": "Nedotknutelní",
+        "fausses": ["Samba", "Taxi"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelle construction en allumettes fait la fierté de François Pignon dans « Le Dîner de cons » ?",
+        "reponse": "La tour Eiffel",
+        "fausses": ["Notre-Dame", "Le Mont-Saint-Michel"],
+        "precision": "346 422 allumettes, précise-t-il."
+      },
+      "en": {
+        "question": "Which matchstick model is François Pignon proud of in “Le Dîner de cons”?",
+        "reponse": "The Eiffel Tower",
+        "fausses": ["Notre-Dame", "Mont-Saint-Michel"],
+        "precision": "He used 346,422 matches, he says."
+      },
+      "cs": {
+        "question": "Kterou stavbou ze sirek se chlubí François Pignon ve filmu „Blbec k večeři“?",
+        "reponse": "Eiffelovou věží",
+        "fausses": ["Chrámem Notre-Dame", "Mont-Saint-Michel"],
+        "precision": "Použil na ni prý 346 422 sirek."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Dans quelle ville du Nord se passe « Bienvenue chez les Ch’tis » ?",
+        "reponse": "Bergues",
+        "fausses": ["Roubaix", "Cassel"]
+      },
+      "en": {
+        "question": "In which northern French town is “Welcome to the Sticks” set?",
+        "reponse": "Bergues",
+        "fausses": ["Roubaix", "Cassel"]
+      },
+      "cs": {
+        "question": "Ve kterém městě na severu Francie se odehrává „Vítejte u Ch’tisů“?",
+        "reponse": "Bergues",
+        "fausses": ["Roubaix", "Cassel"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Où la famille de Kevin part-elle en vacances dans « Maman, j’ai raté l’avion ! » ?",
+        "reponse": "À Paris",
+        "fausses": ["À Londres", "À Rome"]
+      },
+      "en": {
+        "question": "Where does Kevin’s family go on holiday in “Home Alone”?",
+        "reponse": "Paris",
+        "fausses": ["London", "Rome"]
+      },
+      "cs": {
+        "question": "Kam odletí Kevinova rodina na Vánoce ve filmu „Sám doma“?",
+        "reponse": "Do Paříže",
+        "fausses": ["Do Londýna", "Do Říma"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "De quelle couleur est la pilule que choisit Neo dans « Matrix » ?",
+        "reponse": "Rouge",
+        "fausses": ["Bleue", "Verte"]
+      },
+      "en": {
+        "question": "What colour is the pill Neo chooses in “The Matrix”?",
+        "reponse": "Red",
+        "fausses": ["Blue", "Green"]
+      },
+      "cs": {
+        "question": "Jakou barvu má pilulka, kterou si Neo vybere v „Matrixu“?",
+        "reponse": "Červenou",
+        "fausses": ["Modrou", "Zelenou"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel acteur joue Forrest Gump ?",
+        "reponse": "Tom Hanks",
+        "fausses": ["Tom Cruise", "Robin Williams"]
+      },
+      "en": {
+        "question": "Which actor plays Forrest Gump?",
+        "reponse": "Tom Hanks",
+        "fausses": ["Tom Cruise", "Robin Williams"]
+      },
+      "cs": {
+        "question": "Který herec hraje Forresta Gumpa?",
+        "reponse": "Tom Hanks",
+        "fausses": ["Tom Cruise", "Robin Williams"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel duo comique porte « La Grande Vadrouille » ?",
+        "reponse": "Bourvil et Louis de Funès",
+        "fausses": ["Fernandel et Gabin", "Laurel et Hardy"]
+      },
+      "en": {
+        "question": "Which comic duo stars in “La Grande Vadrouille”?",
+        "reponse": "Bourvil and Louis de Funès",
+        "fausses": ["Fernandel and Gabin", "Laurel and Hardy"]
+      },
+      "cs": {
+        "question": "Která komická dvojice hraje ve „Velkém flámu“?",
+        "reponse": "Bourvil a Louis de Funès",
+        "fausses": ["Fernandel a Gabin", "Laurel a Hardy"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a réalisé « Le Voyage de Chihiro » ?",
+        "reponse": "Hayao Miyazaki",
+        "fausses": ["Isao Takahata", "Akira Kurosawa"]
+      },
+      "en": {
+        "question": "Who directed “Spirited Away”?",
+        "reponse": "Hayao Miyazaki",
+        "fausses": ["Isao Takahata", "Akira Kurosawa"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Cestu do fantazie“?",
+        "reponse": "Hajao Mijazaki",
+        "fausses": ["Isao Takahata", "Akira Kurosawa"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a mis en scène « La Grande Vadrouille » ?",
+        "reponse": "Gérard Oury",
+        "fausses": ["Claude Zidi", "Yves Robert"]
+      },
+      "en": {
+        "question": "Who directed “La Grande Vadrouille”?",
+        "reponse": "Gérard Oury",
+        "fausses": ["Claude Zidi", "Yves Robert"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Velký flám“?",
+        "reponse": "Gérard Oury",
+        "fausses": ["Claude Zidi", "Yves Robert"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel cinéaste a adapté « Shining » de Stephen King en 1980 ?",
+        "reponse": "Stanley Kubrick",
+        "fausses": ["Brian De Palma", "John Carpenter"],
+        "precision": "King n’a pas aimé le film."
+      },
+      "en": {
+        "question": "Which director adapted Stephen King’s “The Shining” in 1980?",
+        "reponse": "Stanley Kubrick",
+        "fausses": ["Brian De Palma", "John Carpenter"],
+        "precision": "King disliked the film."
+      },
+      "cs": {
+        "question": "Který režisér v roce 1980 zfilmoval „Osvícení“ Stephena Kinga?",
+        "reponse": "Stanley Kubrick",
+        "fausses": ["Brian De Palma", "John Carpenter"],
+        "precision": "Kingovi se film nelíbil."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle réalisatrice a reçu la Palme d’or 2023 pour « Anatomie d’une chute » ?",
+        "reponse": "Justine Triet",
+        "fausses": ["Julia Ducournau", "Céline Sciamma"]
+      },
+      "en": {
+        "question": "Which director won the 2023 Palme d’Or for “Anatomy of a Fall”?",
+        "reponse": "Justine Triet",
+        "fausses": ["Julia Ducournau", "Céline Sciamma"]
+      },
+      "cs": {
+        "question": "Která režisérka získala Zlatou palmu 2023 za „Anatomii pádu“?",
+        "reponse": "Justine Triet",
+        "fausses": ["Julia Ducournau", "Céline Sciamma"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel film français muet a reçu l’Oscar du meilleur film en 2012 ?",
+        "reponse": "The Artist",
+        "fausses": ["Hugo Cabret", "La Môme"],
+        "precision": "Jean Dujardin a reçu celui du meilleur acteur."
+      },
+      "en": {
+        "question": "Which French silent film won the Oscar for Best Picture in 2012?",
+        "reponse": "The Artist",
+        "fausses": ["Hugo", "La Vie en rose"],
+        "precision": "Jean Dujardin won Best Actor."
+      },
+      "cs": {
+        "question": "Který francouzský němý film získal v roce 2012 Oscara za nejlepší film?",
+        "reponse": "Umělec",
+        "fausses": ["Hugo a jeho velký objev", "Edith Piaf"],
+        "precision": "Jean Dujardin získal Oscara za hlavní roli."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a composé la musique de « Il était une fois dans l’Ouest » ?",
+        "reponse": "Ennio Morricone",
+        "fausses": ["Nino Rota", "John Williams"]
+      },
+      "en": {
+        "question": "Who composed the music for “Once Upon a Time in the West”?",
+        "reponse": "Ennio Morricone",
+        "fausses": ["Nino Rota", "John Williams"]
+      },
+      "cs": {
+        "question": "Kdo složil hudbu k filmu „Tenkrát na Západě“?",
+        "reponse": "Ennio Morricone",
+        "fausses": ["Nino Rota", "John Williams"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel film de Tarantino a remporté la Palme d’or en 1994 ?",
+        "reponse": "Pulp Fiction",
+        "fausses": ["Reservoir Dogs", "Kill Bill"]
+      },
+      "en": {
+        "question": "Which Tarantino film won the Palme d’Or in 1994?",
+        "reponse": "Pulp Fiction",
+        "fausses": ["Reservoir Dogs", "Kill Bill"]
+      },
+      "cs": {
+        "question": "Který Tarantinův film získal v roce 1994 Zlatou palmu?",
+        "reponse": "Pulp Fiction",
+        "fausses": ["Gauneři", "Kill Bill"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel film sud-coréen a reçu l’Oscar du meilleur film en 2020 ?",
+        "reponse": "Parasite",
+        "fausses": ["Old Boy", "Burning"],
+        "precision": "Le premier film non anglophone à y parvenir."
+      },
+      "en": {
+        "question": "Which South Korean film won the Oscar for Best Picture in 2020?",
+        "reponse": "Parasite",
+        "fausses": ["Oldboy", "Burning"],
+        "precision": "It was the first non-English-language film to do so."
+      },
+      "cs": {
+        "question": "Který jihokorejský film získal v roce 2020 Oscara za nejlepší film?",
+        "reponse": "Parazit",
+        "fausses": ["Old Boy", "Vzplanutí"],
+        "precision": "Jako první film v jiném jazyce než v angličtině."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a réalisé « À bout de souffle » ?",
+        "reponse": "Jean-Luc Godard",
+        "fausses": ["François Truffaut", "Claude Chabrol"],
+        "precision": "Avec Belmondo et Jean Seberg, en 1960."
+      },
+      "en": {
+        "question": "Who directed “Breathless” (1960)?",
+        "reponse": "Jean-Luc Godard",
+        "fausses": ["François Truffaut", "Claude Chabrol"],
+        "precision": "Starring Belmondo and Jean Seberg."
+      },
+      "cs": {
+        "question": "Kdo režíroval „U konce s dechem“ (1960)?",
+        "reponse": "Jean-Luc Godard",
+        "fausses": ["François Truffaut", "Claude Chabrol"],
+        "precision": "Hrají Belmondo a Jean Sebergová."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle troupe a créé « Le Père Noël est une ordure » ?",
+        "reponse": "Le Splendid",
+        "fausses": ["Les Nuls", "Les Inconnus"],
+        "precision": "D’abord une pièce, puis un film en 1982."
+      },
+      "en": {
+        "question": "Which French comedy troupe created “Le Père Noël est une ordure”?",
+        "reponse": "Le Splendid",
+        "fausses": ["Les Nuls", "Les Inconnus"],
+        "precision": "First a play, then a film in 1982."
+      },
+      "cs": {
+        "question": "Který francouzský komický soubor vytvořil „Le Père Noël est une ordure“?",
+        "reponse": "Le Splendid",
+        "fausses": ["Les Nuls", "Les Inconnus"],
+        "precision": "Nejdřív jako hru, v roce 1982 jako film."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a composé la musique de « Star Wars » ?",
+        "reponse": "John Williams",
+        "fausses": ["Hans Zimmer", "Danny Elfman"]
+      },
+      "en": {
+        "question": "Who composed the music for “Star Wars”?",
+        "reponse": "John Williams",
+        "fausses": ["Hans Zimmer", "Danny Elfman"]
+      },
+      "cs": {
+        "question": "Kdo složil hudbu ke „Hvězdným válkám“?",
+        "reponse": "John Williams",
+        "fausses": ["Hans Zimmer", "Danny Elfman"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel personnage Jean-Pierre Léaud joue-t-il dans « Les Quatre Cents Coups » ?",
+        "reponse": "Antoine Doinel",
+        "fausses": ["Michel Poiccard", "Pierrot"]
+      },
+      "en": {
+        "question": "Which character does Jean-Pierre Léaud play in “The 400 Blows”?",
+        "reponse": "Antoine Doinel",
+        "fausses": ["Michel Poiccard", "Pierrot"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje postava, kterou hraje Jean-Pierre Léaud ve filmu „Nikdo mne nemá rád“?",
+        "reponse": "Antoine Doinel",
+        "fausses": ["Michel Poiccard", "Pierrot"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel cinéaste a signé « Le Voyage dans la Lune » en 1902 ?",
+        "reponse": "Georges Méliès",
+        "fausses": ["Louis Lumière", "Louis Feuillade"]
+      },
+      "en": {
+        "question": "Which filmmaker made “A Trip to the Moon” in 1902?",
+        "reponse": "Georges Méliès",
+        "fausses": ["Louis Lumière", "Louis Feuillade"]
+      },
+      "cs": {
+        "question": "Který filmař natočil v roce 1902 „Cestu na Měsíc“?",
+        "reponse": "Georges Méliès",
+        "fausses": ["Louis Lumière", "Louis Feuillade"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "En quelle année a eu lieu la première projection publique payante des frères Lumière à Paris ?",
+        "reponse": "1895",
+        "fausses": ["1889", "1902"],
+        "precision": "Le 28 décembre, au Grand Café."
+      },
+      "en": {
+        "question": "In which year did the Lumière brothers hold their first paid public screening in Paris?",
+        "reponse": "1895",
+        "fausses": ["1889", "1902"],
+        "precision": "On 28 December, at the Grand Café."
+      },
+      "cs": {
+        "question": "Ve kterém roce uspořádali bratři Lumièrové v Paříži první veřejné placené promítání?",
+        "reponse": "1895",
+        "fausses": ["1889", "1902"],
+        "precision": "28. prosince v Grand Café."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle réalisatrice a été la première à recevoir l’Oscar de la réalisation ?",
+        "reponse": "Kathryn Bigelow",
+        "fausses": ["Jane Campion", "Sofia Coppola"],
+        "precision": "En 2010, pour « Démineurs »."
+      },
+      "en": {
+        "question": "Who was the first woman to win the Oscar for Best Director?",
+        "reponse": "Kathryn Bigelow",
+        "fausses": ["Jane Campion", "Sofia Coppola"],
+        "precision": "In 2010, for “The Hurt Locker”."
+      },
+      "cs": {
+        "question": "Která žena získala jako první Oscara za režii?",
+        "reponse": "Kathryn Bigelowová",
+        "fausses": ["Jane Campionová", "Sofia Coppolová"],
+        "precision": "V roce 2010 za film „Smrt čeká všude“."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « Cléo de 5 à 7 » ?",
+        "reponse": "Agnès Varda",
+        "fausses": ["Alain Resnais", "Jacques Demy"]
+      },
+      "en": {
+        "question": "Who directed “Cléo from 5 to 7”?",
+        "reponse": "Agnès Varda",
+        "fausses": ["Alain Resnais", "Jacques Demy"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Cléo od pěti do sedmi“?",
+        "reponse": "Agnès Varda",
+        "fausses": ["Alain Resnais", "Jacques Demy"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Dans « Citizen Kane », qu’est-ce que « Rosebud » ?",
+        "reponse": "Une luge",
+        "fausses": ["Un cheval", "Un bateau"]
+      },
+      "en": {
+        "question": "In “Citizen Kane”, what is “Rosebud”?",
+        "reponse": "A sled",
+        "fausses": ["A horse", "A boat"]
+      },
+      "cs": {
+        "question": "Co je „Rosebud“ (Poupě) ve filmu „Občan Kane“?",
+        "reponse": "Sáňky",
+        "fausses": ["Kůň", "Loď"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien d’Oscars a remportés « Ben-Hur » (1959) ?",
+        "reponse": "11",
+        "fausses": ["8", "14"],
+        "precision": "Record partagé avec « Titanic » et « Le Retour du roi »."
+      },
+      "en": {
+        "question": "How many Oscars did “Ben-Hur” (1959) win?",
+        "reponse": "11",
+        "fausses": ["8", "14"],
+        "precision": "A record shared with “Titanic” and “The Return of the King”."
+      },
+      "cs": {
+        "question": "Kolik Oscarů získal „Ben Hur“ (1959)?",
+        "reponse": "11",
+        "fausses": ["8", "14"],
+        "precision": "O rekord se dělí s „Titanikem“ a „Návratem krále“."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a réalisé « Metropolis » en 1927 ?",
+        "reponse": "Fritz Lang",
+        "fausses": ["F. W. Murnau", "Robert Wiene"]
+      },
+      "en": {
+        "question": "Who directed “Metropolis” in 1927?",
+        "reponse": "Fritz Lang",
+        "fausses": ["F. W. Murnau", "Robert Wiene"]
+      },
+      "cs": {
+        "question": "Kdo režíroval „Metropolis“ z roku 1927?",
+        "reponse": "Fritz Lang",
+        "fausses": ["F. W. Murnau", "Robert Wiene"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "En quelle année a eu lieu la première cérémonie des César ?",
+        "reponse": "1976",
+        "fausses": ["1966", "1986"],
+        "precision": "Jean Gabin la présidait."
+      },
+      "en": {
+        "question": "In which year was the first César Awards ceremony held in France?",
+        "reponse": "1976",
+        "fausses": ["1966", "1986"],
+        "precision": "Jean Gabin presided over it."
+      },
+      "cs": {
+        "question": "Ve kterém roce se poprvé udílely francouzské filmové ceny César?",
+        "reponse": "1976",
+        "fausses": ["1966", "1986"],
+        "precision": "Ceremoniálu předsedal Jean Gabin."
+      }
+    }
+  ]
+}

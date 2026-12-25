@@ -1,0 +1,599 @@
+{
+  "nom": {
+    "fr": "Campagne",
+    "en": "Countryside",
+    "cs": "Venkov"
+  },
+  "couleur": "#2c7a3f",
+  "image": "images/campagne.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment appelle-t-on la femelle du sanglier ?",
+        "reponse": "La laie",
+        "fausses": ["La hase", "La biche"],
+        "precision": "Ses petits sont les marcassins."
+      },
+      "en": {
+        "question": "What is a female wild boar called?",
+        "reponse": "A sow",
+        "fausses": ["A doe", "A ewe"],
+        "precision": "Her young are striped piglets."
+      },
+      "cs": {
+        "question": "Jak se říká samici divočáka?",
+        "reponse": "Bachyně",
+        "fausses": ["Laň", "Srna"],
+        "precision": "Jejím pruhovaným mláďatům se říká selata."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel arbre produit des glands ?",
+        "reponse": "Le chêne",
+        "fausses": ["Le hêtre", "Le frêne"],
+        "precision": "Le hêtre, lui, donne des faînes."
+      },
+      "en": {
+        "question": "Which tree produces acorns?",
+        "reponse": "The oak",
+        "fausses": ["The beech", "The ash"],
+        "precision": "The beech produces beechnuts."
+      },
+      "cs": {
+        "question": "Na kterém stromě rostou žaludy?",
+        "reponse": "Na dubu",
+        "fausses": ["Na buku", "Na jasanu"],
+        "precision": "Na buku rostou bukvice."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment s’appelle le cri du cerf en automne ?",
+        "reponse": "Le brame",
+        "fausses": ["Le glapissement", "Le feulement"],
+        "precision": "Il accompagne la saison des amours."
+      },
+      "en": {
+        "question": "What sound does a red deer stag make in autumn?",
+        "reponse": "It roars",
+        "fausses": ["It yelps", "It bleats"],
+        "precision": "This is the rutting season."
+      },
+      "cs": {
+        "question": "Jak se nazývá hlasový projev jelena v říji?",
+        "reponse": "Troubení",
+        "fausses": ["Štěkání", "Mečení"],
+        "precision": "Ozývá se hlavně v září."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "À quel fruit doit-on le poiré ?",
+        "reponse": "La poire",
+        "fausses": ["La pomme", "La prune"],
+        "precision": "C’est le cousin du cidre."
+      },
+      "en": {
+        "question": "Which fruit is perry made from?",
+        "reponse": "Pears",
+        "fausses": ["Apples", "Plums"],
+        "precision": "It is cider’s cousin."
+      },
+      "cs": {
+        "question": "Z jakého ovoce se vyrábí nápoj zvaný perry?",
+        "reponse": "Z hrušek",
+        "fausses": ["Z jablek", "Ze švestek"],
+        "precision": "Je to příbuzný jablečného cideru."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel outil à long manche et lame courbe sert à couper l’herbe à la main ?",
+        "reponse": "La faux",
+        "fausses": ["La houe", "La bêche"]
+      },
+      "en": {
+        "question": "Which tool with a long handle and curved blade cuts grass by hand?",
+        "reponse": "A scythe",
+        "fausses": ["A hoe", "A spade"]
+      },
+      "cs": {
+        "question": "Kterým nářadím s dlouhou násadou a zahnutou čepelí se ručně seče tráva?",
+        "reponse": "Kosou",
+        "fausses": ["Motykou", "Rýčem"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel oiseau pond ses œufs dans le nid des autres ?",
+        "reponse": "Le coucou",
+        "fausses": ["Le merle", "La mésange"]
+      },
+      "en": {
+        "question": "Which bird lays its eggs in other birds’ nests?",
+        "reponse": "The cuckoo",
+        "fausses": ["The blackbird", "The blue tit"]
+      },
+      "cs": {
+        "question": "Který pták klade vejce do cizích hnízd?",
+        "reponse": "Kukačka",
+        "fausses": ["Kos", "Sýkora"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Combien de mètres carrés y a-t-il dans un hectare ?",
+        "reponse": "10 000",
+        "fausses": ["1 000", "100 000"],
+        "precision": "Soit un carré de 100 mètres de côté."
+      },
+      "en": {
+        "question": "How many square metres are there in a hectare?",
+        "reponse": "10,000",
+        "fausses": ["1,000", "100,000"],
+        "precision": "That is a square with 100-metre sides."
+      },
+      "cs": {
+        "question": "Kolik metrů čtverečních má jeden hektar?",
+        "reponse": "10 000",
+        "fausses": ["1 000", "100 000"],
+        "precision": "Je to čtverec o straně 100 metrů."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Avec le lait de quel animal fabrique-t-on le roquefort ?",
+        "reponse": "La brebis",
+        "fausses": ["La chèvre", "La vache"]
+      },
+      "en": {
+        "question": "Which animal’s milk is used to make Roquefort?",
+        "reponse": "Sheep",
+        "fausses": ["Goat", "Cow"]
+      },
+      "cs": {
+        "question": "Z mléka kterého zvířete se vyrábí sýr roquefort?",
+        "reponse": "Z ovčího",
+        "fausses": ["Z kozího", "Z kravského"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Comment appelle-t-on le petit de la chèvre ?",
+        "reponse": "Le chevreau",
+        "fausses": ["L’agneau", "Le faon"],
+        "precision": "On dit aussi cabri."
+      },
+      "en": {
+        "question": "What is a baby goat called?",
+        "reponse": "A kid",
+        "fausses": ["A lamb", "A fawn"]
+      },
+      "cs": {
+        "question": "Jak se říká mláděti kozy?",
+        "reponse": "Kůzle",
+        "fausses": ["Jehně", "Kolouch"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel insecte produit le miel ?",
+        "reponse": "L’abeille",
+        "fausses": ["La guêpe", "Le frelon"]
+      },
+      "en": {
+        "question": "Which insect makes honey?",
+        "reponse": "The bee",
+        "fausses": ["The wasp", "The hornet"]
+      },
+      "cs": {
+        "question": "Který hmyz vyrábí med?",
+        "reponse": "Včela",
+        "fausses": ["Vosa", "Sršeň"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de poches compte l’estomac d’une vache ?",
+        "reponse": "Quatre",
+        "fausses": ["Deux", "Trois"],
+        "precision": "La panse, le bonnet, le feuillet et la caillette."
+      },
+      "en": {
+        "question": "How many compartments does a cow’s stomach have?",
+        "reponse": "Four",
+        "fausses": ["Two", "Three"],
+        "precision": "The rumen, reticulum, omasum and abomasum."
+      },
+      "cs": {
+        "question": "Z kolika částí se skládá žaludek krávy?",
+        "reponse": "Ze čtyř",
+        "fausses": ["Ze dvou", "Ze tří"],
+        "precision": "Bachor, čepec, kniha a slez."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment appelle-t-on le petit du lièvre ?",
+        "reponse": "Le levraut",
+        "fausses": ["Le lapereau", "Le louveteau"],
+        "precision": "Le lapereau est le petit du lapin."
+      },
+      "en": {
+        "question": "What is a young hare called?",
+        "reponse": "A leveret",
+        "fausses": ["A kitten", "A cub"],
+        "precision": "A kitten, or kit, is a young rabbit."
+      },
+      "cs": {
+        "question": "Jak se říká samci králíka nebo zajíce?",
+        "reponse": "Ramlík",
+        "fausses": ["Kanec", "Srnec"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de jours environ une poule couve-t-elle ses œufs ?",
+        "reponse": "21 jours",
+        "fausses": ["10 jours", "35 jours"]
+      },
+      "en": {
+        "question": "For about how many days does a hen sit on her eggs?",
+        "reponse": "21 days",
+        "fausses": ["10 days", "35 days"]
+      },
+      "cs": {
+        "question": "Kolik dní přibližně sedí slepice na vejcích?",
+        "reponse": "21 dní",
+        "fausses": ["10 dní", "35 dní"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment appelle-t-on le mâle de l’abeille ?",
+        "reponse": "Le faux-bourdon",
+        "fausses": ["Le frelon", "Le bourdon"],
+        "precision": "Il n’a pas de dard."
+      },
+      "en": {
+        "question": "What is a male bee called?",
+        "reponse": "A drone",
+        "fausses": ["A hornet", "A worker"],
+        "precision": "It has no sting."
+      },
+      "cs": {
+        "question": "Jak se říká samci včely?",
+        "reponse": "Trubec",
+        "fausses": ["Sršeň", "Čmelák"],
+        "precision": "Nemá žihadlo."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de temps environ dure la gestation d’une vache ?",
+        "reponse": "9 mois",
+        "fausses": ["5 mois", "12 mois"]
+      },
+      "en": {
+        "question": "About how long is a cow’s pregnancy?",
+        "reponse": "9 months",
+        "fausses": ["5 months", "12 months"]
+      },
+      "cs": {
+        "question": "Jak dlouho přibližně trvá březost krávy?",
+        "reponse": "9 měsíců",
+        "fausses": ["5 měsíců", "12 měsíců"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle race bovine à robe blanche porte le nom d’une région de Saône-et-Loire ?",
+        "reponse": "La charolaise",
+        "fausses": ["La salers", "La normande"]
+      },
+      "en": {
+        "question": "Which white cattle breed is named after an area in Burgundy, France?",
+        "reponse": "Charolais",
+        "fausses": ["Salers", "Normande"]
+      },
+      "cs": {
+        "question": "Které bílé plemeno skotu nese jméno oblasti ve francouzském Burgundsku?",
+        "reponse": "Charolais",
+        "fausses": ["Salers", "Normandský skot"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Comment appelle-t-on une terre agricole laissée au repos ?",
+        "reponse": "Une jachère",
+        "fausses": ["Une friche", "Un guéret"]
+      },
+      "en": {
+        "question": "What do you call farmland left to rest?",
+        "reponse": "Fallow land",
+        "fausses": ["Wasteland", "Meadow"]
+      },
+      "cs": {
+        "question": "Jak se říká poli, které se nechává odpočinout?",
+        "reponse": "Úhor",
+        "fausses": ["Strniště", "Louka"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel peintre a réalisé « Des glaneuses » ?",
+        "reponse": "Jean-François Millet",
+        "fausses": ["Gustave Courbet", "Camille Corot"],
+        "precision": "Le tableau de 1857 est au musée d’Orsay."
+      },
+      "en": {
+        "question": "Who painted “The Gleaners”?",
+        "reponse": "Jean-François Millet",
+        "fausses": ["Gustave Courbet", "Camille Corot"],
+        "precision": "The 1857 painting is in the Musée d’Orsay in Paris."
+      },
+      "cs": {
+        "question": "Kdo namaloval obraz „Sběračky klasů“?",
+        "reponse": "Jean-François Millet",
+        "fausses": ["Gustave Courbet", "Camille Corot"],
+        "precision": "Obraz z roku 1857 visí v pařížském Musée d’Orsay."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel nom porte le déplacement saisonnier des troupeaux vers les pâturages ?",
+        "reponse": "La transhumance",
+        "fausses": ["L’estivation", "La migration"]
+      },
+      "en": {
+        "question": "What is the seasonal movement of livestock to fresh pastures called?",
+        "reponse": "Transhumance",
+        "fausses": ["Hibernation", "Migration"]
+      },
+      "cs": {
+        "question": "Jak se nazývá sezonní přesun stád na jiné pastviny?",
+        "reponse": "Transhumance",
+        "fausses": ["Hibernace", "Kolonizace"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle plante à fleurs bleues donne une fibre textile ?",
+        "reponse": "Le lin",
+        "fausses": ["Le chanvre", "Le colza"],
+        "precision": "La Normandie en cultive beaucoup."
+      },
+      "en": {
+        "question": "Which blue-flowered plant gives us a textile fibre?",
+        "reponse": "Flax",
+        "fausses": ["Hemp", "Rapeseed"],
+        "precision": "It is used to make linen."
+      },
+      "cs": {
+        "question": "Která modře kvetoucí rostlina dává textilní vlákno?",
+        "reponse": "Len",
+        "fausses": ["Konopí", "Řepka"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel jour fête-t-on la Sainte-Catherine, quand « tout bois prend racine » ?",
+        "reponse": "Le 25 novembre",
+        "fausses": ["Le 11 novembre", "Le 6 décembre"]
+      },
+      "en": {
+        "question": "On which date is St Catherine’s Day, a traditional tree-planting day in France?",
+        "reponse": "25 November",
+        "fausses": ["11 November", "6 December"]
+      },
+      "cs": {
+        "question": "Kdy má svátek svatá Kateřina, kdy se ve Francii tradičně sázejí stromy?",
+        "reponse": "25. listopadu",
+        "fausses": ["11. listopadu", "6. prosince"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel champignon mortel a un chapeau verdâtre et une volve à la base du pied ?",
+        "reponse": "L’amanite phalloïde",
+        "fausses": ["Le bolet Satan", "La trompette de la mort"],
+        "precision": "La trompette de la mort est comestible."
+      },
+      "en": {
+        "question": "Which deadly mushroom has a greenish cap and a sac at the base of its stem?",
+        "reponse": "The death cap",
+        "fausses": ["The devil’s bolete", "The horn of plenty"],
+        "precision": "The horn of plenty is edible."
+      },
+      "cs": {
+        "question": "Která smrtelně jedovatá houba má nazelenalý klobouk a pochvu na spodku třeně?",
+        "reponse": "Muchomůrka zelená",
+        "fausses": ["Hřib satan", "Stroček trubkovitý"],
+        "precision": "Stroček trubkovitý je jedlý."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qu’est-ce qu’un hongre ?",
+        "reponse": "Un cheval castré",
+        "fausses": ["Un jeune taureau", "Un vieux bélier"]
+      },
+      "en": {
+        "question": "What is a gelding?",
+        "reponse": "A castrated horse",
+        "fausses": ["A young bull", "An old ram"]
+      },
+      "cs": {
+        "question": "Kdo je valach v koňské stáji?",
+        "reponse": "Vykastrovaný kůň",
+        "fausses": ["Mladý hřebec", "Stará klisna"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment appelle-t-on le gîte du sanglier ?",
+        "reponse": "La bauge",
+        "fausses": ["La tanière", "La reposée"]
+      },
+      "en": {
+        "question": "What is a hare’s resting place called?",
+        "reponse": "A form",
+        "fausses": ["A den", "A sett"],
+        "precision": "A sett is a badger’s home."
+      },
+      "cs": {
+        "question": "Jak se v myslivecké mluvě říká zaječímu loži?",
+        "reponse": "Pekáč",
+        "fausses": ["Nora", "Kaliště"],
+        "precision": "Kaliště je bahnitá louže, kde se válejí divočáci."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel insecte a ravagé le vignoble français à la fin du XIXe siècle ?",
+        "reponse": "Le phylloxéra",
+        "fausses": ["Le doryphore", "La cochenille"],
+        "precision": "On a sauvé la vigne grâce aux porte-greffes américains."
+      },
+      "en": {
+        "question": "Which insect devastated French vineyards in the late 19th century?",
+        "reponse": "Phylloxera",
+        "fausses": ["The Colorado beetle", "The mealybug"],
+        "precision": "Grafting onto American rootstock saved the vines."
+      },
+      "cs": {
+        "question": "Který škůdce zničil koncem 19. století francouzské vinice?",
+        "reponse": "Mšička révokaz",
+        "fausses": ["Mandelinka bramborová", "Červec"],
+        "precision": "Révu zachránilo roubování na americké podnože."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "À quelle plante le sarrasin est-il apparenté ?",
+        "reponse": "La rhubarbe",
+        "fausses": ["Le blé", "Le maïs"],
+        "precision": "Ce n’est pas une graminée, malgré son nom de blé noir."
+      },
+      "en": {
+        "question": "Which plant is buckwheat related to?",
+        "reponse": "Rhubarb",
+        "fausses": ["Wheat", "Maize"],
+        "precision": "Despite its name, it is not a type of wheat."
+      },
+      "cs": {
+        "question": "Se kterou rostlinou je příbuzná pohanka?",
+        "reponse": "S rebarborou",
+        "fausses": ["S pšenicí", "S kukuřicí"],
+        "precision": "Přestože se z ní mele mouka, není to obilnina z čeledi trav."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel élément de l’air les trèfles et les luzernes fixent-ils dans le sol ?",
+        "reponse": "L’azote",
+        "fausses": ["Le carbone", "L’argon"],
+        "precision": "Grâce à des bactéries logées dans leurs racines."
+      },
+      "en": {
+        "question": "Which element from the air do clover and alfalfa fix in the soil?",
+        "reponse": "Nitrogen",
+        "fausses": ["Carbon", "Argon"],
+        "precision": "Thanks to bacteria living in their roots."
+      },
+      "cs": {
+        "question": "Který prvek ze vzduchu váží do půdy jetel a vojtěška?",
+        "reponse": "Dusík",
+        "fausses": ["Uhlík", "Argon"],
+        "precision": "Díky bakteriím, které žijí v jejich kořenech."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment appelle-t-on la femelle du lièvre ?",
+        "reponse": "La hase",
+        "fausses": ["La laie", "La lapine"]
+      },
+      "en": {
+        "question": "What is a female hare called?",
+        "reponse": "A jill",
+        "fausses": ["A sow", "A vixen"],
+        "precision": "She is also called a doe."
+      },
+      "cs": {
+        "question": "Jak se v myslivecké mluvě říká ocasu zajíce?",
+        "reponse": "Pírko",
+        "fausses": ["Oháňka", "Kelka"],
+        "precision": "Oháňka patří lišce, kelka jelenovi."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est le nom d’un fourrage humide conservé par fermentation, sans air ?",
+        "reponse": "L’ensilage",
+        "fausses": ["Le regain", "La litière"]
+      },
+      "en": {
+        "question": "What do you call moist fodder preserved by fermentation, without air?",
+        "reponse": "Silage",
+        "fausses": ["Hay", "Bedding"]
+      },
+      "cs": {
+        "question": "Jak se nazývá vlhké krmivo zakonzervované kvašením bez přístupu vzduchu?",
+        "reponse": "Siláž",
+        "fausses": ["Seno", "Podestýlka"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qu’est-ce que le regain ?",
+        "reponse": "L’herbe qui repousse après la fauche",
+        "fausses": ["La première neige", "Le reste de la moisson"],
+        "precision": "C’est aussi un roman de Jean Giono."
+      },
+      "en": {
+        "question": "In farming, what is the “aftermath”?",
+        "reponse": "Grass that regrows after mowing",
+        "fausses": ["The first snowfall", "What is left of the harvest"],
+        "precision": "This is the word’s original meaning."
+      },
+      "cs": {
+        "question": "Co je to otava?",
+        "reponse": "Tráva, která naroste po první seči",
+        "fausses": ["První sníh", "Zbytky po žních"],
+        "precision": "Říká se tak i senu z druhé seče."
+      }
+    }
+  ]
+}
