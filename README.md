@@ -21,6 +21,8 @@ Chaque équipe remplit son camembert : 3 bonnes réponses par thème.
 | `data/interface.json` | les textes des boutons, par langue |
 | `images/*.svg` | l'illustration de chaque thème |
 | `images/icones/*.svg` | l'icône blanche de chaque part |
+| `images/*.webp` | la croûte du camembert et le plateau en bois |
+| `scripts/textures.py` | le dessin de ces deux textures (facultatif, demande Python) |
 | `scripts/verifier.mjs` | le contrôle des fichiers de questions |
 
 ## Lancer le site sur son ordinateur

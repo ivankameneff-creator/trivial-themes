@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>Questions à piocher</title>
-<meta name="claude:search" content="Jeu de questions de culture générale en français, anglais ou tchèque (French, English, Czech / česky), en équipes ou avec un plateau de type Trivial Pursuit. Un grand camembert coloré : on choisit un thème pour chaque part, on lance l'aiguille ou on touche une part, puis on répond. Chaque équipe remplit son mini-camembert. Quiz, trivia, roue, jeu de soirée.">
+<meta name="claude:search" content="Jeu de questions de culture générale en français, anglais ou tchèque (French, English, Czech / česky), en équipes ou avec un plateau de type Trivial Pursuit. Un camembert réaliste sur son plateau en bois, coupé en parts couvertes de verre coloré : on choisit un thème pour chaque part, on lance l'aiguille ou on touche une part, puis on répond. Chaque équipe remplit son mini-camembert. Quiz, trivia, roue, jeu de soirée.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div id="ambiance" aria-hidden="true"><i></i><i></i><i></i></div>
 <header>
   <h1 data-i="h1">Questions à piocher</h1>
   <div class="reglages">
@@ -27,14 +28,26 @@
 <main>
   <section id="scene">
     <div id="roue">
-      <svg viewBox="0 0 360 374" role="group" aria-labelledby="aide">
-        <circle cx="180" cy="192" r="178" fill="#cfae6e"/>
-        <circle cx="180" cy="180" r="178" fill="#f7e8c4"/>
-        <circle cx="180" cy="180" r="171" fill="none" stroke="#e6cf9c" stroke-width="3" stroke-dasharray="26 11 7 15"/>
-        <g id="parts"></g>
-        <g id="aiguille"><path d="M180 98l13 68a13 13 0 0 1-26 0z" fill="#fff"/><path d="M180 98l13 68a13 13 0 0 1-13 13z" fill="#d9d9de"/></g>
-        <circle id="moyeu" cx="180" cy="180" r="25" fill="#15161a" stroke="#fff" stroke-width="5"/>
-      </svg>
+      <div id="objet">
+        <img class="plateau" src="images/plateau.webp" alt="">
+        <svg viewBox="0 0 360 360" role="group" aria-labelledby="aide">
+          <defs>
+            <linearGradient id="cote" x2="0" y2="1"><stop offset=".55" stop-color="#e9cf9a"/><stop offset="1" stop-color="#a9763a"/></linearGradient>
+            <linearGradient id="eclat" gradientUnits="userSpaceOnUse" x1="70" y1="30" x2="290" y2="330">
+              <stop stop-color="#fff" stop-opacity=".34"/><stop offset=".42" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".26"/>
+            </linearGradient>
+          </defs>
+          <g id="parts"></g>
+        </svg>
+        <div class="reflet" aria-hidden="true"></div>
+        <svg id="aiguille" viewBox="0 0 360 360" aria-hidden="true">
+          <path d="M182 92l15 84a15 15 0 0 1-30 6z" fill="#000" fill-opacity=".28" transform="translate(3 6)"/>
+          <path d="M180 88l14 88a14 14 0 0 1-28 0z" fill="#f4f5f8"/>
+          <path d="M180 88l14 88a14 14 0 0 1-14 14z" fill="#a9afbd"/>
+          <path d="M180 100l-8 72" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <button id="moyeu" tabindex="-1" aria-hidden="true"></button>
+      </div>
       <button id="lancer" class="principal" data-i="spin">Lancer l’aiguille</button>
       <p id="aide" data-i="spinHelp">Ou touchez une part pour choisir son thème.</p>
     </div>

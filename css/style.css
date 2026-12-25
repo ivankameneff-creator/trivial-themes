@@ -2,12 +2,14 @@
 :root {
   color-scheme: light dark;
   --t: #1a7f45;
-  --fond: light-dark(#fff, #121317);
-  --texte: light-dark(#15161a, #f5f5f7);
-  --discret: light-dark(#5a5d66, #b4b7c0);
-  --panneau: light-dark(#f3f3f0, #1e2026);
-  --bouton: light-dark(#e4e4df, #31343d);
-  --champ: light-dark(#fff, #2a2d35);
+  --fond: light-dark(#fff3e4, #17101c);
+  --texte: light-dark(#1b1420, #f8f4f7);
+  --discret: light-dark(#5c5262, #c1b6c6);
+  --panneau: light-dark(#fff9, #ffffff12);
+  --bord: light-dark(#fffc, #ffffff26);
+  --bouton: light-dark(#1b142014, #ffffff1f);
+  --champ: light-dark(#ffffffd9, #ffffff17);
+  --liste: light-dark(#fff, #2b2132); /* menus déroulants : toujours opaque */
   --rebond: cubic-bezier(.3, 1.6, .5, 1);
 }
 :root[data-theme=light] { color-scheme: light }
@@ -15,6 +17,7 @@
 
 * { box-sizing: border-box; min-width: 0 }
 [hidden] { display: none !important }
+html { overflow-x: clip }
 body {
   margin: 0;
   background: var(--fond);
@@ -26,7 +29,8 @@ body {
 /* Quand une question est affichée, toute la page prend la couleur du thème. */
 body.question { background: var(--t) }
 body.question header { color: #fff }
-body.question .panneau { background: light-dark(#fff, #1e2026) }
+body.question .panneau { background: light-dark(#fffffff0, #17101ce0) }
+body.question .reglages select, body.question #lg { background: light-dark(#fffffff0, #17101ce0) }
 
 header, main { max-width: 1140px; margin: auto; padding-inline: 16px }
 h1, h2 { font-weight: 900; line-height: 1.1; letter-spacing: -.02em; margin: 0; text-wrap: balance }
@@ -39,6 +43,21 @@ button:active { transform: scale(.96) }
 :focus-visible { outline: 3px solid #ffb800; outline-offset: 2px }
 .rangee { display: flex; flex-wrap: wrap; gap: 8px }
 .rangee button { flex: 1 1 auto }
+
+/* Fond : halos de lumière qui dérivent lentement */
+#ambiance { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; transition: opacity .45s }
+#ambiance i { position: absolute; width: max(70vw, 480px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, var(--halo), transparent); animation: derive 26s ease-in-out infinite alternate }
+#ambiance i:nth-child(1) { --halo: light-dark(#ffb27acc, #a2432f99); left: -18%; top: -14% }
+#ambiance i:nth-child(2) { --halo: light-dark(#ff9fb8a6, #7a2d7d99); right: -22%; top: 12%; animation-duration: 34s; animation-direction: alternate-reverse }
+#ambiance i:nth-child(3) { --halo: light-dark(#8fdcc8b3, #13656a99); left: 12%; bottom: -34%; animation-duration: 40s }
+body.question #ambiance { opacity: .35 }
+@keyframes derive { to { transform: translate3d(9vw, 7vh, 0) scale(1.15) } }
+
+/* Verre : reflet en haut, liseré clair, ombre douce */
+.panneau, #carte, .reglages select, #lg {
+  border: 1px solid var(--bord);
+  box-shadow: inset 0 1px 0 light-dark(#fff, #ffffff33), 0 14px 34px -14px #3a102855;
+}
 
 /* En-tête */
 header { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; padding-block: 18px }
@@ -62,31 +81,66 @@ aside { display: grid; gap: 20px }
 
 /* Camembert */
 #roue { text-align: center }
-#roue svg { display: block; width: min(100%, 540px); margin: 0 auto 16px; overflow: visible }
-.part { cursor: pointer; outline: none; transition: transform .35s var(--rebond) }
-.part path { stroke: #f7e8c4; stroke-width: 5; stroke-linejoin: round }
-.part text { fill: #fff; font: 700 14px/1 Figtree, system-ui, sans-serif; text-anchor: middle; pointer-events: none }
+#objet {
+  position: relative; width: min(100%, 560px); aspect-ratio: 1; margin: 0 auto 20px;
+  transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform .35s ease-out;
+}
+#roue { animation: flotte 7s ease-in-out infinite alternate }
+#objet > * { position: absolute; inset: 0; width: 100%; height: 100% }
+.plateau { border-radius: 50%; box-shadow: 0 8px 0 #7d4c28, 0 34px 50px -14px #3a1a1080 }
+#objet svg { display: block; overflow: visible }
+.part { cursor: pointer; outline: none }
+.part, .cote { transition: transform .35s var(--rebond) }
+.part.vive, .cote.vive { transform: translate(var(--dx), var(--dy)) }
+.pate { fill: none; stroke: #f0d592; stroke-width: 2.4; stroke-linejoin: round } /* cœur du fromage, visible à la coupe */
+.ombre-verre { fill: #4a2a10; stroke: #4a2a10; stroke-width: 7; stroke-linejoin: round; opacity: .3 }
+.verre { opacity: .9 }
+.verre path { stroke-width: 7; stroke-linejoin: round }
+.arete { fill: none; stroke: #fff; stroke-opacity: .5; stroke-width: 1.3; stroke-linejoin: round }
+.lueur { fill: none; stroke: #fff; stroke-opacity: .55; stroke-width: 3; stroke-linecap: round; transition: stroke-opacity .2s }
+.part.vive .lueur, .part.passe .lueur { stroke-opacity: 1 }
+.part.passe .verre { opacity: 1 }
+.part.passe .arete, .part.vive .arete { stroke-opacity: 1; stroke-width: 2.4 }
+.part:focus-visible .arete { stroke: #ffd43b; stroke-opacity: 1; stroke-width: 4 }
+.part text { fill: #fff; font: 700 14px/1 Figtree, system-ui, sans-serif; text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: #0000004d; stroke-width: 2.5px; stroke-linejoin: round }
 .part text.etroit { font-size: 13px }
 .part image { pointer-events: none }
-.part:hover, .part:focus-visible, .part.vive { transform: translate(var(--dx), var(--dy)) }
-.part:focus-visible path { stroke: #ffb800 }
-.entree .part { animation: part .5s var(--rebond) both; animation-delay: calc(var(--n) * 60ms); transform-origin: 180px 180px }
-#aiguille { transform-origin: 180px 180px; pointer-events: none; filter: drop-shadow(0 2px 2px #0005) }
-#moyeu { cursor: pointer }
-#lancer { font-size: 19px; min-height: 56px; padding-inline: 34px; border-radius: 28px }
+.entree .part, .entree .cote { animation: part .55s var(--rebond) both; animation-delay: calc(var(--n) * 60ms); transform-origin: 180px 180px }
+/* Reflet qui tourne sur le verre */
+#objet .reflet {
+  inset: 7.5%; width: 85%; height: 85%; border-radius: 50%; pointer-events: none;
+  background: conic-gradient(#fff0 0 8%, #ffffff57 14%, #fff0 21% 52%, #ffffff33 60%, #fff0 68%);
+  animation: tourne 11s linear infinite;
+}
+#aiguille { pointer-events: none }
+#objet #moyeu {
+  inset: 42.5%; width: 15%; height: 15%; min-height: 0; padding: 0; border-radius: 50%; border: 2px solid #ffffffb3;
+  background: radial-gradient(circle at 34% 26%, #fff 0 7%, #ffffff80 16%, #fff0 38%), radial-gradient(circle at 50% 40%, #4c4355, #120d17 72%);
+  box-shadow: 0 5px 10px #0007, inset 0 -5px 9px #ffffff2e;
+}
+@keyframes flotte { to { transform: translateY(-7px) } }
+@keyframes tourne { to { transform: rotate(1turn) } }
+#lancer {
+  position: relative; overflow: hidden; font-size: 19px; min-height: 58px; padding-inline: 38px; border-radius: 29px; color: #fff;
+  background: linear-gradient(#ffffff59, #ffffff0d 48%, #0000 50%), #2a1c33;
+  border: 1px solid #ffffff73; box-shadow: 0 14px 26px -10px #2a1c33b3, inset 0 -8px 14px -8px #ffffff59;
+}
+#lancer::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 40%; background: linear-gradient(100deg, #fff0, #ffffff66, #fff0); animation: balaie 4.5s ease-in-out infinite }
+@keyframes balaie { 0%, 55% { transform: translateX(-120%) } 100% { transform: translateX(380%) } }
 #lancer:disabled { opacity: .55; cursor: default }
 #aide { color: var(--discret); margin-top: 8px }
 @keyframes part { from { transform: scale(0) } }
 
 /* Carte de question */
-#carte { background: light-dark(#fff, #1e2026); border-radius: 26px; overflow: hidden; outline: none }
+#carte { background: light-dark(#fffffff5, #17101ce8); border-radius: 26px; overflow: hidden; outline: none }
 #carte.arrive { animation: carte .5s cubic-bezier(.2, .9, .3, 1) both }
 #art { display: block; width: 100%; height: clamp(130px, 22vw, 240px); object-fit: cover; object-position: bottom }
 .corps { padding: 20px }
 #meta { color: var(--discret); font-weight: 700; font-size: 15px }
 #q { font-size: clamp(25px, 3.4vw, 36px); margin: 6px 0 18px }
 #opt { display: grid; gap: 8px; list-style: none; padding: 0; margin: 0 0 14px }
-#opt li { background: var(--panneau); border-radius: 14px; padding: 10px 16px; font-weight: 700; transition: background-color .25s }
+#opt li { background: var(--bouton); border-radius: 14px; padding: 10px 16px; font-weight: 700; transition: background-color .25s }
 #opt.arrive li { animation: monte .35s both; animation-delay: calc(var(--n) * 70ms) }
 #opt li.juste { background: var(--t); color: #fff }
 #ans { background: var(--t); color: #fff; border-radius: 18px; padding: 14px 18px; margin-bottom: 16px }
@@ -100,21 +154,21 @@ aside { display: grid; gap: 20px }
 
 /* Scores */
 .equipe { display: flex; gap: 12px; align-items: center; margin-bottom: 10px }
-.equipe svg { flex: none; width: 74px; height: 74px }
+.equipe svg { flex: none; width: 78px; height: 81px }
 .equipe .plein { transform-origin: 50px 50px; transform: scale(var(--a)) }
 .equipe .gagne { animation: remplit .8s .25s var(--rebond) both }
 .equipe input { flex: 1; width: 100%; background: var(--champ); font-weight: 700 }
 .equipe strong { font-size: 30px; font-weight: 900; min-width: 1.2em; text-align: center }
 .equipe button { background: none; color: var(--discret); padding: 0; width: 36px }
-#win { background: #ffd43b; color: #15161a; border-radius: 16px; padding: 12px 16px; font-weight: 700; margin-bottom: 14px }
+#win { background: linear-gradient(#fff8, #fff0 50%), #ffd43b; color: #15161a; border-radius: 16px; padding: 12px 16px; font-weight: 700; margin-bottom: 14px }
 @keyframes remplit { from { transform: scale(var(--de)) } }
 
 /* Choix des thèmes, part par part */
 #choix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px }
-.ligne { display: flex; background: var(--c); color: #fff; border-radius: 14px; transition: background-color .3s }
+.ligne { display: flex; border: 1px solid #ffffff59; background: linear-gradient(#ffffff3d, #fff0 52%), var(--c); color: #fff; border-radius: 14px; transition: background-color .3s }
 .ligne select { flex: 1; width: 100%; background: none; font-size: 15px; font-weight: 700; padding-inline: 10px 0; text-overflow: ellipsis }
 @media (max-width: 1000px) { #choix { grid-template-columns: minmax(0, 1fr) } .ligne select { font-size: 16px } }
-.ligne option { background: #fff; color: #15161a }
+select option { background: var(--liste); color: var(--texte) }
 .ligne button { background: none; padding: 0; width: 36px; flex: none }
 
 /* Questions du joueur */

@@ -1,6 +1,8 @@
 import { chargerDonnees } from './donnees.js';
 import { etat, restaurer, enregistrer } from './etat.js';
-import { grandCamembert, petitCamembert, lancerAiguille, lancerConfettis, pause } from './camembert.js';
+import {
+  grandCamembert, petitCamembert, detacher, lancerAiguille, inclinerAuPointeur, lancerConfettis, pause,
+} from './camembert.js';
 
 const POINTS_PAR_THEME = 3;
 const EQUIPES_MAX = 6;
@@ -227,13 +229,19 @@ function auClic(zone, nom, action) {
   });
 }
 
+// Allume la part survolée par l'aiguille.
+function eclairer(numero) {
+  $('parts').querySelectorAll('.part').forEach((e, i) => e.classList.toggle('passe', i === numero));
+}
+
 async function lancer() {
   if (aiguilleTourne) return;
   aiguilleTourne = true;
   $('lancer').disabled = true;
   const theme = idsDesParts();
-  const i = await lancerAiguille($('aiguille'), theme.length);
-  $('parts').children[i]?.classList.add('vive');
+  const i = await lancerAiguille($('aiguille'), theme.length, eclairer);
+  eclairer(-1);
+  detacher($('parts'), i, true);
   await pause(550);
   aiguilleTourne = false;
   $('lancer').disabled = false;
@@ -263,11 +271,11 @@ function brancherChoix() {
     const theme = e.target.value;
     modifier((parts) => { parts[i] = theme; });
     $(`part${i}`).focus();
-    $('parts').children[i].classList.add('vive');
+    detacher($('parts'), i, true);
   });
   // La part correspondante se détache quand on touche sa liste.
-  $('choix').addEventListener('focusin', (e) => $('parts').children[e.target.dataset.c]?.classList.add('vive'));
-  $('choix').addEventListener('focusout', (e) => $('parts').children[e.target.dataset.c]?.classList.remove('vive'));
+  $('choix').addEventListener('focusin', (e) => detacher($('parts'), e.target.dataset.c, true));
+  $('choix').addEventListener('focusout', (e) => detacher($('parts'), e.target.dataset.c, false));
   auClic('choix', 'r', (i) => modifier((parts) => { parts.splice(Number(i), 1); }));
   $('plus').addEventListener('click', () => modifier((parts) => {
     const absent = listeThemes().find((t) => !parts.includes(t.id));
@@ -292,6 +300,14 @@ function brancher() {
     e.preventDefault();
     choisirPart(e.target.dataset.p);
   });
+  // La part visée par le pointeur ou le clavier se détache.
+  const surPart = (oui) => (e) => {
+    const part = e.target.closest('.part');
+    if (part && !aiguilleTourne) detacher($('parts'), part.dataset.p, oui);
+  };
+  for (const evenement of ['pointerover', 'focusin']) $('parts').addEventListener(evenement, surPart(true));
+  for (const evenement of ['pointerout', 'focusout']) $('parts').addEventListener(evenement, surPart(false));
+  inclinerAuPointeur($('roue'), $('objet'));
   brancherChoix();
 
   $('show').addEventListener('click', () => { etat.open = true; afficher(); animer('ans'); });
