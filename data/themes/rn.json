@@ -1,0 +1,602 @@
+{
+  "nom": {
+    "fr": "RN",
+    "en": "RN",
+    "cs": "RN"
+  },
+  "couleur": "#24406e",
+  "image": "images/rn.svg",
+  "icone": "images/icones/rn.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Que signifie le sigle RN ?",
+        "reponse": "Rassemblement national",
+        "fausses": ["Renouveau national", "Réunion nationale"]
+      },
+      "en": {
+        "question": "What does RN stand for in French politics?",
+        "reponse": "Rassemblement national",
+        "fausses": ["Renouveau national", "Réunion nationale"],
+        "precision": "“National Rally” in English."
+      },
+      "cs": {
+        "question": "Co znamená zkratka francouzské strany RN?",
+        "reponse": "Rassemblement national",
+        "fausses": ["Renouveau national", "Réunion nationale"],
+        "precision": "Česky Národní sdružení."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel était le nom du Rassemblement national jusqu’en 2018 ?",
+        "reponse": "Le Front national",
+        "fausses": ["Le Mouvement national", "L’Union nationale"]
+      },
+      "en": {
+        "question": "What was the National Rally called until 2018?",
+        "reponse": "The National Front",
+        "fausses": ["The National Movement", "The National Union"]
+      },
+      "cs": {
+        "question": "Jak se Národní sdružení jmenovalo do roku 2018?",
+        "reponse": "Národní fronta",
+        "fausses": ["Národní hnutí", "Národní unie"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a été le premier président du Front national ?",
+        "reponse": "Jean-Marie Le Pen",
+        "fausses": ["Bruno Mégret", "Philippe de Villiers"],
+        "precision": "De 1972 à 2011."
+      },
+      "en": {
+        "question": "Who was the first president of the National Front?",
+        "reponse": "Jean-Marie Le Pen",
+        "fausses": ["Bruno Mégret", "Philippe de Villiers"],
+        "precision": "From 1972 to 2011."
+      },
+      "cs": {
+        "question": "Kdo byl prvním předsedou Národní fronty?",
+        "reponse": "Jean-Marie Le Pen",
+        "fausses": ["Bruno Mégret", "Philippe de Villiers"],
+        "precision": "V letech 1972 až 2011."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a été élu président du parti en novembre 2022 ?",
+        "reponse": "Jordan Bardella",
+        "fausses": ["Louis Aliot", "Sébastien Chenu"],
+        "precision": "Le premier à ne pas porter le nom Le Pen."
+      },
+      "en": {
+        "question": "Who was elected president of the party in November 2022?",
+        "reponse": "Jordan Bardella",
+        "fausses": ["Louis Aliot", "Sébastien Chenu"],
+        "precision": "The first not to be named Le Pen."
+      },
+      "cs": {
+        "question": "Kdo byl v listopadu 2022 zvolen předsedou strany?",
+        "reponse": "Jordan Bardella",
+        "fausses": ["Louis Aliot", "Sébastien Chenu"],
+        "precision": "Jako první, kdo se nejmenuje Le Pen."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "En quelle année le Front national est-il devenu le Rassemblement national ?",
+        "reponse": "2018",
+        "fausses": ["2011", "2022"]
+      },
+      "en": {
+        "question": "In which year did the National Front become the National Rally?",
+        "reponse": "2018",
+        "fausses": ["2011", "2022"]
+      },
+      "cs": {
+        "question": "Ve kterém roce se Národní fronta přejmenovala na Národní sdružení?",
+        "reponse": "2018",
+        "fausses": ["2011", "2022"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui Jean-Marie Le Pen a-t-il affronté au second tour de la présidentielle de 2002 ?",
+        "reponse": "Jacques Chirac",
+        "fausses": ["Lionel Jospin", "François Bayrou"],
+        "precision": "Jacques Chirac l’a emporté avec 82,21 % des voix."
+      },
+      "en": {
+        "question": "Who did Jean-Marie Le Pen face in the second round of the 2002 presidential election?",
+        "reponse": "Jacques Chirac",
+        "fausses": ["Lionel Jospin", "François Bayrou"],
+        "precision": "Jacques Chirac won with 82.21% of the vote."
+      },
+      "cs": {
+        "question": "S kým se Jean-Marie Le Pen utkal ve druhém kole prezidentských voleb 2002?",
+        "reponse": "S Jacquesem Chirakem",
+        "fausses": ["S Lionelem Jospinem", "S Françoisem Bayrouem"],
+        "precision": "Jacques Chirac vyhrál s 82,21 % hlasů."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Face à qui Marine Le Pen a-t-elle perdu les seconds tours de 2017 et de 2022 ?",
+        "reponse": "Emmanuel Macron",
+        "fausses": ["François Hollande", "Nicolas Sarkozy"]
+      },
+      "en": {
+        "question": "Who beat Marine Le Pen in the second rounds of 2017 and 2022?",
+        "reponse": "Emmanuel Macron",
+        "fausses": ["François Hollande", "Nicolas Sarkozy"]
+      },
+      "cs": {
+        "question": "S kým Marine Le Penová prohrála druhá kola v letech 2017 a 2022?",
+        "reponse": "S Emmanuelem Macronem",
+        "fausses": ["S Françoisem Hollandem", "S Nicolasem Sarkozym"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel symbole tricolore figure sur le logo du parti ?",
+        "reponse": "Une flamme",
+        "fausses": ["Une rose", "Un coq"]
+      },
+      "en": {
+        "question": "Which blue, white and red symbol is on the party’s logo?",
+        "reponse": "A flame",
+        "fausses": ["A rose", "A cockerel"]
+      },
+      "cs": {
+        "question": "Jaký symbol v barvách trikolory má strana v logu?",
+        "reponse": "Plamen",
+        "fausses": ["Růži", "Kohouta"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a pris la tête du Front national en 2011 ?",
+        "reponse": "Marine Le Pen",
+        "fausses": ["Marion Maréchal", "Florian Philippot"],
+        "precision": "Elle a succédé à son père."
+      },
+      "en": {
+        "question": "Who became leader of the National Front in 2011?",
+        "reponse": "Marine Le Pen",
+        "fausses": ["Marion Maréchal", "Florian Philippot"],
+        "precision": "She took over from her father."
+      },
+      "cs": {
+        "question": "Kdo se v roce 2011 postavil do čela Národní fronty?",
+        "reponse": "Marine Le Penová",
+        "fausses": ["Marion Maréchalová", "Florian Philippot"],
+        "precision": "Vystřídala svého otce."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui conduisait la liste du RN aux européennes de 2019 et de 2024 ?",
+        "reponse": "Jordan Bardella",
+        "fausses": ["Marine Le Pen", "Hélène Laporte"]
+      },
+      "en": {
+        "question": "Who led the RN list in the 2019 and 2024 European elections?",
+        "reponse": "Jordan Bardella",
+        "fausses": ["Marine Le Pen", "Hélène Laporte"]
+      },
+      "cs": {
+        "question": "Kdo vedl kandidátku RN v evropských volbách 2019 a 2024?",
+        "reponse": "Jordan Bardella",
+        "fausses": ["Marine Le Penová", "Hélène Laporteová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "En quelle année le Front national a-t-il été fondé ?",
+        "reponse": "1972",
+        "fausses": ["1958", "1984"],
+        "precision": "Le 5 octobre, à Paris."
+      },
+      "en": {
+        "question": "In which year was the National Front founded?",
+        "reponse": "1972",
+        "fausses": ["1958", "1984"],
+        "precision": "On 5 October, in Paris."
+      },
+      "cs": {
+        "question": "Ve kterém roce byla založena Národní fronta?",
+        "reponse": "1972",
+        "fausses": ["1958", "1984"],
+        "precision": "5. října v Paříži."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel pourcentage Marine Le Pen a-t-elle obtenu au second tour en 2022 ?",
+        "reponse": "41,45 %",
+        "fausses": ["33,90 %", "46,20 %"],
+        "precision": "33,90 % était son score de 2017."
+      },
+      "en": {
+        "question": "What share of the vote did Marine Le Pen win in the second round in 2022?",
+        "reponse": "41.45%",
+        "fausses": ["33.90%", "46.20%"],
+        "precision": "33.90% was her 2017 score."
+      },
+      "cs": {
+        "question": "Kolik procent získala Marine Le Penová ve druhém kole v roce 2022?",
+        "reponse": "41,45 %",
+        "fausses": ["33,90 %", "46,20 %"],
+        "precision": "33,90 % získala v roce 2017."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Combien de députés RN ont été élus en 2022 ?",
+        "reponse": "89",
+        "fausses": ["8", "126"]
+      },
+      "en": {
+        "question": "How many RN MPs were elected in 2022?",
+        "reponse": "89",
+        "fausses": ["8", "126"]
+      },
+      "cs": {
+        "question": "Kolik poslanců RN bylo zvoleno v roce 2022?",
+        "reponse": "89",
+        "fausses": ["8", "126"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle ville de plus de 100 000 habitants Louis Aliot a-t-il gagnée en 2020 ?",
+        "reponse": "Perpignan",
+        "fausses": ["Nîmes", "Béziers"],
+        "precision": "Il y a été réélu dès le premier tour en 2026."
+      },
+      "en": {
+        "question": "Which city of more than 100,000 people did Louis Aliot win in 2020?",
+        "reponse": "Perpignan",
+        "fausses": ["Nîmes", "Béziers"],
+        "precision": "He was re-elected there in the first round in 2026."
+      },
+      "cs": {
+        "question": "Které město s více než 100 000 obyvateli získal Louis Aliot v roce 2020?",
+        "reponse": "Perpignan",
+        "fausses": ["Nîmes", "Béziers"],
+        "precision": "V roce 2026 tam byl znovu zvolen už v prvním kole."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel score la liste du RN a-t-elle obtenu aux européennes de 2024 ?",
+        "reponse": "31,37 %",
+        "fausses": ["23,34 %", "38,15 %"],
+        "precision": "Le parti a obtenu 30 sièges."
+      },
+      "en": {
+        "question": "What share of the vote did the RN list win in the 2024 European elections?",
+        "reponse": "31.37%",
+        "fausses": ["23.34%", "38.15%"],
+        "precision": "The party won 30 seats."
+      },
+      "cs": {
+        "question": "Kolik procent získala kandidátka RN v evropských volbách 2024?",
+        "reponse": "31,37 %",
+        "fausses": ["23,34 %", "38,15 %"],
+        "precision": "Strana získala 30 křesel."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel âge avait Jordan Bardella quand il a été élu président du parti ?",
+        "reponse": "27 ans",
+        "fausses": ["32 ans", "35 ans"]
+      },
+      "en": {
+        "question": "How old was Jordan Bardella when he was elected president of the party?",
+        "reponse": "27",
+        "fausses": ["32", "35"]
+      },
+      "cs": {
+        "question": "Kolik let bylo Jordanu Bardellovi, když byl zvolen předsedou strany?",
+        "reponse": "27",
+        "fausses": ["32", "35"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quel département se trouve Hénin-Beaumont, ville dirigée par le parti depuis 2014 ?",
+        "reponse": "Le Pas-de-Calais",
+        "fausses": ["Le Nord", "La Moselle"]
+      },
+      "en": {
+        "question": "In which French department is Hénin-Beaumont, a town run by the party since 2014?",
+        "reponse": "Pas-de-Calais",
+        "fausses": ["Nord", "Moselle"]
+      },
+      "cs": {
+        "question": "Ve kterém departementu leží Hénin-Beaumont, město vedené stranou od roku 2014?",
+        "reponse": "Pas-de-Calais",
+        "fausses": ["Nord", "Moselle"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel allié du RN a remporté la mairie de Nice en 2026 ?",
+        "reponse": "Éric Ciotti",
+        "fausses": ["Christian Estrosi", "Franck Allisio"],
+        "precision": "Christian Estrosi était le maire sortant."
+      },
+      "en": {
+        "question": "Which ally of the RN became mayor of Nice in 2026?",
+        "reponse": "Éric Ciotti",
+        "fausses": ["Christian Estrosi", "Franck Allisio"],
+        "precision": "Christian Estrosi was the outgoing mayor."
+      },
+      "cs": {
+        "question": "Který spojenec RN se v roce 2026 stal starostou Nice?",
+        "reponse": "Éric Ciotti",
+        "fausses": ["Christian Estrosi", "Franck Allisio"],
+        "precision": "Christian Estrosi byl dosavadním starostou."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Sur quelle chaîne Marine Le Pen a-t-elle annoncé, le 7 juillet 2026, sa candidature pour 2027 ?",
+        "reponse": "TF1",
+        "fausses": ["France 2", "CNews"]
+      },
+      "en": {
+        "question": "On which TV channel did Marine Le Pen announce, on 7 July 2026, that she would stand in 2027?",
+        "reponse": "TF1",
+        "fausses": ["France 2", "CNews"]
+      },
+      "cs": {
+        "question": "Na které televizi oznámila Marine Le Penová 7. července 2026 kandidaturu pro rok 2027?",
+        "reponse": "TF1",
+        "fausses": ["France 2", "CNews"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle affaire Marine Le Pen et le parti ont-ils été déclarés coupables en appel en juillet 2026 ?",
+        "reponse": "Les assistants parlementaires européens",
+        "fausses": ["Le financement des municipales", "Les sondages de l’Élysée"],
+        "precision": "Marine Le Pen a annoncé un pourvoi en cassation."
+      },
+      "en": {
+        "question": "In which case were Marine Le Pen and the party found guilty on appeal in July 2026?",
+        "reponse": "The EU parliamentary assistants case",
+        "fausses": ["The local election funding case", "The Élysée polling case"],
+        "precision": "Marine Le Pen announced a further appeal to France’s highest court."
+      },
+      "cs": {
+        "question": "V jaké kauze byly Marine Le Penová a její strana v červenci 2026 odvolacím soudem uznány vinnými?",
+        "reponse": "Asistenti europoslanců",
+        "fausses": ["Financování komunálních voleb", "Průzkumy pro Elysejský palác"],
+        "precision": "Marine Le Penová oznámila, že podá dovolání ke kasačnímu soudu."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle grande ville Laure Lavalette, en tête au premier tour, a-t-elle perdu aux municipales de 2026 ?",
+        "reponse": "Toulon",
+        "fausses": ["Marseille", "Montpellier"]
+      },
+      "en": {
+        "question": "In which big city did Laure Lavalette lose in the 2026 local elections after leading the first round?",
+        "reponse": "Toulon",
+        "fausses": ["Marseille", "Montpellier"]
+      },
+      "cs": {
+        "question": "Ve kterém velkém městě prohrála Laure Lavaletteová komunální volby 2026, ačkoli vedla po prvním kole?",
+        "reponse": "V Toulonu",
+        "fausses": ["V Marseille", "V Montpellieru"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "À combien d’élections présidentielles Marine Le Pen s’est-elle présentée entre 2012 et 2022 ?",
+        "reponse": "Trois",
+        "fausses": ["Deux", "Quatre"],
+        "precision": "En 2012, 2017 et 2022."
+      },
+      "en": {
+        "question": "In how many presidential elections did Marine Le Pen stand between 2012 and 2022?",
+        "reponse": "Three",
+        "fausses": ["Two", "Four"],
+        "precision": "In 2012, 2017 and 2022."
+      },
+      "cs": {
+        "question": "Kolikrát kandidovala Marine Le Penová na prezidentku v letech 2012 až 2022?",
+        "reponse": "Třikrát",
+        "fausses": ["Dvakrát", "Čtyřikrát"],
+        "precision": "V letech 2012, 2017 a 2022."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de députés du Front national ont été élus en 1986 ?",
+        "reponse": "35",
+        "fausses": ["2", "58"],
+        "precision": "Le scrutin était alors proportionnel."
+      },
+      "en": {
+        "question": "How many National Front MPs were elected in 1986?",
+        "reponse": "35",
+        "fausses": ["2", "58"],
+        "precision": "The election used proportional representation."
+      },
+      "cs": {
+        "question": "Kolik poslanců Národní fronty bylo zvoleno v roce 1986?",
+        "reponse": "35",
+        "fausses": ["2", "58"],
+        "precision": "Volilo se tehdy poměrným systémem."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel mouvement est à l’origine de la création du Front national en 1972 ?",
+        "reponse": "Ordre nouveau",
+        "fausses": ["Occident", "L’Action française"],
+        "precision": "Un mouvement classé comme néofasciste par les historiens."
+      },
+      "en": {
+        "question": "Which movement was behind the creation of the National Front in 1972?",
+        "reponse": "Ordre nouveau",
+        "fausses": ["Occident", "Action française"],
+        "precision": "Historians classify it as neo-fascist."
+      },
+      "cs": {
+        "question": "Které hnutí stálo v roce 1972 za vznikem Národní fronty?",
+        "reponse": "Ordre nouveau",
+        "fausses": ["Occident", "Action française"],
+        "precision": "Historici ho řadí k neofašismu."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Comment s’appelle le groupe européen présidé par Jordan Bardella à partir de juillet 2024 ?",
+        "reponse": "Patriotes pour l’Europe",
+        "fausses": ["Identité et démocratie", "Conservateurs et réformistes"]
+      },
+      "en": {
+        "question": "What is the name of the European Parliament group Jordan Bardella has chaired since July 2024?",
+        "reponse": "Patriots for Europe",
+        "fausses": ["Identity and Democracy", "Conservatives and Reformists"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje skupina v Evropském parlamentu, které od července 2024 předsedá Jordan Bardella?",
+        "reponse": "Patrioti pro Evropu",
+        "fausses": ["Identita a demokracie", "Konzervativci a reformisté"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel score Jean-Marie Le Pen a-t-il obtenu au premier tour de 2002 ?",
+        "reponse": "16,86 %",
+        "fausses": ["10,44 %", "19,88 %"],
+        "precision": "10,44 % est son score de 2007."
+      },
+      "en": {
+        "question": "What share of the vote did Jean-Marie Le Pen win in the first round in 2002?",
+        "reponse": "16.86%",
+        "fausses": ["10.44%", "19.88%"],
+        "precision": "10.44% was his 2007 score."
+      },
+      "cs": {
+        "question": "Kolik procent získal Jean-Marie Le Pen v prvním kole v roce 2002?",
+        "reponse": "16,86 %",
+        "fausses": ["10,44 %", "19,88 %"],
+        "precision": "10,44 % získal v roce 2007."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui était l’adversaire de Jordan Bardella pour la présidence du parti en 2022 ?",
+        "reponse": "Louis Aliot",
+        "fausses": ["Steeve Briois", "David Rachline"],
+        "precision": "Jordan Bardella a obtenu près de 85 % des voix."
+      },
+      "en": {
+        "question": "Who stood against Jordan Bardella for the party presidency in 2022?",
+        "reponse": "Louis Aliot",
+        "fausses": ["Steeve Briois", "David Rachline"],
+        "precision": "Jordan Bardella won nearly 85% of the vote."
+      },
+      "cs": {
+        "question": "Kdo kandidoval proti Jordanu Bardellovi na předsedu strany v roce 2022?",
+        "reponse": "Louis Aliot",
+        "fausses": ["Steeve Briois", "David Rachline"],
+        "precision": "Jordan Bardella získal téměř 85 % hlasů."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de députés du Front national ont été élus en 2017 ?",
+        "reponse": "8",
+        "fausses": ["2", "17"]
+      },
+      "en": {
+        "question": "How many National Front MPs were elected in 2017?",
+        "reponse": "8",
+        "fausses": ["2", "17"]
+      },
+      "cs": {
+        "question": "Kolik poslanců Národní fronty bylo zvoleno v roce 2017?",
+        "reponse": "8",
+        "fausses": ["2", "17"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "De quel parti italien le Front national s’est-il inspiré pour sa flamme ?",
+        "reponse": "Le MSI",
+        "fausses": ["La Ligue du Nord", "La Démocratie chrétienne"],
+        "precision": "Le Mouvement social italien."
+      },
+      "en": {
+        "question": "Which Italian party inspired the National Front’s flame?",
+        "reponse": "The MSI",
+        "fausses": ["The Northern League", "Christian Democracy"],
+        "precision": "The Italian Social Movement."
+      },
+      "cs": {
+        "question": "Která italská strana byla vzorem pro plamen Národní fronty?",
+        "reponse": "MSI",
+        "fausses": ["Liga severu", "Křesťanská demokracie"],
+        "precision": "Italské sociální hnutí."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "En quelle année Jean-Marie Le Pen a-t-il été exclu du parti ?",
+        "reponse": "2015",
+        "fausses": ["2011", "2018"]
+      },
+      "en": {
+        "question": "In which year was Jean-Marie Le Pen expelled from the party?",
+        "reponse": "2015",
+        "fausses": ["2011", "2018"]
+      },
+      "cs": {
+        "question": "Ve kterém roce byl Jean-Marie Le Pen vyloučen ze strany?",
+        "reponse": "2015",
+        "fausses": ["2011", "2018"]
+      }
+    }
+  ]
+}
