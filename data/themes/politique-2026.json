@@ -1,0 +1,604 @@
+{
+  "nom": {
+    "fr": "Politique 2026",
+    "en": "Politics 2026",
+    "cs": "Politika 2026"
+  },
+  "couleur": "#0b6e78",
+  "image": "images/politique-2026.svg",
+  "icone": "images/icones/politique-2026.svg",
+  "questions": [
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel Premier ministre a fait adopter le budget 2027, en décembre 2026 ?",
+        "reponse": "Sébastien Lecornu",
+        "fausses": ["Michel Barnier", "François Bayrou"]
+      },
+      "en": {
+        "question": "Which prime minister got France’s 2027 budget passed in December 2026?",
+        "reponse": "Sébastien Lecornu",
+        "fausses": ["Michel Barnier", "François Bayrou"]
+      },
+      "cs": {
+        "question": "Který premiér prosadil v prosinci 2026 francouzský rozpočet na rok 2027?",
+        "reponse": "Sébastien Lecornu",
+        "fausses": ["Michel Barnier", "François Bayrou"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quelles élections ont eu lieu les 15 et 22 mars 2026 ?",
+        "reponse": "Les municipales",
+        "fausses": ["Les régionales", "Les européennes"]
+      },
+      "en": {
+        "question": "Which elections were held in France on 15 and 22 March 2026?",
+        "reponse": "Local elections",
+        "fausses": ["Regional elections", "European elections"],
+        "precision": "For mayors and town councils."
+      },
+      "cs": {
+        "question": "Jaké volby se ve Francii konaly 15. a 22. března 2026?",
+        "reponse": "Komunální",
+        "fausses": ["Regionální", "Evropské"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a été élu maire de Paris en mars 2026 ?",
+        "reponse": "Emmanuel Grégoire",
+        "fausses": ["Rachida Dati", "Sophia Chikirou"],
+        "precision": "Le candidat socialiste succède à Anne Hidalgo."
+      },
+      "en": {
+        "question": "Who was elected mayor of Paris in March 2026?",
+        "reponse": "Emmanuel Grégoire",
+        "fausses": ["Rachida Dati", "Sophia Chikirou"],
+        "precision": "The Socialist candidate succeeds Anne Hidalgo."
+      },
+      "cs": {
+        "question": "Kdo byl v březnu 2026 zvolen starostou Paříže?",
+        "reponse": "Emmanuel Grégoire",
+        "fausses": ["Rachida Datiová", "Sophia Chikirouová"],
+        "precision": "Socialistický kandidát vystřídal Anne Hidalgovou."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel article de la Constitution permet de faire adopter un texte sans vote, comme le budget 2027 ?",
+        "reponse": "L’article 49.3",
+        "fausses": ["L’article 16", "L’article 11"],
+        "precision": "Le texte passe si aucune motion de censure n’est adoptée."
+      },
+      "en": {
+        "question": "Which article of the French Constitution allows a bill, such as the 2027 budget, to pass without a vote?",
+        "reponse": "Article 49.3",
+        "fausses": ["Article 16", "Article 11"],
+        "precision": "The bill passes unless a no-confidence motion succeeds."
+      },
+      "cs": {
+        "question": "Který článek francouzské ústavy umožňuje přijmout zákon, například rozpočet 2027, bez hlasování?",
+        "reponse": "Článek 49.3",
+        "fausses": ["Článek 16", "Článek 11"],
+        "precision": "Zákon projde, pokud vládě není vyslovena nedůvěra."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a gagné la primaire du PS et de Place publique en octobre 2026 ?",
+        "reponse": "Raphaël Glucksmann",
+        "fausses": ["Olivier Faure", "François Hollande"],
+        "precision": "Dès le premier tour, avec 66,13 % des voix."
+      },
+      "en": {
+        "question": "Who won the Socialist Party and Place publique primary in October 2026?",
+        "reponse": "Raphaël Glucksmann",
+        "fausses": ["Olivier Faure", "François Hollande"],
+        "precision": "In the first round, with 66.13% of the vote."
+      },
+      "cs": {
+        "question": "Kdo vyhrál v říjnu 2026 primárky Socialistické strany a hnutí Place publique?",
+        "reponse": "Raphaël Glucksmann",
+        "fausses": ["Olivier Faure", "François Hollande"],
+        "precision": "Už v prvním kole, s 66,13 % hlasů."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui les adhérents des Républicains ont-ils désigné comme candidat en avril 2026 ?",
+        "reponse": "Bruno Retailleau",
+        "fausses": ["Laurent Wauquiez", "Xavier Bertrand"]
+      },
+      "en": {
+        "question": "Who did members of Les Républicains choose as their candidate in April 2026?",
+        "reponse": "Bruno Retailleau",
+        "fausses": ["Laurent Wauquiez", "Xavier Bertrand"]
+      },
+      "cs": {
+        "question": "Koho si členové strany Les Républicains zvolili v dubnu 2026 za kandidáta?",
+        "reponse": "Bruna Retailleaua",
+        "fausses": ["Laurenta Wauquieze", "Xaviera Bertranda"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Qui a été réélu président du Sénat le 1er octobre 2026 ?",
+        "reponse": "Gérard Larcher",
+        "fausses": ["Mathieu Darnaud", "Hervé Marseille"]
+      },
+      "en": {
+        "question": "Who was re-elected president of the French Senate on 1 October 2026?",
+        "reponse": "Gérard Larcher",
+        "fausses": ["Mathieu Darnaud", "Hervé Marseille"]
+      },
+      "cs": {
+        "question": "Kdo byl 1. října 2026 znovu zvolen předsedou francouzského Senátu?",
+        "reponse": "Gérard Larcher",
+        "fausses": ["Mathieu Darnaud", "Hervé Marseille"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Avant quel âge la loi censurée en août 2026 voulait-elle interdire les réseaux sociaux ?",
+        "reponse": "15 ans",
+        "fausses": ["13 ans", "18 ans"],
+        "precision": "Le Conseil constitutionnel a censuré l’interdiction."
+      },
+      "en": {
+        "question": "Under what age did the French law struck down in August 2026 aim to ban social media?",
+        "reponse": "15",
+        "fausses": ["13", "18"],
+        "precision": "The Constitutional Council struck down the ban."
+      },
+      "cs": {
+        "question": "Dětem do kolika let chtěl francouzský zákon zrušený v srpnu 2026 zakázat sociální sítě?",
+        "reponse": "Do 15 let",
+        "fausses": ["Do 13 let", "Do 18 let"],
+        "precision": "Zákaz zrušila Ústavní rada."
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "L’autonomie de quelle île les députés ont-ils votée en première lecture en juin 2026 ?",
+        "reponse": "La Corse",
+        "fausses": ["La Réunion", "La Martinique"]
+      },
+      "en": {
+        "question": "Which island’s autonomy did French MPs approve at first reading in June 2026?",
+        "reponse": "Corsica",
+        "fausses": ["Réunion", "Martinique"]
+      },
+      "cs": {
+        "question": "Autonomii kterého ostrova schválili francouzští poslanci v prvním čtení v červnu 2026?",
+        "reponse": "Korsiky",
+        "fausses": ["Réunionu", "Martiniku"]
+      }
+    },
+    {
+      "niveau": 1,
+      "fr": {
+        "question": "Quel ancien Premier ministre a été réélu maire du Havre en 2026 ?",
+        "reponse": "Édouard Philippe",
+        "fausses": ["Jean Castex", "Bernard Cazeneuve"]
+      },
+      "en": {
+        "question": "Which former prime minister was re-elected mayor of Le Havre in 2026?",
+        "reponse": "Édouard Philippe",
+        "fausses": ["Jean Castex", "Bernard Cazeneuve"]
+      },
+      "cs": {
+        "question": "Který bývalý premiér byl v roce 2026 znovu zvolen starostou Le Havru?",
+        "reponse": "Édouard Philippe",
+        "fausses": ["Jean Castex", "Bernard Cazeneuve"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel maire sortant a été réélu à Marseille en mars 2026 ?",
+        "reponse": "Benoît Payan",
+        "fausses": ["Franck Allisio", "Martine Vassal"]
+      },
+      "en": {
+        "question": "Which outgoing mayor was re-elected in Marseille in March 2026?",
+        "reponse": "Benoît Payan",
+        "fausses": ["Franck Allisio", "Martine Vassal"]
+      },
+      "cs": {
+        "question": "Který dosavadní starosta byl v březnu 2026 znovu zvolen v Marseille?",
+        "reponse": "Benoît Payan",
+        "fausses": ["Franck Allisio", "Martine Vassalová"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel ancien patron de l’Olympique lyonnais Grégory Doucet a-t-il battu de peu à Lyon ?",
+        "reponse": "Jean-Michel Aulas",
+        "fausses": ["John Textor", "Bernard Lacombe"],
+        "precision": "50,67 % contre 49,33 %."
+      },
+      "en": {
+        "question": "Which former Olympique Lyonnais boss did Grégory Doucet narrowly beat in Lyon?",
+        "reponse": "Jean-Michel Aulas",
+        "fausses": ["John Textor", "Bernard Lacombe"],
+        "precision": "50.67% to 49.33%."
+      },
+      "cs": {
+        "question": "Kterého bývalého šéfa klubu Olympique Lyon těsně porazil Grégory Doucet v Lyonu?",
+        "reponse": "Jeana-Michela Aulase",
+        "fausses": ["Johna Textora", "Bernarda Lacomba"],
+        "precision": "50,67 % proti 49,33 %."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Dans quelle ville François Bayrou a-t-il perdu la mairie en 2026 ?",
+        "reponse": "Pau",
+        "fausses": ["Tarbes", "Bayonne"],
+        "precision": "Battu par le socialiste Jérôme Marbot, à 344 voix près."
+      },
+      "en": {
+        "question": "In which city did François Bayrou lose his seat as mayor in 2026?",
+        "reponse": "Pau",
+        "fausses": ["Tarbes", "Bayonne"],
+        "precision": "Beaten by the Socialist Jérôme Marbot, by 344 votes."
+      },
+      "cs": {
+        "question": "Ve kterém městě přišel François Bayrou v roce 2026 o úřad starosty?",
+        "reponse": "V Pau",
+        "fausses": ["V Tarbes", "V Bayonne"],
+        "precision": "Porazil ho socialista Jérôme Marbot, o 344 hlasů."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel ancien Premier ministre a officialisé sa candidature à l’Élysée le 22 mai 2026 ?",
+        "reponse": "Gabriel Attal",
+        "fausses": ["Manuel Valls", "Michel Barnier"],
+        "precision": "Il est le candidat de Renaissance."
+      },
+      "en": {
+        "question": "Which former prime minister launched his presidential bid on 22 May 2026?",
+        "reponse": "Gabriel Attal",
+        "fausses": ["Manuel Valls", "Michel Barnier"],
+        "precision": "He is the Renaissance candidate."
+      },
+      "cs": {
+        "question": "Který bývalý premiér oznámil 22. května 2026 kandidaturu na prezidenta?",
+        "reponse": "Gabriel Attal",
+        "fausses": ["Manuel Valls", "Michel Barnier"],
+        "precision": "Je kandidátem strany Renaissance."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel droit crée la loi promulguée le 18 août 2026 ?",
+        "reponse": "Le droit à l’aide à mourir",
+        "fausses": ["Le droit de vote à 16 ans", "Le droit à la déconnexion"]
+      },
+      "en": {
+        "question": "Which right was created by the French law of 18 August 2026?",
+        "reponse": "The right to assisted dying",
+        "fausses": ["The right to vote at 16", "The right to disconnect"]
+      },
+      "cs": {
+        "question": "Jaké právo zavedl francouzský zákon z 18. srpna 2026?",
+        "reponse": "Právo na asistovanou smrt",
+        "fausses": ["Právo volit od 16 let", "Právo na odpojení"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est le candidat du Parti communiste, annoncé en septembre 2026 ?",
+        "reponse": "Fabien Roussel",
+        "fausses": ["Ian Brossat", "André Chassaigne"]
+      },
+      "en": {
+        "question": "Who is the Communist Party candidate, announced in September 2026?",
+        "reponse": "Fabien Roussel",
+        "fausses": ["Ian Brossat", "André Chassaigne"]
+      },
+      "cs": {
+        "question": "Kdo je kandidátem Komunistické strany, oznámeným v září 2026?",
+        "reponse": "Fabien Roussel",
+        "fausses": ["Ian Brossat", "André Chassaigne"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quelle candidate s’est retirée en décembre 2026, après un vote des adhérents de son parti ?",
+        "reponse": "Marine Tondelier",
+        "fausses": ["Delphine Batho", "Nathalie Arthaud"],
+        "precision": "Les Écologistes soutiennent Jean-Luc Mélenchon."
+      },
+      "en": {
+        "question": "Which candidate withdrew in December 2026 after a vote by her party’s members?",
+        "reponse": "Marine Tondelier",
+        "fausses": ["Delphine Batho", "Nathalie Arthaud"],
+        "precision": "The Greens are backing Jean-Luc Mélenchon."
+      },
+      "cs": {
+        "question": "Která kandidátka odstoupila v prosinci 2026 po hlasování členů své strany?",
+        "reponse": "Marine Tondelierová",
+        "fausses": ["Delphine Bathová", "Nathalie Arthaudová"],
+        "precision": "Zelení podporují Jeana-Luca Mélenchona."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel parti a formé un groupe au Sénat pour la première fois en 2026 ?",
+        "reponse": "Le Rassemblement national",
+        "fausses": ["Le Parti communiste", "Les Écologistes"],
+        "precision": "Après les sénatoriales du 27 septembre."
+      },
+      "en": {
+        "question": "Which party formed a Senate group for the first time in 2026?",
+        "reponse": "The National Rally",
+        "fausses": ["The Communist Party", "The Greens"],
+        "precision": "After the Senate elections of 27 September."
+      },
+      "cs": {
+        "question": "Která strana vytvořila v roce 2026 poprvé vlastní skupinu v Senátu?",
+        "reponse": "Národní sdružení",
+        "fausses": ["Komunistická strana", "Zelení"],
+        "precision": "Po senátních volbách 27. září."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui est devenu gouverneur de la Banque de France en juin 2026 ?",
+        "reponse": "Emmanuel Moulin",
+        "fausses": ["François Villeroy de Galhau", "Bruno Le Maire"],
+        "precision": "Il succède à François Villeroy de Galhau."
+      },
+      "en": {
+        "question": "Who became governor of the Bank of France in June 2026?",
+        "reponse": "Emmanuel Moulin",
+        "fausses": ["François Villeroy de Galhau", "Bruno Le Maire"],
+        "precision": "He succeeds François Villeroy de Galhau."
+      },
+      "cs": {
+        "question": "Kdo se v červnu 2026 stal guvernérem Francouzské banky?",
+        "reponse": "Emmanuel Moulin",
+        "fausses": ["François Villeroy de Galhau", "Bruno Le Maire"],
+        "precision": "Vystřídal Françoise Villeroye de Galhau."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Qui a remplacé Rachida Dati au ministère de la Culture en février 2026 ?",
+        "reponse": "Catherine Pégard",
+        "fausses": ["Roselyne Bachelot", "Rima Abdul Malak"]
+      },
+      "en": {
+        "question": "Who replaced Rachida Dati as French culture minister in February 2026?",
+        "reponse": "Catherine Pégard",
+        "fausses": ["Roselyne Bachelot", "Rima Abdul Malak"]
+      },
+      "cs": {
+        "question": "Kdo v únoru 2026 vystřídal Rachidu Datiovou na ministerstvu kultury?",
+        "reponse": "Catherine Pégardová",
+        "fausses": ["Roselyne Bachelotová", "Rima Abdul Malaková"]
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Sur quelle chaîne Éric Zemmour a-t-il officialisé sa candidature en novembre 2026 ?",
+        "reponse": "TF1",
+        "fausses": ["CNews", "France 2"],
+        "precision": "Il est le candidat de Reconquête."
+      },
+      "en": {
+        "question": "On which TV channel did Éric Zemmour confirm his candidacy in November 2026?",
+        "reponse": "TF1",
+        "fausses": ["CNews", "France 2"],
+        "precision": "He is the Reconquête candidate."
+      },
+      "cs": {
+        "question": "Na které televizi potvrdil Éric Zemmour v listopadu 2026 svou kandidaturu?",
+        "reponse": "TF1",
+        "fausses": ["CNews", "France 2"],
+        "precision": "Je kandidátem strany Reconquête."
+      }
+    },
+    {
+      "niveau": 2,
+      "fr": {
+        "question": "Quel historien et résistant est entré au Panthéon en juin 2026 ?",
+        "reponse": "Marc Bloch",
+        "fausses": ["Fernand Braudel", "Lucien Febvre"]
+      },
+      "en": {
+        "question": "Which historian and Resistance member entered the Panthéon in June 2026?",
+        "reponse": "Marc Bloch",
+        "fausses": ["Fernand Braudel", "Lucien Febvre"]
+      },
+      "cs": {
+        "question": "Který historik a odbojář byl v červnu 2026 uveden do Panthéonu?",
+        "reponse": "Marc Bloch",
+        "fausses": ["Fernand Braudel", "Lucien Febvre"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de fois le gouvernement a-t-il utilisé le 49.3 pour les budgets en décembre 2026 ?",
+        "reponse": "7",
+        "fausses": ["3", "12"],
+        "precision": "Quatorze motions de censure ont été rejetées."
+      },
+      "en": {
+        "question": "How many times did the government use Article 49.3 for the budgets in December 2026?",
+        "reponse": "7",
+        "fausses": ["3", "12"],
+        "precision": "Fourteen no-confidence motions were rejected."
+      },
+      "cs": {
+        "question": "Kolikrát použila vláda v prosinci 2026 článek 49.3 kvůli rozpočtům?",
+        "reponse": "7",
+        "fausses": ["3", "12"],
+        "precision": "Čtrnáct návrhů na vyslovení nedůvěry neprošlo."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quelle ancienne maire a reconquis Strasbourg en 2026 ?",
+        "reponse": "Catherine Trautmann",
+        "fausses": ["Fabienne Keller", "Jeanne Barseghian"],
+        "precision": "Elle a battu la maire sortante Jeanne Barseghian."
+      },
+      "en": {
+        "question": "Which former mayor won back Strasbourg in 2026?",
+        "reponse": "Catherine Trautmann",
+        "fausses": ["Fabienne Keller", "Jeanne Barseghian"],
+        "precision": "She beat the outgoing mayor, Jeanne Barseghian."
+      },
+      "cs": {
+        "question": "Která bývalá starostka získala v roce 2026 zpět Štrasburk?",
+        "reponse": "Catherine Trautmannová",
+        "fausses": ["Fabienne Kellerová", "Jeanne Barseghianová"],
+        "precision": "Porazila dosavadní starostku Jeanne Barseghianovou."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Qui a battu le maire écologiste sortant de Bordeaux, Pierre Hurmic ?",
+        "reponse": "Thomas Cazenave",
+        "fausses": ["Alain Juppé", "Nicolas Florian"],
+        "precision": "Le candidat de Renaissance."
+      },
+      "en": {
+        "question": "Who beat the outgoing Green mayor of Bordeaux, Pierre Hurmic?",
+        "reponse": "Thomas Cazenave",
+        "fausses": ["Alain Juppé", "Nicolas Florian"],
+        "precision": "The Renaissance candidate."
+      },
+      "cs": {
+        "question": "Kdo porazil dosavadního zeleného starostu Bordeaux Pierra Hurmica?",
+        "reponse": "Thomas Cazenave",
+        "fausses": ["Alain Juppé", "Nicolas Florian"],
+        "precision": "Kandidát strany Renaissance."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est le parti de David Lisnard, qui a quitté Les Républicains en mars 2026 ?",
+        "reponse": "Nouvelle Énergie",
+        "fausses": ["Horizons", "Debout la France"]
+      },
+      "en": {
+        "question": "What is the party of David Lisnard, who left Les Républicains in March 2026?",
+        "reponse": "Nouvelle Énergie",
+        "fausses": ["Horizons", "Debout la France"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje strana Davida Lisnarda, který v březnu 2026 opustil Les Républicains?",
+        "reponse": "Nouvelle Énergie",
+        "fausses": ["Horizons", "Debout la France"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Quel est le parti de Dominique de Villepin, candidat déclaré en novembre 2026 ?",
+        "reponse": "La France humaniste",
+        "fausses": ["Les Patriotes", "Équinoxe"]
+      },
+      "en": {
+        "question": "What is the party of Dominique de Villepin, who declared his candidacy in November 2026?",
+        "reponse": "La France humaniste",
+        "fausses": ["Les Patriotes", "Équinoxe"]
+      },
+      "cs": {
+        "question": "Jak se jmenuje strana Dominiqua de Villepina, který oznámil kandidaturu v listopadu 2026?",
+        "reponse": "La France humaniste",
+        "fausses": ["Les Patriotes", "Équinoxe"]
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de députés ont voté pour la loi sur l’aide à mourir, le 15 juillet 2026 ?",
+        "reponse": "291",
+        "fausses": ["241", "348"],
+        "precision": "241 députés ont voté contre."
+      },
+      "en": {
+        "question": "How many MPs voted for the assisted dying law on 15 July 2026?",
+        "reponse": "291",
+        "fausses": ["241", "348"],
+        "precision": "241 MPs voted against."
+      },
+      "cs": {
+        "question": "Kolik poslanců hlasovalo 15. července 2026 pro zákon o asistované smrti?",
+        "reponse": "291",
+        "fausses": ["241", "348"],
+        "precision": "Proti hlasovalo 241 poslanců."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Combien de sénateurs ont été élus le 27 septembre 2026 ?",
+        "reponse": "178",
+        "fausses": ["348", "89"],
+        "precision": "Le Sénat, 348 sièges, se renouvelle par moitié."
+      },
+      "en": {
+        "question": "How many French senators were elected on 27 September 2026?",
+        "reponse": "178",
+        "fausses": ["348", "89"],
+        "precision": "Half of the 348-seat Senate is renewed at a time."
+      },
+      "cs": {
+        "question": "Kolik francouzských senátorů bylo zvoleno 27. září 2026?",
+        "reponse": "178",
+        "fausses": ["348", "89"],
+        "precision": "Senát má 348 křesel a obměňuje se po polovinách."
+      }
+    },
+    {
+      "niveau": 3,
+      "fr": {
+        "question": "Où la France a-t-elle ouvert un consulat en février 2026 ?",
+        "reponse": "Au Groenland",
+        "fausses": ["En Antarctique", "Aux îles Féroé"],
+        "precision": "À Nuuk."
+      },
+      "en": {
+        "question": "Where did France open a consulate in February 2026?",
+        "reponse": "Greenland",
+        "fausses": ["Antarctica", "The Faroe Islands"],
+        "precision": "In Nuuk."
+      },
+      "cs": {
+        "question": "Kde Francie v únoru 2026 otevřela konzulát?",
+        "reponse": "V Grónsku",
+        "fausses": ["V Antarktidě", "Na Faerských ostrovech"],
+        "precision": "V Nuuku."
+      }
+    }
+  ]
+}

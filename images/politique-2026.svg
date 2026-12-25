@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="240" viewBox="0 0 700 240">
+<path d="M0 0h700v240H0z" fill="#8cc7c4"/>
+<path d="M0 0h700v26H0z" fill="#6fb0ae"/>
+<path d="M0 206h700v34H0z" fill="#d8b88a"/>
+<path d="M36 50h120v190H36z" fill="#f0e4cc"/>
+<path d="M46 62h100v178H46z" fill="#3c5560"/>
+<path d="M46 62h62q-4 80 2 150H46z" fill="#d9694f"/>
+<path d="M66 62q-4 80 0 150M88 62q-4 80 2 150" stroke="#b9503a" stroke-width="5" fill="none"/>
+<path d="M30 42h132v14H30z" fill="#fff6e0"/>
+<path d="M176 50h120v190H176z" fill="#f0e4cc"/>
+<path d="M186 62h100v178H186z" fill="#3c5560"/>
+<path d="M186 62h62q-4 80 2 150H186z" fill="#d9694f"/>
+<path d="M206 62q-4 80 0 150M228 62q-4 80 2 150" stroke="#b9503a" stroke-width="5" fill="none"/>
+<path d="M170 42h132v14H170z" fill="#fff6e0"/>
+<path d="M330 184h350v14H330z" fill="#8a5a38"/>
+<path d="M350 198h16v42h-16zM644 198h16v42h-16z" fill="#6d4529"/>
+<path d="M420 92h150v92H420z" fill="#e9f7f8" fill-opacity=".85"/>
+<path d="M540 92h30v92h-30z" fill="#b9dfe2" fill-opacity=".8"/>
+<path d="M434 168l44-14 10 24h-50zM484 160l48-8 4 26h-46zM456 146l46 2-4 18-46-4z" fill="#fff" stroke="#c7d6d6" stroke-width="2"/>
+<path d="M410 80h170v14H410z" fill="#23454b"/>
+<path d="M470 82h50v6h-50z" fill="#0c2226"/>
+<path d="M464 26l60 6-6 52-46-4z" fill="#fff"/>
+<path d="M464 26l27 26 33-20" fill="none" stroke="#c7b9a0" stroke-width="3"/>
+<path d="M600 150h62v34h-62z" fill="#fff"/>
+<path d="M600 150h62v8h-62z" fill="#d9694f"/>
+<text x="631" y="177" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17" fill="#23454b">2026</text>
+</svg>

@@ -7,7 +7,7 @@ const EQUIPES_MAX = 6;
 const PARTS_MIN = 2;
 const PARTS_MAX = 8;
 const NIVEAUX = ['', 'l1', 'l2', 'l3'];
-const COULEURS_PERSO = ['#56621f', '#44505e', '#0d6f73', '#8a2560']; // thèmes créés par le joueur
+const COULEURS_PERSO = ['#56621f', '#44505e', '#6b4f3a', '#8a2560']; // thèmes créés par le joueur
 const CHAMPS = ['ft', 'fa', 'fq'];
 
 const $ = (id) => document.getElementById(id);
